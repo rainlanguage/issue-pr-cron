@@ -1760,7 +1760,26 @@
       "title": "[AUDIT-M04] [medium] maxAge exact boundary elapsed==staleAfter untested"
     }
   ],
-  "closeCandidateUnvetted": [],
+  "closeCandidateUnvetted": [
+    {
+      "repo": "rainlanguage/rain.dia",
+      "number": 14,
+      "url": "https://github.com/rainlanguage/rain.dia/issues/14",
+      "title": "[AUDIT-M09] [medium] NatSpec claims revert on zero price but only (0,0) sentinel reverts"
+    },
+    {
+      "repo": "rainlanguage/rain.dia",
+      "number": 9,
+      "url": "https://github.com/rainlanguage/rain.dia/issues/9",
+      "title": "[AUDIT-M04] [medium] maxAge exact boundary elapsed==staleAfter untested"
+    },
+    {
+      "repo": "rainlanguage/rain.dia",
+      "number": 61,
+      "url": "https://github.com/rainlanguage/rain.dia/pull/61",
+      "title": "fix(dia): revert ZeroDiaPrice on any zero price, not only the (0,0) sentinel"
+    }
+  ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
     {
@@ -6270,7 +6289,7 @@
     "design": 4,
     "blockedInfra": 0,
     "closeCandidateIssues": 2,
-    "closeCandidateUnvetted": 0,
+    "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
     "totalProducerPrs": 168,
@@ -6282,7 +6301,7 @@
   },
   "ages": {
     "openIssues": {
-      "meanDays": 318.4,
+      "meanDays": 318.5,
       "medianDays": 154.2,
       "oldestDays": 1048.5
     }
