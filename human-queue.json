@@ -637,8 +637,14 @@
         ]
       },
       "un-vetted": {
-        "count": 74,
+        "count": 75,
         "prs": [
+          {
+            "repo": "S01-Issuer/st0x.deploy",
+            "number": 656,
+            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/656",
+            "title": "Resolve token and orchestrator beacon names to each chain's live beacons"
+          },
           {
             "repo": "S01-Issuer/st0x.deploy",
             "number": 655,
@@ -6281,7 +6287,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 74,
+    "unvetted": 75,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6292,7 +6298,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 168,
+    "totalProducerPrs": 169,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 745,
     "designPresentable": 4,
@@ -6301,9 +6307,9 @@
   },
   "ages": {
     "openIssues": {
-      "meanDays": 318.5,
+      "meanDays": 318.6,
       "medianDays": 154.3,
-      "oldestDays": 1048.5
+      "oldestDays": 1048.6
     }
   },
   "issueWorklist": [
