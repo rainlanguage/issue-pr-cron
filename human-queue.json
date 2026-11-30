@@ -637,7 +637,7 @@
         ]
       },
       "un-vetted": {
-        "count": 77,
+        "count": 72,
         "prs": [
           {
             "repo": "S01-Issuer/st0x.deploy",
@@ -646,22 +646,10 @@
             "title": "Make LibServiceSignerRevoke a general timelock role-revoke library"
           },
           {
-            "repo": "S01-Issuer/st0x.deploy",
-            "number": 658,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/658",
-            "title": "Bind the authoriser initial admin on the root line"
-          },
-          {
             "repo": "rainlanguage/rain.factory",
             "number": 309,
             "url": "https://github.com/rainlanguage/rain.factory/pull/309",
             "title": "Per-network beacon for registry beacon proxy suites"
-          },
-          {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 415,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/415",
-            "title": "Per-network deploy step data: make deployStepData and deployedAddress virtual"
           },
           {
             "repo": "S01-Issuer/st0x.deploy",
@@ -713,18 +701,6 @@
           },
           {
             "repo": "S01-Issuer/st0x.deploy",
-            "number": 605,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/605",
-            "title": "Deploy refuses unless the authoriser admin is the prod timelock"
-          },
-          {
-            "repo": "S01-Issuer/st0x.deploy",
-            "number": 604,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/604",
-            "title": "Deterministic authoriser clone and its deploy suite"
-          },
-          {
-            "repo": "S01-Issuer/st0x.deploy",
             "number": 603,
             "url": "https://github.com/S01-Issuer/st0x.deploy/pull/603",
             "title": "Per-token underlying override with ISIN (2/3 of #592)"
@@ -740,12 +716,6 @@
             "number": 631,
             "url": "https://github.com/rainlanguage/rainlang/pull/631",
             "title": "RainlangCompiler.parseDotrain2: compose a dotrain entrypoint on-chain, then parse2"
-          },
-          {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 381,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/381",
-            "title": "deployStepsToNetworks: deploy every step row on one fork per network"
           },
           {
             "repo": "S01-Issuer/st0x.deploy",
@@ -1802,9 +1772,33 @@
   "uncoveredIssues": [
     {
       "repo": "S01-Issuer/st0x.deploy",
-      "number": 657,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/657",
-      "title": "Bind the authoriser initial admin in the config registry on every chain"
+      "number": 665,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/665",
+      "title": "Mutation pass: #658 at 124d5cd94e780558e077c27ba15b42afe7c5aeea"
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 417,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/417",
+      "title": "Mutation pass: #415 at f8bd2750f67bb5e885ab4d50035f49e55d358de2"
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 664,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/664",
+      "title": "Mutation pass: #605 at 9317702de531f25073e38312dfb84eead7841869"
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 663,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/663",
+      "title": "Beacon upgrade migration onto the frozen release with the ISIN override"
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 662,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/662",
+      "title": "Mutation pass: #604 at 89733bc0a36cfe629ed61d524c13d2f29e1fdf1f"
     },
     {
       "repo": "S01-Issuer/st0x.deploy",
@@ -6299,7 +6293,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 77,
+    "unvetted": 72,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6310,18 +6304,18 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 171,
+    "totalProducerPrs": 166,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 745,
+    "uncoveredIssues": 749,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 882
+    "openIssues": 885
   },
   "ages": {
     "openIssues": {
-      "meanDays": 319.5,
-      "medianDays": 155.3,
-      "oldestDays": 1049.9
+      "meanDays": 318.5,
+      "medianDays": 153.1,
+      "oldestDays": 1050.0
     }
   },
   "issueWorklist": [
@@ -6351,6 +6345,7 @@
       "url": "https://github.com/cyclofinance/cyclo.site/issues/237",
       "title": "show when a position could be reupped for more cytoken",
       "prs": [
+        "https://github.com/cyclofinance/cyclo.site/pull/238",
         "https://github.com/cyclofinance/cyclo.site/pull/294"
       ],
       "createdAtMs": 1755095768000
@@ -7440,16 +7435,6 @@
         "https://github.com/cyclofinance/cyclo.site/pull/457"
       ],
       "createdAtMs": 1793198960000
-    },
-    {
-      "repo": "rainlanguage/rain.deploy",
-      "number": 380,
-      "url": "https://github.com/rainlanguage/rain.deploy/issues/380",
-      "title": "deployStepToNetworks re-forks per call: multi-step scripts fail on nonce",
-      "prs": [
-        "https://github.com/rainlanguage/rain.deploy/pull/381"
-      ],
-      "createdAtMs": 1793682846000
     },
     {
       "repo": "rainlanguage/rainlang",
@@ -13617,11 +13602,43 @@
     },
     {
       "repo": "S01-Issuer/st0x.deploy",
-      "number": 657,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/657",
-      "title": "Bind the authoriser initial admin in the config registry on every chain",
+      "number": 662,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/662",
+      "title": "Mutation pass: #604 at 89733bc0a36cfe629ed61d524c13d2f29e1fdf1f",
       "prs": [],
-      "createdAtMs": 1796042846000
+      "createdAtMs": 1796051829000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 663,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/663",
+      "title": "Beacon upgrade migration onto the frozen release with the ISIN override",
+      "prs": [],
+      "createdAtMs": 1796053809000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 664,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/664",
+      "title": "Mutation pass: #605 at 9317702de531f25073e38312dfb84eead7841869",
+      "prs": [],
+      "createdAtMs": 1796054993000
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 417,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/417",
+      "title": "Mutation pass: #415 at f8bd2750f67bb5e885ab4d50035f49e55d358de2",
+      "prs": [],
+      "createdAtMs": 1796057952000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 665,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/665",
+      "title": "Mutation pass: #658 at 124d5cd94e780558e077c27ba15b42afe7c5aeea",
+      "prs": [],
+      "createdAtMs": 1796058045000
     }
   ]
 }
