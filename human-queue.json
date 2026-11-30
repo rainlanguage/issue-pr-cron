@@ -6319,7 +6319,7 @@
   },
   "ages": {
     "openIssues": {
-      "meanDays": 317.9,
+      "meanDays": 318.0,
       "medianDays": 151.3,
       "oldestDays": 1050.2
     }
@@ -6351,7 +6351,6 @@
       "url": "https://github.com/cyclofinance/cyclo.site/issues/237",
       "title": "show when a position could be reupped for more cytoken",
       "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/238",
         "https://github.com/cyclofinance/cyclo.site/pull/294"
       ],
       "createdAtMs": 1755095768000
