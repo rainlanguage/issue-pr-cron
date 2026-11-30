@@ -637,14 +637,8 @@
         ]
       },
       "un-vetted": {
-        "count": 72,
+        "count": 71,
         "prs": [
-          {
-            "repo": "S01-Issuer/st0x.deploy",
-            "number": 661,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/661",
-            "title": "Make LibServiceSignerRevoke a general timelock role-revoke library"
-          },
           {
             "repo": "rainlanguage/rain.factory",
             "number": 309,
@@ -1772,6 +1766,12 @@
   "uncoveredIssues": [
     {
       "repo": "S01-Issuer/st0x.deploy",
+      "number": 666,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/666",
+      "title": "Mutation pass: #661 at 72e3a19f205080273dd0ba23f14a31833016c885"
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
       "number": 665,
       "url": "https://github.com/S01-Issuer/st0x.deploy/issues/665",
       "title": "Mutation pass: #658 at 124d5cd94e780558e077c27ba15b42afe7c5aeea"
@@ -1793,12 +1793,6 @@
       "number": 663,
       "url": "https://github.com/S01-Issuer/st0x.deploy/issues/663",
       "title": "Beacon upgrade migration onto the frozen release with the ISIN override"
-    },
-    {
-      "repo": "S01-Issuer/st0x.deploy",
-      "number": 662,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/662",
-      "title": "Mutation pass: #604 at 89733bc0a36cfe629ed61d524c13d2f29e1fdf1f"
     },
     {
       "repo": "S01-Issuer/st0x.deploy",
@@ -6293,7 +6287,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 72,
+    "unvetted": 71,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6304,17 +6298,17 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 166,
+    "totalProducerPrs": 165,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 749,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 885
+    "openIssues": 884
   },
   "ages": {
     "openIssues": {
-      "meanDays": 318.5,
-      "medianDays": 153.1,
+      "meanDays": 318.9,
+      "medianDays": 154.1,
       "oldestDays": 1050.0
     }
   },
@@ -7485,16 +7479,6 @@
         "https://github.com/rainlanguage/rainix/pull/466"
       ],
       "createdAtMs": 1795763511000
-    },
-    {
-      "repo": "S01-Issuer/st0x.deploy",
-      "number": 660,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/660",
-      "title": "Make LibServiceSignerRevoke a general timelock role-revoke library",
-      "prs": [
-        "https://github.com/S01-Issuer/st0x.deploy/pull/661"
-      ],
-      "createdAtMs": 1796044706000
     },
     {
       "repo": "rainlanguage/dotrain",
@@ -13602,14 +13586,6 @@
     },
     {
       "repo": "S01-Issuer/st0x.deploy",
-      "number": 662,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/662",
-      "title": "Mutation pass: #604 at 89733bc0a36cfe629ed61d524c13d2f29e1fdf1f",
-      "prs": [],
-      "createdAtMs": 1796051829000
-    },
-    {
-      "repo": "S01-Issuer/st0x.deploy",
       "number": 663,
       "url": "https://github.com/S01-Issuer/st0x.deploy/issues/663",
       "title": "Beacon upgrade migration onto the frozen release with the ISIN override",
@@ -13639,6 +13615,14 @@
       "title": "Mutation pass: #658 at 124d5cd94e780558e077c27ba15b42afe7c5aeea",
       "prs": [],
       "createdAtMs": 1796058045000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 666,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/666",
+      "title": "Mutation pass: #661 at 72e3a19f205080273dd0ba23f14a31833016c885",
+      "prs": [],
+      "createdAtMs": 1796061934000
     }
   ]
 }
