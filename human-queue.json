@@ -637,8 +637,14 @@
         ]
       },
       "un-vetted": {
-        "count": 75,
+        "count": 76,
         "prs": [
+          {
+            "repo": "rainlanguage/rain.factory",
+            "number": 309,
+            "url": "https://github.com/rainlanguage/rain.factory/pull/309",
+            "title": "Per-network beacon for registry beacon proxy suites"
+          },
           {
             "repo": "rainlanguage/rain.deploy",
             "number": 415,
@@ -6287,7 +6293,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 75,
+    "unvetted": 76,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6298,7 +6304,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 169,
+    "totalProducerPrs": 170,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 745,
     "designPresentable": 4,
@@ -6307,9 +6313,9 @@
   },
   "ages": {
     "openIssues": {
-      "meanDays": 319.7,
+      "meanDays": 319.8,
       "medianDays": 155.5,
-      "oldestDays": 1049.7
+      "oldestDays": 1049.8
     }
   },
   "issueWorklist": [
@@ -6339,7 +6345,6 @@
       "url": "https://github.com/cyclofinance/cyclo.site/issues/237",
       "title": "show when a position could be reupped for more cytoken",
       "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/238",
         "https://github.com/cyclofinance/cyclo.site/pull/294"
       ],
       "createdAtMs": 1755095768000
