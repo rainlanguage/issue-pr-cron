@@ -640,6 +640,12 @@
         "count": 71,
         "prs": [
           {
+            "repo": "rainlanguage/rain.deploy",
+            "number": 420,
+            "url": "https://github.com/rainlanguage/rain.deploy/pull/420",
+            "title": "Move derivedBytecodeHash with DerivedDeploy into LibRainDeploy"
+          },
+          {
             "repo": "rainlanguage/rain.factory",
             "number": 309,
             "url": "https://github.com/rainlanguage/rain.factory/pull/309",
@@ -692,12 +698,6 @@
             "number": 2971,
             "url": "https://github.com/rainlanguage/raindex.deploy/pull/2971",
             "title": "tokens-subgraph: (raindex, token) discovery across every recorded raindex"
-          },
-          {
-            "repo": "S01-Issuer/st0x.deploy",
-            "number": 603,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/603",
-            "title": "Per-token underlying override with ISIN (2/3 of #592)"
           },
           {
             "repo": "S01-Issuer/st0x.deploy",
@@ -1764,6 +1764,18 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 668,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/668",
+      "title": "LibTimelockRoleRevoke accepts an empty role set: no-op batch, id ignores target and account, post-check passes vacuously"
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 667,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/667",
+      "title": "Mutation pass: #603 at 22e9d9d978f85fdd7a1315c4e0e7d297ab4a57eb"
+    },
     {
       "repo": "S01-Issuer/st0x.deploy",
       "number": 666,
@@ -6300,16 +6312,16 @@
     "leaks": 0,
     "totalProducerPrs": 165,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 749,
+    "uncoveredIssues": 751,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 884
+    "openIssues": 887
   },
   "ages": {
     "openIssues": {
-      "meanDays": 318.9,
-      "medianDays": 154.1,
-      "oldestDays": 1050.0
+      "meanDays": 317.9,
+      "medianDays": 151.3,
+      "oldestDays": 1050.2
     }
   },
   "issueWorklist": [
@@ -7479,6 +7491,16 @@
         "https://github.com/rainlanguage/rainix/pull/466"
       ],
       "createdAtMs": 1795763511000
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 419,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/419",
+      "title": "derivedBytecodeHash is unreachable from libraries: move it with DerivedDeploy into LibRainDeploy",
+      "prs": [
+        "https://github.com/rainlanguage/rain.deploy/pull/420"
+      ],
+      "createdAtMs": 1796065363000
     },
     {
       "repo": "rainlanguage/dotrain",
@@ -13623,6 +13645,22 @@
       "title": "Mutation pass: #661 at 72e3a19f205080273dd0ba23f14a31833016c885",
       "prs": [],
       "createdAtMs": 1796061934000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 667,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/667",
+      "title": "Mutation pass: #603 at 22e9d9d978f85fdd7a1315c4e0e7d297ab4a57eb",
+      "prs": [],
+      "createdAtMs": 1796064263000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 668,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/668",
+      "title": "LibTimelockRoleRevoke accepts an empty role set: no-op batch, id ignores target and account, post-check passes vacuously",
+      "prs": [],
+      "createdAtMs": 1796066587000
     }
   ]
 }

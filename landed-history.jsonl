@@ -1351,3 +1351,4 @@
 {"ts":"2026-11-30T16:59:08Z","observedAt":"2026-11-30T17:32:15Z","kind":"pr","repo":"rainlanguage/rain.deploy","number":415}
 {"ts":"2026-11-30T18:05:30Z","observedAt":"2026-11-30T18:33:13Z","kind":"pr","repo":"S01-Issuer/st0x.deploy","number":661}
 {"ts":"2026-11-30T18:20:49Z","observedAt":"2026-11-30T18:33:13Z","kind":"issue","repo":"S01-Issuer/st0x.deploy","number":662}
+{"ts":"2026-11-30T18:44:04Z","observedAt":"2026-11-30T21:31:59Z","kind":"pr","repo":"S01-Issuer/st0x.deploy","number":603}
