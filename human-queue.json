@@ -637,37 +637,19 @@
         ]
       },
       "un-vetted": {
-        "count": 74,
+        "count": 71,
         "prs": [
+          {
+            "repo": "rainlanguage/rain.factory",
+            "number": 312,
+            "url": "https://github.com/rainlanguage/rain.factory/pull/312",
+            "title": "Registry beacon proxy: implementation per network"
+          },
           {
             "repo": "S01-Issuer/st0x.deploy",
             "number": 672,
             "url": "https://github.com/S01-Issuer/st0x.deploy/pull/672",
             "title": "Record the #664 mutation scan (39/39 killed)"
-          },
-          {
-            "repo": "S01-Issuer/st0x.deploy",
-            "number": 671,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/671",
-            "title": "Record the #665 mutation scan (30/30 killed)"
-          },
-          {
-            "repo": "S01-Issuer/st0x.deploy",
-            "number": 670,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/670",
-            "title": "Rename underlying symbol to ticker in IStoxUnderlyingV2"
-          },
-          {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 420,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/420",
-            "title": "Move derivedBytecodeHash with DerivedDeploy into LibRainDeploy"
-          },
-          {
-            "repo": "rainlanguage/rain.factory",
-            "number": 309,
-            "url": "https://github.com/rainlanguage/rain.factory/pull/309",
-            "title": "Per-network beacon for registry beacon proxy suites"
           },
           {
             "repo": "S01-Issuer/st0x.deploy",
@@ -1782,6 +1764,24 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 673,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/673",
+      "title": "Mutation pass: #670 at 4ff8104eb4d659390e31b9e7eb2580b209116d89"
+    },
+    {
+      "repo": "rainlanguage/rain.factory",
+      "number": 310,
+      "url": "https://github.com/rainlanguage/rain.factory/issues/310",
+      "title": "Mutation pass: #309 at d5b9343ecfac36e006edc28540734ce5adadb710"
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 421,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/421",
+      "title": "Mutation pass: #420 at 62e2095a51fe8b1ea9e1a2b7ef6350fd585df57e"
+    },
     {
       "repo": "S01-Issuer/st0x.deploy",
       "number": 668,
@@ -4837,12 +4837,6 @@
       "title": "Vaultless Phase 2: SDK Validation Guards"
     },
     {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 2403,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2403",
-      "title": "Vaultless Phase 1: Settings & Validation"
-    },
-    {
       "repo": "rainlanguage/specs",
       "number": 43,
       "url": "https://github.com/rainlanguage/specs/issues/43",
@@ -6329,7 +6323,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 74,
+    "unvetted": 71,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6340,16 +6334,16 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 168,
+    "totalProducerPrs": 165,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 753,
+    "uncoveredIssues": 755,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 888
+    "openIssues": 889
   },
   "ages": {
     "openIssues": {
-      "meanDays": 318.1,
+      "meanDays": 317.8,
       "medianDays": 151.7,
       "oldestDays": 1050.7
     }
@@ -6384,6 +6378,16 @@
         "https://github.com/cyclofinance/cyclo.site/pull/294"
       ],
       "createdAtMs": 1755095768000
+    },
+    {
+      "repo": "rainlanguage/raindex.deploy",
+      "number": 2403,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2403",
+      "title": "Vaultless Phase 1: Settings & Validation",
+      "prs": [
+        "https://github.com/rainlanguage/raindex.deploy/pull/2411"
+      ],
+      "createdAtMs": 1768897665000
     },
     {
       "repo": "rainlanguage/raindex.deploy",
@@ -7492,34 +7496,14 @@
       "createdAtMs": 1796054993000
     },
     {
-      "repo": "S01-Issuer/st0x.deploy",
-      "number": 665,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/665",
-      "title": "Mutation pass: #658 at 124d5cd94e780558e077c27ba15b42afe7c5aeea",
+      "repo": "rainlanguage/rain.factory",
+      "number": 311,
+      "url": "https://github.com/rainlanguage/rain.factory/issues/311",
+      "title": "Registry beacon proxy suites carry one implementation for every chain",
       "prs": [
-        "https://github.com/S01-Issuer/st0x.deploy/pull/671"
+        "https://github.com/rainlanguage/rain.factory/pull/312"
       ],
-      "createdAtMs": 1796058045000
-    },
-    {
-      "repo": "rainlanguage/rain.deploy",
-      "number": 419,
-      "url": "https://github.com/rainlanguage/rain.deploy/issues/419",
-      "title": "derivedBytecodeHash is unreachable from libraries: move it with DerivedDeploy into LibRainDeploy",
-      "prs": [
-        "https://github.com/rainlanguage/rain.deploy/pull/420"
-      ],
-      "createdAtMs": 1796065363000
-    },
-    {
-      "repo": "S01-Issuer/st0x.deploy",
-      "number": 669,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/669",
-      "title": "Rename underlying \"symbol\" to \"ticker\" in IStoxUnderlyingV2",
-      "prs": [
-        "https://github.com/S01-Issuer/st0x.deploy/pull/670"
-      ],
-      "createdAtMs": 1796116950000
+      "createdAtMs": 1796124295000
     },
     {
       "repo": "rainlanguage/dotrain",
@@ -9608,14 +9592,6 @@
       "title": "Add `vaultless` field to order input/output spec",
       "prs": [],
       "createdAtMs": 1768897393000
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 2403,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2403",
-      "title": "Vaultless Phase 1: Settings & Validation",
-      "prs": [],
-      "createdAtMs": 1768897665000
     },
     {
       "repo": "rainlanguage/raindex.deploy",
@@ -13696,6 +13672,30 @@
       "title": "LibTimelockRoleRevoke accepts an empty role set: no-op batch, id ignores target and account, post-check passes vacuously",
       "prs": [],
       "createdAtMs": 1796066587000
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 421,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/421",
+      "title": "Mutation pass: #420 at 62e2095a51fe8b1ea9e1a2b7ef6350fd585df57e",
+      "prs": [],
+      "createdAtMs": 1796121165000
+    },
+    {
+      "repo": "rainlanguage/rain.factory",
+      "number": 310,
+      "url": "https://github.com/rainlanguage/rain.factory/issues/310",
+      "title": "Mutation pass: #309 at d5b9343ecfac36e006edc28540734ce5adadb710",
+      "prs": [],
+      "createdAtMs": 1796123386000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 673,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/673",
+      "title": "Mutation pass: #670 at 4ff8104eb4d659390e31b9e7eb2580b209116d89",
+      "prs": [],
+      "createdAtMs": 1796124548000
     }
   ]
 }
