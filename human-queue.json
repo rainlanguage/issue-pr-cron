@@ -637,8 +637,14 @@
         ]
       },
       "un-vetted": {
-        "count": 71,
+        "count": 72,
         "prs": [
+          {
+            "repo": "S01-Issuer/st0x.deploy",
+            "number": 670,
+            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/670",
+            "title": "Rename underlying symbol to ticker in IStoxUnderlyingV2"
+          },
           {
             "repo": "rainlanguage/rain.deploy",
             "number": 420,
@@ -4951,6 +4957,12 @@
       "title": "Link the abstractions of DotrainRegistry, DotrainOrder and DotrainOrderGui"
     },
     {
+      "repo": "rainlanguage/sqlite-web",
+      "number": 3,
+      "url": "https://github.com/rainlanguage/sqlite-web/issues/3",
+      "title": "Move rust logic to `/crates` and typescript logic to `/packages`"
+    },
+    {
       "repo": "S01-Issuer/Albion-issuance-site",
       "number": 86,
       "url": "https://github.com/S01-Issuer/Albion-issuance-site/issues/86",
@@ -6299,7 +6311,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 71,
+    "unvetted": 72,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6310,18 +6322,18 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 165,
+    "totalProducerPrs": 166,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 751,
+    "uncoveredIssues": 752,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 887
+    "openIssues": 888
   },
   "ages": {
     "openIssues": {
-      "meanDays": 318.4,
-      "medianDays": 151.8,
-      "oldestDays": 1050.6
+      "meanDays": 318.1,
+      "medianDays": 151.7,
+      "oldestDays": 1050.7
     }
   },
   "issueWorklist": [
@@ -6354,16 +6366,6 @@
         "https://github.com/cyclofinance/cyclo.site/pull/294"
       ],
       "createdAtMs": 1755095768000
-    },
-    {
-      "repo": "rainlanguage/sqlite-web",
-      "number": 3,
-      "url": "https://github.com/rainlanguage/sqlite-web/issues/3",
-      "title": "Move rust logic to `/crates` and typescript logic to `/packages`",
-      "prs": [
-        "https://github.com/rainlanguage/sqlite-web/pull/26"
-      ],
-      "createdAtMs": 1756188528000
     },
     {
       "repo": "rainlanguage/rain.strategies",
@@ -7500,6 +7502,16 @@
         "https://github.com/rainlanguage/rain.deploy/pull/420"
       ],
       "createdAtMs": 1796065363000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 669,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/669",
+      "title": "Rename underlying \"symbol\" to \"ticker\" in IStoxUnderlyingV2",
+      "prs": [
+        "https://github.com/S01-Issuer/st0x.deploy/pull/670"
+      ],
+      "createdAtMs": 1796116950000
     },
     {
       "repo": "rainlanguage/dotrain",
@@ -9404,6 +9416,14 @@
       "title": "Optimize AbiCoder instantiation to use singleton pattern",
       "prs": [],
       "createdAtMs": 1755785983000
+    },
+    {
+      "repo": "rainlanguage/sqlite-web",
+      "number": 3,
+      "url": "https://github.com/rainlanguage/sqlite-web/issues/3",
+      "title": "Move rust logic to `/crates` and typescript logic to `/packages`",
+      "prs": [],
+      "createdAtMs": 1756188528000
     },
     {
       "repo": "rainlanguage/raindex.deploy",
