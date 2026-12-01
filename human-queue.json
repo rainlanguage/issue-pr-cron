@@ -637,8 +637,20 @@
         ]
       },
       "un-vetted": {
-        "count": 72,
+        "count": 74,
         "prs": [
+          {
+            "repo": "S01-Issuer/st0x.deploy",
+            "number": 672,
+            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/672",
+            "title": "Record the #664 mutation scan (39/39 killed)"
+          },
+          {
+            "repo": "S01-Issuer/st0x.deploy",
+            "number": 671,
+            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/671",
+            "title": "Record the #665 mutation scan (30/30 killed)"
+          },
           {
             "repo": "S01-Issuer/st0x.deploy",
             "number": 670,
@@ -1789,22 +1801,10 @@
       "title": "Mutation pass: #661 at 72e3a19f205080273dd0ba23f14a31833016c885"
     },
     {
-      "repo": "S01-Issuer/st0x.deploy",
-      "number": 665,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/665",
-      "title": "Mutation pass: #658 at 124d5cd94e780558e077c27ba15b42afe7c5aeea"
-    },
-    {
       "repo": "rainlanguage/rain.deploy",
       "number": 417,
       "url": "https://github.com/rainlanguage/rain.deploy/issues/417",
       "title": "Mutation pass: #415 at f8bd2750f67bb5e885ab4d50035f49e55d358de2"
-    },
-    {
-      "repo": "S01-Issuer/st0x.deploy",
-      "number": 664,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/664",
-      "title": "Mutation pass: #605 at 9317702de531f25073e38312dfb84eead7841869"
     },
     {
       "repo": "S01-Issuer/st0x.deploy",
@@ -4838,9 +4838,27 @@
     },
     {
       "repo": "rainlanguage/raindex.deploy",
+      "number": 2403,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2403",
+      "title": "Vaultless Phase 1: Settings & Validation"
+    },
+    {
+      "repo": "rainlanguage/specs",
+      "number": 43,
+      "url": "https://github.com/rainlanguage/specs/issues/43",
+      "title": "Add `vaultless` field to order input/output spec"
+    },
+    {
+      "repo": "rainlanguage/raindex.deploy",
       "number": 2402,
       "url": "https://github.com/rainlanguage/raindex.deploy/issues/2402",
       "title": "Vaultless Orders (Direct Trading) - V6 Feature Implementation"
+    },
+    {
+      "repo": "rainlanguage/rain.strategies",
+      "number": 73,
+      "url": "https://github.com/rainlanguage/rain.strategies/issues/73",
+      "title": "Update orderbook contract addresses to V6"
     },
     {
       "repo": "rainlanguage/raindex.deploy",
@@ -6311,7 +6329,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 72,
+    "unvetted": 74,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6322,9 +6340,9 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 166,
+    "totalProducerPrs": 168,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 752,
+    "uncoveredIssues": 753,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 888
@@ -6366,36 +6384,6 @@
         "https://github.com/cyclofinance/cyclo.site/pull/294"
       ],
       "createdAtMs": 1755095768000
-    },
-    {
-      "repo": "rainlanguage/rain.strategies",
-      "number": 73,
-      "url": "https://github.com/rainlanguage/rain.strategies/issues/73",
-      "title": "Update orderbook contract addresses to V6",
-      "prs": [
-        "https://github.com/rainlanguage/rain.strategies/pull/74"
-      ],
-      "createdAtMs": 1767954287000
-    },
-    {
-      "repo": "rainlanguage/specs",
-      "number": 43,
-      "url": "https://github.com/rainlanguage/specs/issues/43",
-      "title": "Add `vaultless` field to order input/output spec",
-      "prs": [
-        "https://github.com/rainlanguage/specs/pull/44"
-      ],
-      "createdAtMs": 1768897393000
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 2403,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2403",
-      "title": "Vaultless Phase 1: Settings & Validation",
-      "prs": [
-        "https://github.com/rainlanguage/raindex.deploy/pull/2411"
-      ],
-      "createdAtMs": 1768897665000
     },
     {
       "repo": "rainlanguage/raindex.deploy",
@@ -7492,6 +7480,26 @@
         "https://github.com/rainlanguage/rainix/pull/466"
       ],
       "createdAtMs": 1795763511000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 664,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/664",
+      "title": "Mutation pass: #605 at 9317702de531f25073e38312dfb84eead7841869",
+      "prs": [
+        "https://github.com/S01-Issuer/st0x.deploy/pull/672"
+      ],
+      "createdAtMs": 1796054993000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 665,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/665",
+      "title": "Mutation pass: #658 at 124d5cd94e780558e077c27ba15b42afe7c5aeea",
+      "prs": [
+        "https://github.com/S01-Issuer/st0x.deploy/pull/671"
+      ],
+      "createdAtMs": 1796058045000
     },
     {
       "repo": "rainlanguage/rain.deploy",
@@ -9578,12 +9586,36 @@
       "createdAtMs": 1767882177000
     },
     {
+      "repo": "rainlanguage/rain.strategies",
+      "number": 73,
+      "url": "https://github.com/rainlanguage/rain.strategies/issues/73",
+      "title": "Update orderbook contract addresses to V6",
+      "prs": [],
+      "createdAtMs": 1767954287000
+    },
+    {
       "repo": "rainlanguage/raindex.deploy",
       "number": 2402,
       "url": "https://github.com/rainlanguage/raindex.deploy/issues/2402",
       "title": "Vaultless Orders (Direct Trading) - V6 Feature Implementation",
       "prs": [],
       "createdAtMs": 1768897271000
+    },
+    {
+      "repo": "rainlanguage/specs",
+      "number": 43,
+      "url": "https://github.com/rainlanguage/specs/issues/43",
+      "title": "Add `vaultless` field to order input/output spec",
+      "prs": [],
+      "createdAtMs": 1768897393000
+    },
+    {
+      "repo": "rainlanguage/raindex.deploy",
+      "number": 2403,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2403",
+      "title": "Vaultless Phase 1: Settings & Validation",
+      "prs": [],
+      "createdAtMs": 1768897665000
     },
     {
       "repo": "rainlanguage/raindex.deploy",
@@ -13634,28 +13666,12 @@
       "createdAtMs": 1796053809000
     },
     {
-      "repo": "S01-Issuer/st0x.deploy",
-      "number": 664,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/664",
-      "title": "Mutation pass: #605 at 9317702de531f25073e38312dfb84eead7841869",
-      "prs": [],
-      "createdAtMs": 1796054993000
-    },
-    {
       "repo": "rainlanguage/rain.deploy",
       "number": 417,
       "url": "https://github.com/rainlanguage/rain.deploy/issues/417",
       "title": "Mutation pass: #415 at f8bd2750f67bb5e885ab4d50035f49e55d358de2",
       "prs": [],
       "createdAtMs": 1796057952000
-    },
-    {
-      "repo": "S01-Issuer/st0x.deploy",
-      "number": 665,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/665",
-      "title": "Mutation pass: #658 at 124d5cd94e780558e077c27ba15b42afe7c5aeea",
-      "prs": [],
-      "createdAtMs": 1796058045000
     },
     {
       "repo": "S01-Issuer/st0x.deploy",
