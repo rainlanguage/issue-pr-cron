@@ -641,6 +641,18 @@
         "prs": [
           {
             "repo": "S01-Issuer/st0x.deploy",
+            "number": 676,
+            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/676",
+            "title": "Pin the authoriser clone address (#662 mutation scan)"
+          },
+          {
+            "repo": "S01-Issuer/st0x.deploy",
+            "number": 674,
+            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/674",
+            "title": "Refuse an empty revoke role set (#668) and record the #666 mutation scan"
+          },
+          {
+            "repo": "S01-Issuer/st0x.deploy",
             "number": 672,
             "url": "https://github.com/S01-Issuer/st0x.deploy/pull/672",
             "title": "Record the #664 mutation scan (39/39 killed)"
@@ -650,12 +662,6 @@
             "number": 656,
             "url": "https://github.com/S01-Issuer/st0x.deploy/pull/656",
             "title": "Resolve token and orchestrator beacon names to each chain's live beacons"
-          },
-          {
-            "repo": "S01-Issuer/st0x.deploy",
-            "number": 655,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/655",
-            "title": "Add single-field underlying setters"
           },
           {
             "repo": "rainlanguage/rainix",
@@ -692,12 +698,6 @@
             "number": 2971,
             "url": "https://github.com/rainlanguage/raindex.deploy/pull/2971",
             "title": "tokens-subgraph: (raindex, token) discovery across every recorded raindex"
-          },
-          {
-            "repo": "S01-Issuer/st0x.deploy",
-            "number": 593,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/593",
-            "title": "feat: live name, ticker and ISIN from snapshot plus per-token overrides"
           },
           {
             "repo": "rainlanguage/rainlang",
@@ -1759,6 +1759,18 @@
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
     {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 677,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/677",
+      "title": "Mutation pass: #593 at 1049edba5761d4fd0dce4263174dfc072cd55427"
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 675,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/675",
+      "title": "Mutation pass: #655 at 3fb8bb6d836c88982beb6069479ddf2f29d57fea"
+    },
+    {
       "repo": "rainlanguage/rain.factory",
       "number": 313,
       "url": "https://github.com/rainlanguage/rain.factory/issues/313",
@@ -1784,21 +1796,9 @@
     },
     {
       "repo": "S01-Issuer/st0x.deploy",
-      "number": 668,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/668",
-      "title": "LibTimelockRoleRevoke accepts an empty role set: no-op batch, id ignores target and account, post-check passes vacuously"
-    },
-    {
-      "repo": "S01-Issuer/st0x.deploy",
       "number": 667,
       "url": "https://github.com/S01-Issuer/st0x.deploy/issues/667",
       "title": "Mutation pass: #603 at 22e9d9d978f85fdd7a1315c4e0e7d297ab4a57eb"
-    },
-    {
-      "repo": "S01-Issuer/st0x.deploy",
-      "number": 666,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/666",
-      "title": "Mutation pass: #661 at 72e3a19f205080273dd0ba23f14a31833016c885"
     },
     {
       "repo": "rainlanguage/rain.deploy",
@@ -4789,6 +4789,12 @@
       "title": "Dynamic Chunking for Local DB Sync"
     },
     {
+      "repo": "rainlanguage/raindex.deploy",
+      "number": 2425,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2425",
+      "title": "Token Selection Dropdown Loading Issues"
+    },
+    {
       "repo": "S01-Issuer/st0x-rewards",
       "number": 4,
       "url": "https://github.com/S01-Issuer/st0x-rewards/issues/4",
@@ -4835,6 +4841,12 @@
       "number": 2404,
       "url": "https://github.com/rainlanguage/raindex.deploy/issues/2404",
       "title": "Vaultless Phase 2: SDK Validation Guards"
+    },
+    {
+      "repo": "rainlanguage/raindex.deploy",
+      "number": 2403,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2403",
+      "title": "Vaultless Phase 1: Settings & Validation"
     },
     {
       "repo": "rainlanguage/specs",
@@ -6336,16 +6348,16 @@
     "leaks": 0,
     "totalProducerPrs": 164,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 756,
+    "uncoveredIssues": 758,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 889
+    "openIssues": 890
   },
   "ages": {
     "openIssues": {
       "meanDays": 317.8,
-      "medianDays": 151.7,
-      "oldestDays": 1050.8
+      "medianDays": 151.2,
+      "oldestDays": 1051.2
     }
   },
   "issueWorklist": [
@@ -6378,26 +6390,6 @@
         "https://github.com/cyclofinance/cyclo.site/pull/294"
       ],
       "createdAtMs": 1755095768000
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 2403,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2403",
-      "title": "Vaultless Phase 1: Settings & Validation",
-      "prs": [
-        "https://github.com/rainlanguage/raindex.deploy/pull/2411"
-      ],
-      "createdAtMs": 1768897665000
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 2425,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2425",
-      "title": "Token Selection Dropdown Loading Issues",
-      "prs": [
-        "https://github.com/rainlanguage/raindex.deploy/pull/2428"
-      ],
-      "createdAtMs": 1769962825000
     },
     {
       "repo": "rainlanguage/raindex.deploy",
@@ -7446,16 +7438,6 @@
       "createdAtMs": 1794242132000
     },
     {
-      "repo": "S01-Issuer/st0x.deploy",
-      "number": 592,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/592",
-      "title": "Tokens read their current name, ticker and ISIN live from a snapshot plus per-token overrides",
-      "prs": [
-        "https://github.com/S01-Issuer/st0x.deploy/pull/593"
-      ],
-      "createdAtMs": 1794483068000
-    },
-    {
       "repo": "rainlanguage/rain-org-health",
       "number": 248,
       "url": "https://github.com/rainlanguage/rain-org-health/issues/248",
@@ -7494,6 +7476,26 @@
         "https://github.com/S01-Issuer/st0x.deploy/pull/672"
       ],
       "createdAtMs": 1796054993000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 666,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/666",
+      "title": "Mutation pass: #661 at 72e3a19f205080273dd0ba23f14a31833016c885",
+      "prs": [
+        "https://github.com/S01-Issuer/st0x.deploy/pull/674"
+      ],
+      "createdAtMs": 1796061934000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 668,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/668",
+      "title": "LibTimelockRoleRevoke accepts an empty role set: no-op batch, id ignores target and account, post-check passes vacuously",
+      "prs": [
+        "https://github.com/S01-Issuer/st0x.deploy/pull/674"
+      ],
+      "createdAtMs": 1796066587000
     },
     {
       "repo": "rainlanguage/dotrain",
@@ -9585,6 +9587,14 @@
     },
     {
       "repo": "rainlanguage/raindex.deploy",
+      "number": 2403,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2403",
+      "title": "Vaultless Phase 1: Settings & Validation",
+      "prs": [],
+      "createdAtMs": 1768897665000
+    },
+    {
+      "repo": "rainlanguage/raindex.deploy",
       "number": 2404,
       "url": "https://github.com/rainlanguage/raindex.deploy/issues/2404",
       "title": "Vaultless Phase 2: SDK Validation Guards",
@@ -9646,6 +9656,14 @@
       "title": "I migrated your subgraph to HyperIndex - 100x faster indexing",
       "prs": [],
       "createdAtMs": 1769700377000
+    },
+    {
+      "repo": "rainlanguage/raindex.deploy",
+      "number": 2425,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2425",
+      "title": "Token Selection Dropdown Loading Issues",
+      "prs": [],
+      "createdAtMs": 1769962825000
     },
     {
       "repo": "rainlanguage/raindex.deploy",
@@ -13641,27 +13659,11 @@
     },
     {
       "repo": "S01-Issuer/st0x.deploy",
-      "number": 666,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/666",
-      "title": "Mutation pass: #661 at 72e3a19f205080273dd0ba23f14a31833016c885",
-      "prs": [],
-      "createdAtMs": 1796061934000
-    },
-    {
-      "repo": "S01-Issuer/st0x.deploy",
       "number": 667,
       "url": "https://github.com/S01-Issuer/st0x.deploy/issues/667",
       "title": "Mutation pass: #603 at 22e9d9d978f85fdd7a1315c4e0e7d297ab4a57eb",
       "prs": [],
       "createdAtMs": 1796064263000
-    },
-    {
-      "repo": "S01-Issuer/st0x.deploy",
-      "number": 668,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/668",
-      "title": "LibTimelockRoleRevoke accepts an empty role set: no-op batch, id ignores target and account, post-check passes vacuously",
-      "prs": [],
-      "createdAtMs": 1796066587000
     },
     {
       "repo": "rainlanguage/rain.deploy",
@@ -13694,6 +13696,22 @@
       "title": "Mutation pass: #312 at 1a5529c915be8d14784def0adb333c098ee712b7",
       "prs": [],
       "createdAtMs": 1796125939000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 675,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/675",
+      "title": "Mutation pass: #655 at 3fb8bb6d836c88982beb6069479ddf2f29d57fea",
+      "prs": [],
+      "createdAtMs": 1796130422000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 677,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/677",
+      "title": "Mutation pass: #593 at 1049edba5761d4fd0dce4263174dfc072cd55427",
+      "prs": [],
+      "createdAtMs": 1796156530000
     }
   ]
 }
