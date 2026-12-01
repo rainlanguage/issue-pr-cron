@@ -637,14 +637,8 @@
         ]
       },
       "un-vetted": {
-        "count": 71,
+        "count": 70,
         "prs": [
-          {
-            "repo": "rainlanguage/rain.factory",
-            "number": 312,
-            "url": "https://github.com/rainlanguage/rain.factory/pull/312",
-            "title": "Registry beacon proxy: implementation per network"
-          },
           {
             "repo": "S01-Issuer/st0x.deploy",
             "number": 672,
@@ -1764,6 +1758,12 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "rainlanguage/rain.factory",
+      "number": 313,
+      "url": "https://github.com/rainlanguage/rain.factory/issues/313",
+      "title": "Mutation pass: #312 at 1a5529c915be8d14784def0adb333c098ee712b7"
+    },
     {
       "repo": "S01-Issuer/st0x.deploy",
       "number": 673,
@@ -6323,7 +6323,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 71,
+    "unvetted": 70,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6334,9 +6334,9 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 165,
+    "totalProducerPrs": 164,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 755,
+    "uncoveredIssues": 756,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 889
@@ -6345,7 +6345,7 @@
     "openIssues": {
       "meanDays": 317.8,
       "medianDays": 151.7,
-      "oldestDays": 1050.7
+      "oldestDays": 1050.8
     }
   },
   "issueWorklist": [
@@ -7494,16 +7494,6 @@
         "https://github.com/S01-Issuer/st0x.deploy/pull/672"
       ],
       "createdAtMs": 1796054993000
-    },
-    {
-      "repo": "rainlanguage/rain.factory",
-      "number": 311,
-      "url": "https://github.com/rainlanguage/rain.factory/issues/311",
-      "title": "Registry beacon proxy suites carry one implementation for every chain",
-      "prs": [
-        "https://github.com/rainlanguage/rain.factory/pull/312"
-      ],
-      "createdAtMs": 1796124295000
     },
     {
       "repo": "rainlanguage/dotrain",
@@ -13696,6 +13686,14 @@
       "title": "Mutation pass: #670 at 4ff8104eb4d659390e31b9e7eb2580b209116d89",
       "prs": [],
       "createdAtMs": 1796124548000
+    },
+    {
+      "repo": "rainlanguage/rain.factory",
+      "number": 313,
+      "url": "https://github.com/rainlanguage/rain.factory/issues/313",
+      "title": "Mutation pass: #312 at 1a5529c915be8d14784def0adb333c098ee712b7",
+      "prs": [],
+      "createdAtMs": 1796125939000
     }
   ]
 }
