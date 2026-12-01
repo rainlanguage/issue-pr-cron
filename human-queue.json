@@ -4784,6 +4784,12 @@
     },
     {
       "repo": "rainlanguage/raindex.deploy",
+      "number": 2444,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2444",
+      "title": "Add contract address field to MetaboardCfg"
+    },
+    {
+      "repo": "rainlanguage/raindex.deploy",
       "number": 2426,
       "url": "https://github.com/rainlanguage/raindex.deploy/issues/2426",
       "title": "Dynamic Chunking for Local DB Sync"
@@ -6348,15 +6354,15 @@
     "leaks": 0,
     "totalProducerPrs": 164,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 758,
+    "uncoveredIssues": 759,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 890
   },
   "ages": {
     "openIssues": {
-      "meanDays": 317.8,
-      "medianDays": 151.2,
+      "meanDays": 317.9,
+      "medianDays": 151.3,
       "oldestDays": 1051.2
     }
   },
@@ -6390,16 +6396,6 @@
         "https://github.com/cyclofinance/cyclo.site/pull/294"
       ],
       "createdAtMs": 1755095768000
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 2444,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2444",
-      "title": "Add contract address field to MetaboardCfg",
-      "prs": [
-        "https://github.com/rainlanguage/raindex.deploy/pull/2450"
-      ],
-      "createdAtMs": 1770708681000
     },
     {
       "repo": "rainlanguage/raindex.deploy",
@@ -9672,6 +9668,14 @@
       "title": "Dynamic Chunking for Local DB Sync",
       "prs": [],
       "createdAtMs": 1769962837000
+    },
+    {
+      "repo": "rainlanguage/raindex.deploy",
+      "number": 2444,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2444",
+      "title": "Add contract address field to MetaboardCfg",
+      "prs": [],
+      "createdAtMs": 1770708681000
     },
     {
       "repo": "rainlanguage/raindex.deploy",
