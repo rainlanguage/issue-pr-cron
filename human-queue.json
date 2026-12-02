@@ -637,19 +637,91 @@
         ]
       },
       "un-vetted": {
-        "count": 69,
+        "count": 79,
         "prs": [
+          {
+            "repo": "S01-Issuer/st0x.deploy",
+            "number": 697,
+            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/697",
+            "title": "Kill the #678 script-half mutation survivors"
+          },
+          {
+            "repo": "S01-Issuer/st0x.deploy",
+            "number": 696,
+            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/696",
+            "title": "Record the #667 mutation scan"
+          },
+          {
+            "repo": "rainlanguage/rain.deploy",
+            "number": 425,
+            "url": "https://github.com/rainlanguage/rain.deploy/pull/425",
+            "title": "Require every release on every supported network"
+          },
+          {
+            "repo": "rainlanguage/raindex.deploy",
+            "number": 2987,
+            "url": "https://github.com/rainlanguage/raindex.deploy/pull/2987",
+            "title": "Require every release on every supported network"
+          },
+          {
+            "repo": "S01-Issuer/st0x.deploy",
+            "number": 695,
+            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/695",
+            "title": "Require every release on every deployment network"
+          },
+          {
+            "repo": "rainlanguage/rain.math.float.deploy",
+            "number": 69,
+            "url": "https://github.com/rainlanguage/rain.math.float.deploy/pull/69",
+            "title": "Bump rain-deploy to 0.1.46"
+          },
+          {
+            "repo": "rainlanguage/rain.extrospection.deploy",
+            "number": 38,
+            "url": "https://github.com/rainlanguage/rain.extrospection.deploy/pull/38",
+            "title": "Bump rain-deploy to 0.1.46 and rain-extrospection to 0.1.33"
+          },
+          {
+            "repo": "S01-Issuer/st0x.deploy",
+            "number": 694,
+            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/694",
+            "title": "Record the #677 mutation scan"
+          },
+          {
+            "repo": "rainlanguage/rain.factory",
+            "number": 314,
+            "url": "https://github.com/rainlanguage/rain.factory/pull/314",
+            "title": "Bump rain.deploy to 0.1.46"
+          },
+          {
+            "repo": "rainlanguage/rain-org-health",
+            "number": 273,
+            "url": "https://github.com/rainlanguage/rain-org-health/pull/273",
+            "title": "fix(ci): retry failed Pages deploys and survive dropped scan crons"
+          },
+          {
+            "repo": "S01-Issuer/st0x.deploy",
+            "number": 693,
+            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/693",
+            "title": "Record the #675 mutation scan"
+          },
+          {
+            "repo": "rainlanguage/rainlang.deploy",
+            "number": 44,
+            "url": "https://github.com/rainlanguage/rainlang.deploy/pull/44",
+            "title": "Ship script/ in the soldeer package"
+          },
+          {
+            "repo": "rainlanguage/rain-org-health",
+            "number": 271,
+            "url": "https://github.com/rainlanguage/rain-org-health/pull/271",
+            "title": "Page-wide warning for every deployments section that cannot be built"
+          },
           {
             "repo": "rainlanguage/rain-org-health",
             "number": 267,
             "url": "https://github.com/rainlanguage/rain-org-health/pull/267",
             "title": "Warn when root has not approved the Safe or timelock in the registries"
-          },
-          {
-            "repo": "S01-Issuer/st0x.deploy",
-            "number": 687,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/687",
-            "title": "Service-signer revoke onto the root line head"
           },
           {
             "repo": "S01-Issuer/st0x.deploy",
@@ -892,12 +964,6 @@
             "title": "Deployments: live-track every state change the deleted st0x.deploy scripts set (#182)"
           },
           {
-            "repo": "rainlanguage/rainix",
-            "number": 391,
-            "url": "https://github.com/rainlanguage/rainix/pull/391",
-            "title": "Install the staged config from rainix, not from a script in every consumer"
-          },
-          {
             "repo": "rainlanguage/rain-org-health",
             "number": 181,
             "url": "https://github.com/rainlanguage/rain-org-health/pull/181",
@@ -998,12 +1064,6 @@
             "number": 316,
             "url": "https://github.com/rainlanguage/rainix/pull/316",
             "title": "ci(sol): build the tree .soldeerignore publishes, not the repo tree"
-          },
-          {
-            "repo": "rainlanguage/rainix",
-            "number": 315,
-            "url": "https://github.com/rainlanguage/rainix/pull/315",
-            "title": "ci: currency check sees files regeneration wrote but nothing committed"
           },
           {
             "repo": "rainlanguage/adversarial-mutation-test",
@@ -1753,6 +1813,30 @@
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
     {
+      "repo": "rainlanguage/rainix",
+      "number": 468,
+      "url": "https://github.com/rainlanguage/rainix/issues/468",
+      "title": "Mutation pass: #315 at e504a011fba5569230503fdbd4b2dc696d4b09b3"
+    },
+    {
+      "repo": "rainlanguage/rain-org-health",
+      "number": 270,
+      "url": "https://github.com/rainlanguage/rain-org-health/issues/270",
+      "title": "Mutation pass: #268 at 2c7755bebde6c136aa5542872f4322fb286de345"
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 689,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/689",
+      "title": "An old-order tQSEP artifact (onto EXECUTE_REVOKE_SERVICE_SIGNER) lands once #687's new order executes the revoke"
+    },
+    {
+      "repo": "rainlanguage/rainix",
+      "number": 467,
+      "url": "https://github.com/rainlanguage/rainix/issues/467",
+      "title": "Mutation pass: #391 at 50b5ead82e3b8435159abb4983671a0a7559d73a"
+    },
+    {
       "repo": "rainlanguage/rain-org-health",
       "number": 266,
       "url": "https://github.com/rainlanguage/rain-org-health/issues/266",
@@ -1819,28 +1903,10 @@
       "title": "Mutation pass: #624 at 927a92144dcf5b925646c6ba7a6e9017c51294e5"
     },
     {
-      "repo": "S01-Issuer/st0x.deploy",
-      "number": 677,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/677",
-      "title": "Mutation pass: #593 at 1049edba5761d4fd0dce4263174dfc072cd55427"
-    },
-    {
-      "repo": "S01-Issuer/st0x.deploy",
-      "number": 675,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/675",
-      "title": "Mutation pass: #655 at 3fb8bb6d836c88982beb6069479ddf2f29d57fea"
-    },
-    {
       "repo": "rainlanguage/rain.factory",
       "number": 313,
       "url": "https://github.com/rainlanguage/rain.factory/issues/313",
       "title": "Mutation pass: #312 at 1a5529c915be8d14784def0adb333c098ee712b7"
-    },
-    {
-      "repo": "S01-Issuer/st0x.deploy",
-      "number": 673,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/673",
-      "title": "Mutation pass: #670 at 4ff8104eb4d659390e31b9e7eb2580b209116d89"
     },
     {
       "repo": "rainlanguage/rain.factory",
@@ -1853,12 +1919,6 @@
       "number": 421,
       "url": "https://github.com/rainlanguage/rain.deploy/issues/421",
       "title": "Mutation pass: #420 at 62e2095a51fe8b1ea9e1a2b7ef6350fd585df57e"
-    },
-    {
-      "repo": "S01-Issuer/st0x.deploy",
-      "number": 667,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/667",
-      "title": "Mutation pass: #603 at 22e9d9d978f85fdd7a1315c4e0e7d297ab4a57eb"
     },
     {
       "repo": "rainlanguage/rain.deploy",
@@ -4585,6 +4645,12 @@
       "title": "Fork test: corporate-action authorizer permission grants on deployed infra"
     },
     {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 368,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/368",
+      "title": "[A17-4] [HIGH] Lock deposit submits with minSharesOut=0n; no price-freshness gate"
+    },
+    {
       "repo": "rainlanguage/rainix",
       "number": 123,
       "url": "https://github.com/rainlanguage/rainix/issues/123",
@@ -4763,12 +4829,6 @@
       "number": 34,
       "url": "https://github.com/S01-Issuer/st0x.deploy/issues/34",
       "title": "Prod token test: verify authorizer is set and consistent across vaults"
-    },
-    {
-      "repo": "S01-Issuer/st0x.deploy",
-      "number": 32,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/32",
-      "title": "V2 OARV deployer beacons bricked on Base"
     },
     {
       "repo": "cyclofinance/cyclo.site",
@@ -5063,6 +5123,12 @@
       "number": 86,
       "url": "https://github.com/S01-Issuer/Albion-issuance-site/issues/86",
       "title": "Optimize AbiCoder instantiation to use singleton pattern"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 237,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/237",
+      "title": "show when a position could be reupped for more cytoken"
     },
     {
       "repo": "rainlanguage/rain.dex.solve",
@@ -6407,7 +6473,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 69,
+    "unvetted": 79,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6418,18 +6484,18 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 163,
+    "totalProducerPrs": 173,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 771,
+    "uncoveredIssues": 772,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 898
+    "openIssues": 901
   },
   "ages": {
     "openIssues": {
-      "meanDays": 315.6,
-      "medianDays": 150.8,
-      "oldestDays": 1051.8
+      "meanDays": 314.6,
+      "medianDays": 151.1,
+      "oldestDays": 1052.2
     }
   },
   "issueWorklist": [
@@ -6452,16 +6518,6 @@
         "https://github.com/rainlanguage/raindex.deploy/pull/2721"
       ],
       "createdAtMs": 1753806592000
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
-      "number": 237,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/237",
-      "title": "show when a position could be reupped for more cytoken",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/294"
-      ],
-      "createdAtMs": 1755095768000
     },
     {
       "repo": "cyclofinance/cyclo.site",
@@ -6843,16 +6899,6 @@
         "https://github.com/cyclofinance/cyclo.site/pull/407"
       ],
       "createdAtMs": 1777376383000
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
-      "number": 368,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/368",
-      "title": "[A17-4] [HIGH] Lock deposit submits with minSharesOut=0n; no price-freshness gate",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/369"
-      ],
-      "createdAtMs": 1777897849000
     },
     {
       "repo": "cyclofinance/cyclo.site",
@@ -7350,16 +7396,6 @@
       "createdAtMs": 1787802834000
     },
     {
-      "repo": "rainlanguage/rainix",
-      "number": 390,
-      "url": "https://github.com/rainlanguage/rainix/issues/390",
-      "title": "Ship the .staged-config install step as a rainix action instead of 38 copies of script/build.sh",
-      "prs": [
-        "https://github.com/rainlanguage/rainix/pull/391"
-      ],
-      "createdAtMs": 1789589007000
-    },
-    {
       "repo": "rainlanguage/rain-org-health",
       "number": 182,
       "url": "https://github.com/rainlanguage/rain-org-health/issues/182",
@@ -7518,6 +7554,56 @@
         "https://github.com/rainlanguage/rainix/pull/466"
       ],
       "createdAtMs": 1795763511000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 667,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/667",
+      "title": "Mutation pass: #603 at 22e9d9d978f85fdd7a1315c4e0e7d297ab4a57eb",
+      "prs": [
+        "https://github.com/S01-Issuer/st0x.deploy/pull/696"
+      ],
+      "createdAtMs": 1796064263000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 675,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/675",
+      "title": "Mutation pass: #655 at 3fb8bb6d836c88982beb6069479ddf2f29d57fea",
+      "prs": [
+        "https://github.com/S01-Issuer/st0x.deploy/pull/693"
+      ],
+      "createdAtMs": 1796130422000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 677,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/677",
+      "title": "Mutation pass: #593 at 1049edba5761d4fd0dce4263174dfc072cd55427",
+      "prs": [
+        "https://github.com/S01-Issuer/st0x.deploy/pull/694"
+      ],
+      "createdAtMs": 1796156530000
+    },
+    {
+      "repo": "rainlanguage/rain-org-health",
+      "number": 269,
+      "url": "https://github.com/rainlanguage/rain-org-health/issues/269",
+      "title": "A section that can't be built raises a page-wide warning",
+      "prs": [
+        "https://github.com/rainlanguage/rain-org-health/pull/271"
+      ],
+      "createdAtMs": 1796223352000
+    },
+    {
+      "repo": "rainlanguage/rain-org-health",
+      "number": 272,
+      "url": "https://github.com/rainlanguage/rain-org-health/issues/272",
+      "title": "A failed Pages deploy or a dropped scheduled scan leaves the dashboard stale for hours",
+      "prs": [
+        "https://github.com/rainlanguage/rain-org-health/pull/273"
+      ],
+      "createdAtMs": 1796229613000
     },
     {
       "repo": "rainlanguage/dotrain",
@@ -9416,6 +9502,14 @@
       "createdAtMs": 1755089732000
     },
     {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 237,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/237",
+      "title": "show when a position could be reupped for more cytoken",
+      "prs": [],
+      "createdAtMs": 1755095768000
+    },
+    {
       "repo": "S01-Issuer/Albion-issuance-site",
       "number": 86,
       "url": "https://github.com/S01-Issuer/Albion-issuance-site/issues/86",
@@ -9809,14 +9903,6 @@
     },
     {
       "repo": "S01-Issuer/st0x.deploy",
-      "number": 32,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/32",
-      "title": "V2 OARV deployer beacons bricked on Base",
-      "prs": [],
-      "createdAtMs": 1776008868000
-    },
-    {
-      "repo": "S01-Issuer/st0x.deploy",
       "number": 34,
       "url": "https://github.com/S01-Issuer/st0x.deploy/issues/34",
       "title": "Prod token test: verify authorizer is set and consistent across vaults",
@@ -10062,6 +10148,14 @@
       "title": "headless chromium does not capture fully-rendered SPA output",
       "prs": [],
       "createdAtMs": 1777890539000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 368,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/368",
+      "title": "[A17-4] [HIGH] Lock deposit submits with minSharesOut=0n; no price-freshness gate",
+      "prs": [],
+      "createdAtMs": 1777897849000
     },
     {
       "repo": "S01-Issuer/st0x.deploy",
@@ -13696,14 +13790,6 @@
       "createdAtMs": 1796057952000
     },
     {
-      "repo": "S01-Issuer/st0x.deploy",
-      "number": 667,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/667",
-      "title": "Mutation pass: #603 at 22e9d9d978f85fdd7a1315c4e0e7d297ab4a57eb",
-      "prs": [],
-      "createdAtMs": 1796064263000
-    },
-    {
       "repo": "rainlanguage/rain.deploy",
       "number": 421,
       "url": "https://github.com/rainlanguage/rain.deploy/issues/421",
@@ -13720,36 +13806,12 @@
       "createdAtMs": 1796123386000
     },
     {
-      "repo": "S01-Issuer/st0x.deploy",
-      "number": 673,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/673",
-      "title": "Mutation pass: #670 at 4ff8104eb4d659390e31b9e7eb2580b209116d89",
-      "prs": [],
-      "createdAtMs": 1796124548000
-    },
-    {
       "repo": "rainlanguage/rain.factory",
       "number": 313,
       "url": "https://github.com/rainlanguage/rain.factory/issues/313",
       "title": "Mutation pass: #312 at 1a5529c915be8d14784def0adb333c098ee712b7",
       "prs": [],
       "createdAtMs": 1796125939000
-    },
-    {
-      "repo": "S01-Issuer/st0x.deploy",
-      "number": 675,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/675",
-      "title": "Mutation pass: #655 at 3fb8bb6d836c88982beb6069479ddf2f29d57fea",
-      "prs": [],
-      "createdAtMs": 1796130422000
-    },
-    {
-      "repo": "S01-Issuer/st0x.deploy",
-      "number": 677,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/677",
-      "title": "Mutation pass: #593 at 1049edba5761d4fd0dce4263174dfc072cd55427",
-      "prs": [],
-      "createdAtMs": 1796156530000
     },
     {
       "repo": "S01-Issuer/st0x.deploy",
@@ -13838,6 +13900,38 @@
       "title": "Mutation pass: #265 at 8dc18be50a5db7f10b1f47fad3d29c38342a7439",
       "prs": [],
       "createdAtMs": 1796210057000
+    },
+    {
+      "repo": "rainlanguage/rainix",
+      "number": 467,
+      "url": "https://github.com/rainlanguage/rainix/issues/467",
+      "title": "Mutation pass: #391 at 50b5ead82e3b8435159abb4983671a0a7559d73a",
+      "prs": [],
+      "createdAtMs": 1796222150000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 689,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/689",
+      "title": "An old-order tQSEP artifact (onto EXECUTE_REVOKE_SERVICE_SIGNER) lands once #687's new order executes the revoke",
+      "prs": [],
+      "createdAtMs": 1796222918000
+    },
+    {
+      "repo": "rainlanguage/rain-org-health",
+      "number": 270,
+      "url": "https://github.com/rainlanguage/rain-org-health/issues/270",
+      "title": "Mutation pass: #268 at 2c7755bebde6c136aa5542872f4322fb286de345",
+      "prs": [],
+      "createdAtMs": 1796223398000
+    },
+    {
+      "repo": "rainlanguage/rainix",
+      "number": 468,
+      "url": "https://github.com/rainlanguage/rainix/issues/468",
+      "title": "Mutation pass: #315 at e504a011fba5569230503fdbd4b2dc696d4b09b3",
+      "prs": [],
+      "createdAtMs": 1796223839000
     }
   ]
 }
