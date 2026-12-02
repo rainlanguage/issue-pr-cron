@@ -637,8 +637,20 @@
         ]
       },
       "un-vetted": {
-        "count": 67,
+        "count": 69,
         "prs": [
+          {
+            "repo": "rainlanguage/rain-org-health",
+            "number": 267,
+            "url": "https://github.com/rainlanguage/rain-org-health/pull/267",
+            "title": "Warn when root has not approved the Safe or timelock in the registries"
+          },
+          {
+            "repo": "S01-Issuer/st0x.deploy",
+            "number": 687,
+            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/687",
+            "title": "Service-signer revoke onto the root line head"
+          },
           {
             "repo": "S01-Issuer/st0x.deploy",
             "number": 656,
@@ -4796,6 +4808,12 @@
     },
     {
       "repo": "rainlanguage/raindex.deploy",
+      "number": 2481,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2481",
+      "title": "Show associated orders and counterparty trades for take orders/clears"
+    },
+    {
+      "repo": "rainlanguage/raindex.deploy",
       "number": 2471,
       "url": "https://github.com/rainlanguage/raindex.deploy/issues/2471",
       "title": "Extract RaindexOrderBuilder from js_api into common crate"
@@ -6389,7 +6407,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 67,
+    "unvetted": 69,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6400,9 +6418,9 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 161,
+    "totalProducerPrs": 163,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 770,
+    "uncoveredIssues": 771,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 898
@@ -6410,8 +6428,8 @@
   "ages": {
     "openIssues": {
       "meanDays": 315.6,
-      "medianDays": 150.7,
-      "oldestDays": 1051.7
+      "medianDays": 150.8,
+      "oldestDays": 1051.8
     }
   },
   "issueWorklist": [
@@ -6444,16 +6462,6 @@
         "https://github.com/cyclofinance/cyclo.site/pull/294"
       ],
       "createdAtMs": 1755095768000
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 2481,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2481",
-      "title": "Show associated orders and counterparty trades for take orders/clears",
-      "prs": [
-        "https://github.com/rainlanguage/raindex.deploy/pull/2484"
-      ],
-      "createdAtMs": 1772039316000
     },
     {
       "repo": "cyclofinance/cyclo.site",
@@ -9742,6 +9750,14 @@
       "title": "Extract RaindexOrderBuilder from js_api into common crate",
       "prs": [],
       "createdAtMs": 1771502366000
+    },
+    {
+      "repo": "rainlanguage/raindex.deploy",
+      "number": 2481,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2481",
+      "title": "Show associated orders and counterparty trades for take orders/clears",
+      "prs": [],
+      "createdAtMs": 1772039316000
     },
     {
       "repo": "rainlanguage/raindex.deploy",
