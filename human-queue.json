@@ -4646,6 +4646,12 @@
     },
     {
       "repo": "cyclofinance/cyclo.site",
+      "number": 370,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/370",
+      "title": "Fork-test cyclo.site/stores.ts token config against on-chain contracts"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
       "number": 368,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/368",
       "title": "[A17-4] [HIGH] Lock deposit submits with minSharesOut=0n; no price-freshness gate"
@@ -6486,7 +6492,7 @@
     "leaks": 0,
     "totalProducerPrs": 173,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 772,
+    "uncoveredIssues": 773,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 901
@@ -6494,7 +6500,7 @@
   "ages": {
     "openIssues": {
       "meanDays": 314.6,
-      "medianDays": 151.1,
+      "medianDays": 151.2,
       "oldestDays": 1052.2
     }
   },
@@ -6899,16 +6905,6 @@
         "https://github.com/cyclofinance/cyclo.site/pull/407"
       ],
       "createdAtMs": 1777376383000
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
-      "number": 370,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/370",
-      "title": "Fork-test cyclo.site/stores.ts token config against on-chain contracts",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.sol/pull/42"
-      ],
-      "createdAtMs": 1777899231000
     },
     {
       "repo": "rainlanguage/flow",
@@ -10156,6 +10152,14 @@
       "title": "[A17-4] [HIGH] Lock deposit submits with minSharesOut=0n; no price-freshness gate",
       "prs": [],
       "createdAtMs": 1777897849000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 370,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/370",
+      "title": "Fork-test cyclo.site/stores.ts token config against on-chain contracts",
+      "prs": [],
+      "createdAtMs": 1777899231000
     },
     {
       "repo": "S01-Issuer/st0x.deploy",
