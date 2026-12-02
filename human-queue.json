@@ -637,7 +637,7 @@
         ]
       },
       "un-vetted": {
-        "count": 70,
+        "count": 69,
         "prs": [
           {
             "repo": "S01-Issuer/st0x.deploy",
@@ -650,12 +650,6 @@
             "number": 674,
             "url": "https://github.com/S01-Issuer/st0x.deploy/pull/674",
             "title": "Refuse an empty revoke role set (#668) and record the #666 mutation scan"
-          },
-          {
-            "repo": "S01-Issuer/st0x.deploy",
-            "number": 672,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/672",
-            "title": "Record the #664 mutation scan (39/39 killed)"
           },
           {
             "repo": "S01-Issuer/st0x.deploy",
@@ -1758,6 +1752,12 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 678,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/678",
+      "title": "Mutation pass: #624 at 927a92144dcf5b925646c6ba7a6e9017c51294e5"
+    },
     {
       "repo": "S01-Issuer/st0x.deploy",
       "number": 677,
@@ -4748,12 +4748,6 @@
     },
     {
       "repo": "rainlanguage/raindex.deploy",
-      "number": 2481,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2481",
-      "title": "Show associated orders and counterparty trades for take orders/clears"
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
       "number": 2471,
       "url": "https://github.com/rainlanguage/raindex.deploy/issues/2471",
       "title": "Extract RaindexOrderBuilder from js_api into common crate"
@@ -6347,7 +6341,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 70,
+    "unvetted": 69,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6358,7 +6352,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 164,
+    "totalProducerPrs": 163,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 760,
     "designPresentable": 4,
@@ -6367,7 +6361,7 @@
   },
   "ages": {
     "openIssues": {
-      "meanDays": 318.3,
+      "meanDays": 318.4,
       "medianDays": 151.7,
       "oldestDays": 1051.7
     }
@@ -6402,6 +6396,16 @@
         "https://github.com/cyclofinance/cyclo.site/pull/294"
       ],
       "createdAtMs": 1755095768000
+    },
+    {
+      "repo": "rainlanguage/raindex.deploy",
+      "number": 2481,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2481",
+      "title": "Show associated orders and counterparty trades for take orders/clears",
+      "prs": [
+        "https://github.com/rainlanguage/raindex.deploy/pull/2484"
+      ],
+      "createdAtMs": 1772039316000
     },
     {
       "repo": "cyclofinance/cyclo.site",
@@ -7458,16 +7462,6 @@
         "https://github.com/rainlanguage/rainix/pull/466"
       ],
       "createdAtMs": 1795763511000
-    },
-    {
-      "repo": "S01-Issuer/st0x.deploy",
-      "number": 664,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/664",
-      "title": "Mutation pass: #605 at 9317702de531f25073e38312dfb84eead7841869",
-      "prs": [
-        "https://github.com/S01-Issuer/st0x.deploy/pull/672"
-      ],
-      "createdAtMs": 1796054993000
     },
     {
       "repo": "S01-Issuer/st0x.deploy",
@@ -9720,14 +9714,6 @@
       "title": "Extract RaindexOrderBuilder from js_api into common crate",
       "prs": [],
       "createdAtMs": 1771502366000
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 2481,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2481",
-      "title": "Show associated orders and counterparty trades for take orders/clears",
-      "prs": [],
-      "createdAtMs": 1772039316000
     },
     {
       "repo": "rainlanguage/raindex.deploy",
@@ -13720,6 +13706,14 @@
       "title": "Mutation pass: #593 at 1049edba5761d4fd0dce4263174dfc072cd55427",
       "prs": [],
       "createdAtMs": 1796156530000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 678,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/678",
+      "title": "Mutation pass: #624 at 927a92144dcf5b925646c6ba7a6e9017c51294e5",
+      "prs": [],
+      "createdAtMs": 1796204465000
     }
   ]
 }

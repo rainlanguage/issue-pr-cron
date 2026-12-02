@@ -1359,3 +1359,4 @@
 {"ts":"2026-12-01T11:52:15Z","observedAt":"2026-12-01T12:31:51Z","kind":"pr","repo":"rainlanguage/rain.factory","number":312}
 {"ts":"2026-12-01T20:22:05Z","observedAt":"2026-12-01T21:33:01Z","kind":"pr","repo":"S01-Issuer/st0x.deploy","number":593}
 {"ts":"2026-12-01T13:06:58Z","observedAt":"2026-12-01T21:33:01Z","kind":"pr","repo":"S01-Issuer/st0x.deploy","number":655}
+{"ts":"2026-12-02T10:09:25Z","observedAt":"2026-12-02T10:32:01Z","kind":"pr","repo":"S01-Issuer/st0x.deploy","number":672}
