@@ -637,20 +637,8 @@
         ]
       },
       "un-vetted": {
-        "count": 69,
+        "count": 67,
         "prs": [
-          {
-            "repo": "S01-Issuer/st0x.deploy",
-            "number": 676,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/676",
-            "title": "Pin the authoriser clone address (#662 mutation scan)"
-          },
-          {
-            "repo": "S01-Issuer/st0x.deploy",
-            "number": 674,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/674",
-            "title": "Refuse an empty revoke role set (#668) and record the #666 mutation scan"
-          },
           {
             "repo": "S01-Issuer/st0x.deploy",
             "number": 656,
@@ -1752,6 +1740,66 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "rainlanguage/rain-org-health",
+      "number": 266,
+      "url": "https://github.com/rainlanguage/rain-org-health/issues/266",
+      "title": "Mutation pass: #265 at 8dc18be50a5db7f10b1f47fad3d29c38342a7439"
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 686,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/686",
+      "title": "Measure name()/symbol() gas on the perfect-hash snapshot reader"
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 685,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/685",
+      "title": "StoxTokenConfigV1 metadata is not stored: decide how a future implementation reads it"
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 684,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/684",
+      "title": "Tighten setUnderlying name shape rules against phishing text"
+    },
+    {
+      "repo": "rainlanguage/rain-org-health",
+      "number": 264,
+      "url": "https://github.com/rainlanguage/rain-org-health/issues/264",
+      "title": "st0x tokens: monitor the underlying snapshot, overrides, live name/symbol/assetId and UnderlyingSet"
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 683,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/683",
+      "title": "Mint gate: check the token's ISIN and that it is a listed st0x token"
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 682,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/682",
+      "title": "Deploy the underlying snapshot on every network, 0G included, before any beacon there reads it"
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 681,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/681",
+      "title": "Beacon upgrade moves the orchestrator (and receipt) beacons in the same batch as the vault beacon"
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 680,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/680",
+      "title": "Override every pre-design live vault before its chain's beacon upgrade, and check it in the upgrade"
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 679,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/679",
+      "title": "Rename migration: setUnderlying through each chain's timelock, recorded on the root line"
+    },
     {
       "repo": "S01-Issuer/st0x.deploy",
       "number": 678,
@@ -6341,7 +6389,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 69,
+    "unvetted": 67,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6352,17 +6400,17 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 163,
+    "totalProducerPrs": 161,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 760,
+    "uncoveredIssues": 770,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 890
+    "openIssues": 898
   },
   "ages": {
     "openIssues": {
-      "meanDays": 318.4,
-      "medianDays": 151.7,
+      "meanDays": 315.6,
+      "medianDays": 150.7,
       "oldestDays": 1051.7
     }
   },
@@ -7462,26 +7510,6 @@
         "https://github.com/rainlanguage/rainix/pull/466"
       ],
       "createdAtMs": 1795763511000
-    },
-    {
-      "repo": "S01-Issuer/st0x.deploy",
-      "number": 666,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/666",
-      "title": "Mutation pass: #661 at 72e3a19f205080273dd0ba23f14a31833016c885",
-      "prs": [
-        "https://github.com/S01-Issuer/st0x.deploy/pull/674"
-      ],
-      "createdAtMs": 1796061934000
-    },
-    {
-      "repo": "S01-Issuer/st0x.deploy",
-      "number": 668,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/668",
-      "title": "LibTimelockRoleRevoke accepts an empty role set: no-op batch, id ignores target and account, post-check passes vacuously",
-      "prs": [
-        "https://github.com/S01-Issuer/st0x.deploy/pull/674"
-      ],
-      "createdAtMs": 1796066587000
     },
     {
       "repo": "rainlanguage/dotrain",
@@ -13714,6 +13742,86 @@
       "title": "Mutation pass: #624 at 927a92144dcf5b925646c6ba7a6e9017c51294e5",
       "prs": [],
       "createdAtMs": 1796204465000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 679,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/679",
+      "title": "Rename migration: setUnderlying through each chain's timelock, recorded on the root line",
+      "prs": [],
+      "createdAtMs": 1796208129000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 680,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/680",
+      "title": "Override every pre-design live vault before its chain's beacon upgrade, and check it in the upgrade",
+      "prs": [],
+      "createdAtMs": 1796208134000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 681,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/681",
+      "title": "Beacon upgrade moves the orchestrator (and receipt) beacons in the same batch as the vault beacon",
+      "prs": [],
+      "createdAtMs": 1796208138000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 682,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/682",
+      "title": "Deploy the underlying snapshot on every network, 0G included, before any beacon there reads it",
+      "prs": [],
+      "createdAtMs": 1796208143000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 683,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/683",
+      "title": "Mint gate: check the token's ISIN and that it is a listed st0x token",
+      "prs": [],
+      "createdAtMs": 1796208147000
+    },
+    {
+      "repo": "rainlanguage/rain-org-health",
+      "number": 264,
+      "url": "https://github.com/rainlanguage/rain-org-health/issues/264",
+      "title": "st0x tokens: monitor the underlying snapshot, overrides, live name/symbol/assetId and UnderlyingSet",
+      "prs": [],
+      "createdAtMs": 1796208151000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 684,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/684",
+      "title": "Tighten setUnderlying name shape rules against phishing text",
+      "prs": [],
+      "createdAtMs": 1796208154000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 685,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/685",
+      "title": "StoxTokenConfigV1 metadata is not stored: decide how a future implementation reads it",
+      "prs": [],
+      "createdAtMs": 1796208159000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 686,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/686",
+      "title": "Measure name()/symbol() gas on the perfect-hash snapshot reader",
+      "prs": [],
+      "createdAtMs": 1796208162000
+    },
+    {
+      "repo": "rainlanguage/rain-org-health",
+      "number": 266,
+      "url": "https://github.com/rainlanguage/rain-org-health/issues/266",
+      "title": "Mutation pass: #265 at 8dc18be50a5db7f10b1f47fad3d29c38342a7439",
+      "prs": [],
+      "createdAtMs": 1796210057000
     }
   ]
 }
