@@ -637,25 +637,13 @@
         ]
       },
       "un-vetted": {
-        "count": 73,
+        "count": 71,
         "prs": [
           {
             "repo": "rainlanguage/rainlang.deploy",
-            "number": 45,
-            "url": "https://github.com/rainlanguage/rainlang.deploy/pull/45",
-            "title": "Bump stale dependencies, remove zerog carve-out"
-          },
-          {
-            "repo": "S01-Issuer/st0x.deploy",
-            "number": 696,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/696",
-            "title": "Record the #667 mutation scan"
-          },
-          {
-            "repo": "rainlanguage/raindex.deploy",
-            "number": 2987,
-            "url": "https://github.com/rainlanguage/raindex.deploy/pull/2987",
-            "title": "Bump rain.deploy to 0.1.47, remove zerog carve-out"
+            "number": 46,
+            "url": "https://github.com/rainlanguage/rainlang.deploy/pull/46",
+            "title": "Release 0.1.16"
           },
           {
             "repo": "S01-Issuer/st0x.deploy",
@@ -4357,6 +4345,12 @@
       "title": "Update vendored dynamic-spread strategy to rain.strategies v6 (halflife exponent clamp)"
     },
     {
+      "repo": "rainlanguage/rainix",
+      "number": 229,
+      "url": "https://github.com/rainlanguage/rainix/issues/229",
+      "title": "Upstream the npm-package-blacklist CI job into a rainix reusable workflow"
+    },
+    {
       "repo": "rainlanguage/raindex.deploy",
       "number": 2746,
       "url": "https://github.com/rainlanguage/raindex.deploy/issues/2746",
@@ -4373,6 +4367,12 @@
       "number": 175,
       "url": "https://github.com/S01-Issuer/Albion-issuance-site/issues/175",
       "title": "perf(claims): Claims & Portfolio pages load slowly on first visit"
+    },
+    {
+      "repo": "rainlanguage/raindex.deploy",
+      "number": 2673,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2673",
+      "title": "Dust accounting / sweep for residual rounding dust (audit L01 follow-up)"
     },
     {
       "repo": "rainlanguage/flow",
@@ -5150,6 +5150,12 @@
     },
     {
       "repo": "rainlanguage/raindex.deploy",
+      "number": 2046,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2046",
+      "title": "Too many requests for fetching rain documents from github."
+    },
+    {
+      "repo": "rainlanguage/raindex.deploy",
       "number": 2041,
       "url": "https://github.com/rainlanguage/raindex.deploy/issues/2041",
       "title": "Re-deploy orderbook v5 and related infra across all networks"
@@ -5183,6 +5189,12 @@
       "number": 2025,
       "url": "https://github.com/rainlanguage/raindex.deploy/issues/2025",
       "title": "The UI of deploying a limit order of chain, looks like a basic html file - can add some boxes and divs to make to look good with simpler and easier user experience"
+    },
+    {
+      "repo": "rainlanguage/raindex.deploy",
+      "number": 2024,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2024",
+      "title": "Allow withdrawing at the same time as canceling an order"
     },
     {
       "repo": "rainlanguage/raindex.deploy",
@@ -6449,7 +6461,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 73,
+    "unvetted": 71,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6460,41 +6472,21 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 167,
+    "totalProducerPrs": 165,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 774,
+    "uncoveredIssues": 778,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 899
+    "openIssues": 898
   },
   "ages": {
     "openIssues": {
-      "meanDays": 315.9,
-      "medianDays": 151.8,
-      "oldestDays": 1052.8
+      "meanDays": 316.5,
+      "medianDays": 152.1,
+      "oldestDays": 1053.1
     }
   },
   "issueWorklist": [
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 2024,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2024",
-      "title": "Allow withdrawing at the same time as canceling an order",
-      "prs": [
-        "https://github.com/rainlanguage/raindex.deploy/pull/2722"
-      ],
-      "createdAtMs": 1753383464000
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 2046,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2046",
-      "title": "Too many requests for fetching rain documents from github.",
-      "prs": [
-        "https://github.com/rainlanguage/raindex.deploy/pull/2721"
-      ],
-      "createdAtMs": 1753806592000
-    },
     {
       "repo": "cyclofinance/cyclo.site",
       "number": 297,
@@ -6878,16 +6870,6 @@
     },
     {
       "repo": "rainlanguage/raindex.deploy",
-      "number": 2673,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2673",
-      "title": "Dust accounting / sweep for residual rounding dust (audit L01 follow-up)",
-      "prs": [
-        "https://github.com/rainlanguage/raindex.deploy/pull/2702"
-      ],
-      "createdAtMs": 1780740539000
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
       "number": 2766,
       "url": "https://github.com/rainlanguage/raindex.deploy/issues/2766",
       "title": "historicalOrderCharts: weighted-average merge divides by zero (NaN/Infinity chart point) when same-timestamp trades' output amounts sum to zero",
@@ -6895,16 +6877,6 @@
         "https://github.com/rainlanguage/raindex.deploy/pull/2777"
       ],
       "createdAtMs": 1781540865000
-    },
-    {
-      "repo": "rainlanguage/rainix",
-      "number": 229,
-      "url": "https://github.com/rainlanguage/rainix/issues/229",
-      "title": "Upstream the npm-package-blacklist CI job into a rainix reusable workflow",
-      "prs": [
-        "https://github.com/rainlanguage/rainix/pull/230"
-      ],
-      "createdAtMs": 1781541012000
     },
     {
       "repo": "rainlanguage/rain.flare",
@@ -7156,7 +7128,6 @@
       "url": "https://github.com/rainlanguage/rain.math.fixedpoint/issues/24",
       "title": "Parser accepts a bare trailing decimal point ('1.') as a valid empty fraction — ruled invalid",
       "prs": [
-        "https://github.com/rainlanguage/rain.math.fixedpoint/pull/22",
         "https://github.com/rainlanguage/rain.math.fixedpoint/pull/25"
       ],
       "createdAtMs": 1783194498000
@@ -7510,16 +7481,6 @@
         "https://github.com/rainlanguage/rainix/pull/466"
       ],
       "createdAtMs": 1795763511000
-    },
-    {
-      "repo": "S01-Issuer/st0x.deploy",
-      "number": 667,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/667",
-      "title": "Mutation pass: #603 at 22e9d9d978f85fdd7a1315c4e0e7d297ab4a57eb",
-      "prs": [
-        "https://github.com/S01-Issuer/st0x.deploy/pull/696"
-      ],
-      "createdAtMs": 1796064263000
     },
     {
       "repo": "rainlanguage/rain-org-health",
@@ -9335,6 +9296,14 @@
     },
     {
       "repo": "rainlanguage/raindex.deploy",
+      "number": 2024,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2024",
+      "title": "Allow withdrawing at the same time as canceling an order",
+      "prs": [],
+      "createdAtMs": 1753383464000
+    },
+    {
+      "repo": "rainlanguage/raindex.deploy",
       "number": 2025,
       "url": "https://github.com/rainlanguage/raindex.deploy/issues/2025",
       "title": "The UI of deploying a limit order of chain, looks like a basic html file - can add some boxes and divs to make to look good with simpler and easier user experience",
@@ -9380,6 +9349,14 @@
       "title": "Re-deploy orderbook v5 and related infra across all networks",
       "prs": [],
       "createdAtMs": 1753701138000
+    },
+    {
+      "repo": "rainlanguage/raindex.deploy",
+      "number": 2046,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2046",
+      "title": "Too many requests for fetching rain documents from github.",
+      "prs": [],
+      "createdAtMs": 1753806592000
     },
     {
       "repo": "rainlanguage/raindex.deploy",
@@ -10422,6 +10399,14 @@
       "createdAtMs": 1780738884000
     },
     {
+      "repo": "rainlanguage/raindex.deploy",
+      "number": 2673,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2673",
+      "title": "Dust accounting / sweep for residual rounding dust (audit L01 follow-up)",
+      "prs": [],
+      "createdAtMs": 1780740539000
+    },
+    {
       "repo": "S01-Issuer/Albion-issuance-site",
       "number": 175,
       "url": "https://github.com/S01-Issuer/Albion-issuance-site/issues/175",
@@ -10444,6 +10429,14 @@
       "title": "Latest raindex should support Flare end-to-end",
       "prs": [],
       "createdAtMs": 1781462222000
+    },
+    {
+      "repo": "rainlanguage/rainix",
+      "number": 229,
+      "url": "https://github.com/rainlanguage/rainix/issues/229",
+      "title": "Upstream the npm-package-blacklist CI job into a rainix reusable workflow",
+      "prs": [],
+      "createdAtMs": 1781541012000
     },
     {
       "repo": "cyclofinance/cyclo.site",
