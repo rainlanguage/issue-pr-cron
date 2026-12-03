@@ -637,7 +637,7 @@
         ]
       },
       "un-vetted": {
-        "count": 77,
+        "count": 75,
         "prs": [
           {
             "repo": "S01-Issuer/st0x.deploy",
@@ -658,18 +658,6 @@
             "title": "Require every release on every deployment network"
           },
           {
-            "repo": "rainlanguage/rain.math.float.deploy",
-            "number": 69,
-            "url": "https://github.com/rainlanguage/rain.math.float.deploy/pull/69",
-            "title": "Bump rain-deploy to 0.1.46"
-          },
-          {
-            "repo": "rainlanguage/rain.extrospection.deploy",
-            "number": 38,
-            "url": "https://github.com/rainlanguage/rain.extrospection.deploy/pull/38",
-            "title": "Bump rain-deploy to 0.1.46 and rain-extrospection to 0.1.33"
-          },
-          {
             "repo": "S01-Issuer/st0x.deploy",
             "number": 694,
             "url": "https://github.com/S01-Issuer/st0x.deploy/pull/694",
@@ -679,7 +667,7 @@
             "repo": "rainlanguage/rain.factory",
             "number": 314,
             "url": "https://github.com/rainlanguage/rain.factory/pull/314",
-            "title": "Bump rain.deploy to 0.1.46"
+            "title": "Bump rain.deploy to 0.1.47"
           },
           {
             "repo": "rainlanguage/rain-org-health",
@@ -6479,7 +6467,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 77,
+    "unvetted": 75,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6490,7 +6478,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 171,
+    "totalProducerPrs": 169,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 775,
     "designPresentable": 4,
@@ -6500,8 +6488,8 @@
   "ages": {
     "openIssues": {
       "meanDays": 315.2,
-      "medianDays": 151.7,
-      "oldestDays": 1052.7
+      "medianDays": 151.8,
+      "oldestDays": 1052.8
     }
   },
   "issueWorklist": [
