@@ -637,25 +637,13 @@
         ]
       },
       "un-vetted": {
-        "count": 79,
+        "count": 77,
         "prs": [
-          {
-            "repo": "S01-Issuer/st0x.deploy",
-            "number": 697,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/697",
-            "title": "Kill the #678 script-half mutation survivors"
-          },
           {
             "repo": "S01-Issuer/st0x.deploy",
             "number": 696,
             "url": "https://github.com/S01-Issuer/st0x.deploy/pull/696",
             "title": "Record the #667 mutation scan"
-          },
-          {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 425,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/425",
-            "title": "Move release liveness out of CI"
           },
           {
             "repo": "rainlanguage/raindex.deploy",
@@ -1813,6 +1801,12 @@
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
     {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 426,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/426",
+      "title": "Mutation pass on broadcast mechanism on-chain checks"
+    },
+    {
       "repo": "rainlanguage/rainix",
       "number": 468,
       "url": "https://github.com/rainlanguage/rainix/issues/468",
@@ -1895,12 +1889,6 @@
       "number": 679,
       "url": "https://github.com/S01-Issuer/st0x.deploy/issues/679",
       "title": "Rename migration: setUnderlying through each chain's timelock, recorded on the root line"
-    },
-    {
-      "repo": "S01-Issuer/st0x.deploy",
-      "number": 678,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/678",
-      "title": "Mutation pass: #624 at 927a92144dcf5b925646c6ba7a6e9017c51294e5"
     },
     {
       "repo": "rainlanguage/rain.factory",
@@ -6491,7 +6479,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 79,
+    "unvetted": 77,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6502,7 +6490,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 173,
+    "totalProducerPrs": 171,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 775,
     "designPresentable": 4,
@@ -6511,7 +6499,7 @@
   },
   "ages": {
     "openIssues": {
-      "meanDays": 315.1,
+      "meanDays": 315.2,
       "medianDays": 151.7,
       "oldestDays": 1052.7
     }
@@ -13827,14 +13815,6 @@
     },
     {
       "repo": "S01-Issuer/st0x.deploy",
-      "number": 678,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/678",
-      "title": "Mutation pass: #624 at 927a92144dcf5b925646c6ba7a6e9017c51294e5",
-      "prs": [],
-      "createdAtMs": 1796204465000
-    },
-    {
-      "repo": "S01-Issuer/st0x.deploy",
       "number": 679,
       "url": "https://github.com/S01-Issuer/st0x.deploy/issues/679",
       "title": "Rename migration: setUnderlying through each chain's timelock, recorded on the root line",
@@ -13944,6 +13924,14 @@
       "title": "Mutation pass: #315 at e504a011fba5569230503fdbd4b2dc696d4b09b3",
       "prs": [],
       "createdAtMs": 1796223839000
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 426,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/426",
+      "title": "Mutation pass on broadcast mechanism on-chain checks",
+      "prs": [],
+      "createdAtMs": 1796296468000
     }
   ]
 }
