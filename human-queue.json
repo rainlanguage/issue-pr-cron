@@ -4411,6 +4411,12 @@
       "title": "perf(claims): Claims & Portfolio pages load slowly on first visit"
     },
     {
+      "repo": "rainlanguage/raindex.deploy",
+      "number": 2673,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2673",
+      "title": "Dust accounting / sweep for residual rounding dust (audit L01 follow-up)"
+    },
+    {
       "repo": "rainlanguage/flow",
       "number": 474,
       "url": "https://github.com/rainlanguage/flow/issues/474",
@@ -6498,16 +6504,16 @@
     "leaks": 0,
     "totalProducerPrs": 173,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 774,
+    "uncoveredIssues": 775,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 901
   },
   "ages": {
     "openIssues": {
-      "meanDays": 315.0,
+      "meanDays": 315.1,
       "medianDays": 151.6,
-      "oldestDays": 1052.6
+      "oldestDays": 1052.7
     }
   },
   "issueWorklist": [
@@ -6911,16 +6917,6 @@
         "https://github.com/cyclofinance/cyclo.site/pull/407"
       ],
       "createdAtMs": 1777376383000
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 2673,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2673",
-      "title": "Dust accounting / sweep for residual rounding dust (audit L01 follow-up)",
-      "prs": [
-        "https://github.com/rainlanguage/raindex.deploy/pull/2702"
-      ],
-      "createdAtMs": 1780740539000
     },
     {
       "repo": "rainlanguage/raindex.deploy",
@@ -10476,6 +10472,14 @@
       "title": "Migrate flow to V4 interpreter (eval4) + soldeer + reusable workflows",
       "prs": [],
       "createdAtMs": 1780738884000
+    },
+    {
+      "repo": "rainlanguage/raindex.deploy",
+      "number": 2673,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2673",
+      "title": "Dust accounting / sweep for residual rounding dust (audit L01 follow-up)",
+      "prs": [],
+      "createdAtMs": 1780740539000
     },
     {
       "repo": "S01-Issuer/Albion-issuance-site",
