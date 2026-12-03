@@ -655,7 +655,7 @@
             "repo": "rainlanguage/rain.deploy",
             "number": 425,
             "url": "https://github.com/rainlanguage/rain.deploy/pull/425",
-            "title": "Require every release on every supported network"
+            "title": "Move release liveness out of CI"
           },
           {
             "repo": "rainlanguage/raindex.deploy",
@@ -6512,7 +6512,7 @@
   "ages": {
     "openIssues": {
       "meanDays": 315.1,
-      "medianDays": 151.6,
+      "medianDays": 151.7,
       "oldestDays": 1052.7
     }
   },
