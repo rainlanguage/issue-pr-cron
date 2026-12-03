@@ -4411,6 +4411,12 @@
       "title": "perf(claims): Claims & Portfolio pages load slowly on first visit"
     },
     {
+      "repo": "rainlanguage/flow",
+      "number": 474,
+      "url": "https://github.com/rainlanguage/flow/issues/474",
+      "title": "Migrate flow to V4 interpreter (eval4) + soldeer + reusable workflows"
+    },
+    {
       "repo": "rainlanguage/raindex.interface",
       "number": 60,
       "url": "https://github.com/rainlanguage/raindex.interface/issues/60",
@@ -6492,14 +6498,14 @@
     "leaks": 0,
     "totalProducerPrs": 173,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 773,
+    "uncoveredIssues": 774,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 901
   },
   "ages": {
     "openIssues": {
-      "meanDays": 314.9,
+      "meanDays": 315.0,
       "medianDays": 151.5,
       "oldestDays": 1052.5
     }
@@ -6905,16 +6911,6 @@
         "https://github.com/cyclofinance/cyclo.site/pull/407"
       ],
       "createdAtMs": 1777376383000
-    },
-    {
-      "repo": "rainlanguage/flow",
-      "number": 474,
-      "url": "https://github.com/rainlanguage/flow/issues/474",
-      "title": "Migrate flow to V4 interpreter (eval4) + soldeer + reusable workflows",
-      "prs": [
-        "https://github.com/rainlanguage/flow/pull/475"
-      ],
-      "createdAtMs": 1780738884000
     },
     {
       "repo": "rainlanguage/raindex.deploy",
@@ -10472,6 +10468,14 @@
       "title": "Expose stateOverlay on quote (quote3 / IRaindexV7)",
       "prs": [],
       "createdAtMs": 1780424199000
+    },
+    {
+      "repo": "rainlanguage/flow",
+      "number": 474,
+      "url": "https://github.com/rainlanguage/flow/issues/474",
+      "title": "Migrate flow to V4 interpreter (eval4) + soldeer + reusable workflows",
+      "prs": [],
+      "createdAtMs": 1780738884000
     },
     {
       "repo": "S01-Issuer/Albion-issuance-site",
