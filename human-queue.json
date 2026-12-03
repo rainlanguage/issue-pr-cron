@@ -637,19 +637,13 @@
         ]
       },
       "un-vetted": {
-        "count": 71,
+        "count": 70,
         "prs": [
-          {
-            "repo": "rainlanguage/rainlang.deploy",
-            "number": 46,
-            "url": "https://github.com/rainlanguage/rainlang.deploy/pull/46",
-            "title": "Release 0.1.16"
-          },
           {
             "repo": "S01-Issuer/st0x.deploy",
             "number": 695,
             "url": "https://github.com/S01-Issuer/st0x.deploy/pull/695",
-            "title": "Require every release on every deployment network"
+            "title": "Support every release on every network; bump stale dependencies"
           },
           {
             "repo": "rainlanguage/rain-org-health",
@@ -6461,7 +6455,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 71,
+    "unvetted": 70,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6472,7 +6466,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 165,
+    "totalProducerPrs": 164,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 778,
     "designPresentable": 4,
@@ -6481,9 +6475,9 @@
   },
   "ages": {
     "openIssues": {
-      "meanDays": 316.5,
+      "meanDays": 316.6,
       "medianDays": 152.1,
-      "oldestDays": 1053.1
+      "oldestDays": 1053.2
     }
   },
   "issueWorklist": [
