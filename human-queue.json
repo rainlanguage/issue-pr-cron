@@ -637,8 +637,14 @@
         ]
       },
       "un-vetted": {
-        "count": 75,
+        "count": 73,
         "prs": [
+          {
+            "repo": "rainlanguage/rainlang.deploy",
+            "number": 45,
+            "url": "https://github.com/rainlanguage/rainlang.deploy/pull/45",
+            "title": "Bump stale dependencies, remove zerog carve-out"
+          },
           {
             "repo": "S01-Issuer/st0x.deploy",
             "number": 696,
@@ -649,7 +655,7 @@
             "repo": "rainlanguage/raindex.deploy",
             "number": 2987,
             "url": "https://github.com/rainlanguage/raindex.deploy/pull/2987",
-            "title": "Require every release on every supported network"
+            "title": "Bump rain.deploy to 0.1.47, remove zerog carve-out"
           },
           {
             "repo": "S01-Issuer/st0x.deploy",
@@ -658,28 +664,10 @@
             "title": "Require every release on every deployment network"
           },
           {
-            "repo": "S01-Issuer/st0x.deploy",
-            "number": 694,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/694",
-            "title": "Record the #677 mutation scan"
-          },
-          {
-            "repo": "rainlanguage/rain.factory",
-            "number": 314,
-            "url": "https://github.com/rainlanguage/rain.factory/pull/314",
-            "title": "Bump rain.deploy to 0.1.47"
-          },
-          {
             "repo": "rainlanguage/rain-org-health",
             "number": 273,
             "url": "https://github.com/rainlanguage/rain-org-health/pull/273",
             "title": "fix(ci): retry failed Pages deploys and survive dropped scan crons"
-          },
-          {
-            "repo": "S01-Issuer/st0x.deploy",
-            "number": 693,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/693",
-            "title": "Record the #675 mutation scan"
           },
           {
             "repo": "rainlanguage/rainlang.deploy",
@@ -4387,12 +4375,6 @@
       "title": "perf(claims): Claims & Portfolio pages load slowly on first visit"
     },
     {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 2673,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2673",
-      "title": "Dust accounting / sweep for residual rounding dust (audit L01 follow-up)"
-    },
-    {
       "repo": "rainlanguage/flow",
       "number": 474,
       "url": "https://github.com/rainlanguage/flow/issues/474",
@@ -6467,7 +6449,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 75,
+    "unvetted": 73,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6478,16 +6460,16 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 169,
+    "totalProducerPrs": 167,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 775,
+    "uncoveredIssues": 774,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 901
+    "openIssues": 899
   },
   "ages": {
     "openIssues": {
-      "meanDays": 315.2,
+      "meanDays": 315.9,
       "medianDays": 151.8,
       "oldestDays": 1052.8
     }
@@ -6893,6 +6875,16 @@
         "https://github.com/cyclofinance/cyclo.site/pull/407"
       ],
       "createdAtMs": 1777376383000
+    },
+    {
+      "repo": "rainlanguage/raindex.deploy",
+      "number": 2673,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2673",
+      "title": "Dust accounting / sweep for residual rounding dust (audit L01 follow-up)",
+      "prs": [
+        "https://github.com/rainlanguage/raindex.deploy/pull/2702"
+      ],
+      "createdAtMs": 1780740539000
     },
     {
       "repo": "rainlanguage/raindex.deploy",
@@ -7528,26 +7520,6 @@
         "https://github.com/S01-Issuer/st0x.deploy/pull/696"
       ],
       "createdAtMs": 1796064263000
-    },
-    {
-      "repo": "S01-Issuer/st0x.deploy",
-      "number": 675,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/675",
-      "title": "Mutation pass: #655 at 3fb8bb6d836c88982beb6069479ddf2f29d57fea",
-      "prs": [
-        "https://github.com/S01-Issuer/st0x.deploy/pull/693"
-      ],
-      "createdAtMs": 1796130422000
-    },
-    {
-      "repo": "S01-Issuer/st0x.deploy",
-      "number": 677,
-      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/677",
-      "title": "Mutation pass: #593 at 1049edba5761d4fd0dce4263174dfc072cd55427",
-      "prs": [
-        "https://github.com/S01-Issuer/st0x.deploy/pull/694"
-      ],
-      "createdAtMs": 1796156530000
     },
     {
       "repo": "rainlanguage/rain-org-health",
@@ -10448,14 +10420,6 @@
       "title": "Migrate flow to V4 interpreter (eval4) + soldeer + reusable workflows",
       "prs": [],
       "createdAtMs": 1780738884000
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 2673,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2673",
-      "title": "Dust accounting / sweep for residual rounding dust (audit L01 follow-up)",
-      "prs": [],
-      "createdAtMs": 1780740539000
     },
     {
       "repo": "S01-Issuer/Albion-issuance-site",
