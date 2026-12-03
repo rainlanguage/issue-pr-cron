@@ -6475,8 +6475,8 @@
   },
   "ages": {
     "openIssues": {
-      "meanDays": 316.6,
-      "medianDays": 152.1,
+      "meanDays": 316.7,
+      "medianDays": 152.2,
       "oldestDays": 1053.2
     }
   },
