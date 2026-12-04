@@ -637,8 +637,14 @@
         ]
       },
       "un-vetted": {
-        "count": 70,
+        "count": 71,
         "prs": [
+          {
+            "repo": "rainlanguage/rain.factory",
+            "number": 315,
+            "url": "https://github.com/rainlanguage/rain.factory/pull/315",
+            "title": "Take each beacon's implementation code from the suite's dependencies"
+          },
           {
             "repo": "S01-Issuer/st0x.deploy",
             "number": 695,
@@ -4328,6 +4334,12 @@
     },
     {
       "repo": "rainlanguage/rain.erc4626.words",
+      "number": 84,
+      "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/84",
+      "title": "Vault- and asset-reported decimals trusted unbounded for conversion precision (griefing / silent mis-scaling)"
+    },
+    {
+      "repo": "rainlanguage/rain.erc4626.words",
       "number": 68,
       "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/68",
       "title": "ERC4626 convert* rounding direction (floor, attacker-controllable) passed through unchecked and undocumented"
@@ -6539,7 +6551,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 70,
+    "unvetted": 71,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6550,17 +6562,17 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 164,
+    "totalProducerPrs": 165,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 792,
+    "uncoveredIssues": 793,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 898
   },
   "ages": {
     "openIssues": {
-      "meanDays": 317.4,
-      "medianDays": 152.9,
+      "meanDays": 317.5,
+      "medianDays": 153.0,
       "oldestDays": 1054.0
     }
   },
@@ -6975,16 +6987,6 @@
         "https://github.com/rainlanguage/raindex.deploy/pull/2793"
       ],
       "createdAtMs": 1781656860000
-    },
-    {
-      "repo": "rainlanguage/rain.erc4626.words",
-      "number": 84,
-      "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/84",
-      "title": "Vault- and asset-reported decimals trusted unbounded for conversion precision (griefing / silent mis-scaling)",
-      "prs": [
-        "https://github.com/rainlanguage/rain.erc4626.words/pull/233"
-      ],
-      "createdAtMs": 1781691473000
     },
     {
       "repo": "rainlanguage/rain.erc4626.words",
@@ -10495,6 +10497,14 @@
       "title": "ERC4626 convert* rounding direction (floor, attacker-controllable) passed through unchecked and undocumented",
       "prs": [],
       "createdAtMs": 1781691380000
+    },
+    {
+      "repo": "rainlanguage/rain.erc4626.words",
+      "number": 84,
+      "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/84",
+      "title": "Vault- and asset-reported decimals trusted unbounded for conversion precision (griefing / silent mis-scaling)",
+      "prs": [],
+      "createdAtMs": 1781691473000
     },
     {
       "repo": "rainlanguage/rain.erc4626.words",
