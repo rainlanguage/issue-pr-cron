@@ -4267,6 +4267,12 @@
       "title": "Scan: flag deploy-pattern drift (manual-sol-artifacts shape, rain.deploy adoption, rpc alias env names, rain-deploy version)"
     },
     {
+      "repo": "rainlanguage/rainix",
+      "number": 250,
+      "url": "https://github.com/rainlanguage/rainix/issues/250",
+      "title": "Static check: enforce pragma convention (^ for lib/abstract files, = for concrete) alongside single-contract rule"
+    },
+    {
       "repo": "S01-Issuer/st0x.deploy",
       "number": 220,
       "url": "https://github.com/S01-Issuer/st0x.deploy/issues/220",
@@ -6594,15 +6600,15 @@
     "leaks": 0,
     "totalProducerPrs": 166,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 797,
+    "uncoveredIssues": 798,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 898
   },
   "ages": {
     "openIssues": {
-      "meanDays": 317.6,
-      "medianDays": 153.1,
+      "meanDays": 317.7,
+      "medianDays": 153.2,
       "oldestDays": 1054.2
     }
   },
@@ -7007,16 +7013,6 @@
         "https://github.com/rainlanguage/rainix/pull/252"
       ],
       "createdAtMs": 1782663679000
-    },
-    {
-      "repo": "rainlanguage/rainix",
-      "number": 250,
-      "url": "https://github.com/rainlanguage/rainix/issues/250",
-      "title": "Static check: enforce pragma convention (^ for lib/abstract files, = for concrete) alongside single-contract rule",
-      "prs": [
-        "https://github.com/rainlanguage/rainix/pull/251"
-      ],
-      "createdAtMs": 1783001561000
     },
     {
       "repo": "rainlanguage/rain.erc4626.words",
@@ -10623,6 +10619,14 @@
       "title": "verify() dispatches deploy-vs-grants bundle by tx count — fragile to grant-set changes (follow-up to #209)",
       "prs": [],
       "createdAtMs": 1782833434000
+    },
+    {
+      "repo": "rainlanguage/rainix",
+      "number": 250,
+      "url": "https://github.com/rainlanguage/rainix/issues/250",
+      "title": "Static check: enforce pragma convention (^ for lib/abstract files, = for concrete) alongside single-contract rule",
+      "prs": [],
+      "createdAtMs": 1783001561000
     },
     {
       "repo": "rainlanguage/claude-audit-skills",
