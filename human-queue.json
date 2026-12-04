@@ -4346,6 +4346,18 @@
     },
     {
       "repo": "rainlanguage/rain.flare",
+      "number": 99,
+      "url": "https://github.com/rainlanguage/rain.flare/issues/99",
+      "title": "[F48] [LOW] Tests use bare src/ and test/ root-relative imports that break under git-submodule consumption"
+    },
+    {
+      "repo": "rainlanguage/rain.flare",
+      "number": 88,
+      "url": "https://github.com/rainlanguage/rain.flare/issues/88",
+      "title": "[F37] [LOW] Both interface functions are undocumented (no NatSpec, no decimals/semantics)"
+    },
+    {
+      "repo": "rainlanguage/rain.flare",
       "number": 75,
       "url": "https://github.com/rainlanguage/rain.flare/issues/75",
       "title": "[C-flreth-registry] [LOW] 3 mutation-coverage gap(s) in src/lib/flreth/LibDineroFlrEth.sol, src/lib/registry/LibFlareContractRegistry.sol — tests on amt/flreth-registry"
@@ -6528,14 +6540,14 @@
     "leaks": 0,
     "totalProducerPrs": 164,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 788,
+    "uncoveredIssues": 790,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 898
   },
   "ages": {
     "openIssues": {
-      "meanDays": 317.2,
+      "meanDays": 317.3,
       "medianDays": 152.8,
       "oldestDays": 1053.8
     }
@@ -6931,26 +6943,6 @@
         "https://github.com/rainlanguage/rain.flare/pull/188"
       ],
       "createdAtMs": 1781611380000
-    },
-    {
-      "repo": "rainlanguage/rain.flare",
-      "number": 88,
-      "url": "https://github.com/rainlanguage/rain.flare/issues/88",
-      "title": "[F37] [LOW] Both interface functions are undocumented (no NatSpec, no decimals/semantics)",
-      "prs": [
-        "https://github.com/rainlanguage/rain.flare/pull/169"
-      ],
-      "createdAtMs": 1781611443000
-    },
-    {
-      "repo": "rainlanguage/rain.flare",
-      "number": 99,
-      "url": "https://github.com/rainlanguage/rain.flare/issues/99",
-      "title": "[F48] [LOW] Tests use bare src/ and test/ root-relative imports that break under git-submodule consumption",
-      "prs": [
-        "https://github.com/rainlanguage/rain.flare/pull/170"
-      ],
-      "createdAtMs": 1781611518000
     },
     {
       "repo": "rainlanguage/rain.flare",
@@ -10449,6 +10441,22 @@
       "title": "[C-flreth-registry] [LOW] 3 mutation-coverage gap(s) in src/lib/flreth/LibDineroFlrEth.sol, src/lib/registry/LibFlareContractRegistry.sol — tests on amt/flreth-registry",
       "prs": [],
       "createdAtMs": 1781611360000
+    },
+    {
+      "repo": "rainlanguage/rain.flare",
+      "number": 88,
+      "url": "https://github.com/rainlanguage/rain.flare/issues/88",
+      "title": "[F37] [LOW] Both interface functions are undocumented (no NatSpec, no decimals/semantics)",
+      "prs": [],
+      "createdAtMs": 1781611443000
+    },
+    {
+      "repo": "rainlanguage/rain.flare",
+      "number": 99,
+      "url": "https://github.com/rainlanguage/rain.flare/issues/99",
+      "title": "[F48] [LOW] Tests use bare src/ and test/ root-relative imports that break under git-submodule consumption",
+      "prs": [],
+      "createdAtMs": 1781611518000
     },
     {
       "repo": "rainlanguage/rain.flare",
