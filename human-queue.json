@@ -6475,9 +6475,9 @@
   },
   "ages": {
     "openIssues": {
-      "meanDays": 316.7,
-      "medianDays": 152.2,
-      "oldestDays": 1053.2
+      "meanDays": 316.8,
+      "medianDays": 152.3,
+      "oldestDays": 1053.3
     }
   },
   "issueWorklist": [
@@ -6949,7 +6949,6 @@
       "url": "https://github.com/rainlanguage/rain.flare/issues/88",
       "title": "[F37] [LOW] Both interface functions are undocumented (no NatSpec, no decimals/semantics)",
       "prs": [
-        "https://github.com/rainlanguage/rain.flare/pull/129",
         "https://github.com/rainlanguage/rain.flare/pull/169"
       ],
       "createdAtMs": 1781611443000
@@ -6970,7 +6969,6 @@
       "url": "https://github.com/rainlanguage/rain.flare/issues/100",
       "title": "[F49] [LOW] Return param name 'ethAmount'/'tokenAmount' is a misnomer for a unitless ratio and risks scale confusion",
       "prs": [
-        "https://github.com/rainlanguage/rain.flare/pull/129",
         "https://github.com/rainlanguage/rain.flare/pull/186"
       ],
       "createdAtMs": 1781611525000
