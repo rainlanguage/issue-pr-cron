@@ -6481,8 +6481,8 @@
   },
   "ages": {
     "openIssues": {
-      "meanDays": 316.9,
-      "medianDays": 152.4,
+      "meanDays": 317.0,
+      "medianDays": 152.5,
       "oldestDays": 1053.5
     }
   },
@@ -6967,16 +6967,6 @@
         "https://github.com/rainlanguage/rain.flare/pull/186"
       ],
       "createdAtMs": 1781611525000
-    },
-    {
-      "repo": "rainlanguage/rain.flare",
-      "number": 110,
-      "url": "https://github.com/rainlanguage/rain.flare/issues/110",
-      "title": "[F59] [INFO] Interface declares getPooledFlrByShares and submit which have no in-repo consumers",
-      "prs": [
-        "https://github.com/rainlanguage/rain.flare/pull/146"
-      ],
-      "createdAtMs": 1781611592000
     },
     {
       "repo": "rainlanguage/raindex.deploy",
@@ -10448,6 +10438,14 @@
       "title": "[C-flreth-registry] [LOW] 3 mutation-coverage gap(s) in src/lib/flreth/LibDineroFlrEth.sol, src/lib/registry/LibFlareContractRegistry.sol — tests on amt/flreth-registry",
       "prs": [],
       "createdAtMs": 1781611360000
+    },
+    {
+      "repo": "rainlanguage/rain.flare",
+      "number": 110,
+      "url": "https://github.com/rainlanguage/rain.flare/issues/110",
+      "title": "[F59] [INFO] Interface declares getPooledFlrByShares and submit which have no in-repo consumers",
+      "prs": [],
+      "createdAtMs": 1781611592000
     },
     {
       "repo": "rainlanguage/rain.erc4626.words",
