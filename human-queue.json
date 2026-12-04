@@ -637,13 +637,19 @@
         ]
       },
       "un-vetted": {
-        "count": 71,
+        "count": 72,
         "prs": [
           {
-            "repo": "rainlanguage/rain.factory",
-            "number": 315,
-            "url": "https://github.com/rainlanguage/rain.factory/pull/315",
-            "title": "Take each beacon's implementation code from the suite's dependencies"
+            "repo": "rainlanguage/rain.vats",
+            "number": 373,
+            "url": "https://github.com/rainlanguage/rain.vats/pull/373",
+            "title": "Underlying asset (ticker, name, ISIN) on OffchainAssetReceiptVault + config V4"
+          },
+          {
+            "repo": "S01-Issuer/salt.deploy",
+            "number": 1,
+            "url": "https://github.com/S01-Issuer/salt.deploy/pull/1",
+            "title": "Initial salt.deploy build"
           },
           {
             "repo": "S01-Issuer/st0x.deploy",
@@ -4315,6 +4321,12 @@
       "title": "Allow the order input token to be optional"
     },
     {
+      "repo": "rainlanguage/rainix",
+      "number": 236,
+      "url": "https://github.com/rainlanguage/rainix/issues/236",
+      "title": "Upstream the versioned deploy-constants completeness check into rainix"
+    },
+    {
       "repo": "rainlanguage/rain.erc4626.words",
       "number": 139,
       "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/139",
@@ -4367,6 +4379,12 @@
       "number": 11,
       "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/11",
       "title": "\"Manual sol artifacts\" workflow only supports network 'base' but README implies free network choice"
+    },
+    {
+      "repo": "rainlanguage/rain.flare",
+      "number": 100,
+      "url": "https://github.com/rainlanguage/rain.flare/issues/100",
+      "title": "[F49] [LOW] Return param name 'ethAmount'/'tokenAmount' is a misnomer for a unitless ratio and risks scale confusion"
     },
     {
       "repo": "rainlanguage/rain.flare",
@@ -6551,7 +6569,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 71,
+    "unvetted": 72,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6562,9 +6580,9 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 165,
+    "totalProducerPrs": 166,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 793,
+    "uncoveredIssues": 795,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 898
@@ -6572,8 +6590,8 @@
   "ages": {
     "openIssues": {
       "meanDays": 317.5,
-      "medianDays": 153.0,
-      "oldestDays": 1054.0
+      "medianDays": 153.1,
+      "oldestDays": 1054.1
     }
   },
   "issueWorklist": [
@@ -6969,16 +6987,6 @@
       "createdAtMs": 1781611380000
     },
     {
-      "repo": "rainlanguage/rain.flare",
-      "number": 100,
-      "url": "https://github.com/rainlanguage/rain.flare/issues/100",
-      "title": "[F49] [LOW] Return param name 'ethAmount'/'tokenAmount' is a misnomer for a unitless ratio and risks scale confusion",
-      "prs": [
-        "https://github.com/rainlanguage/rain.flare/pull/186"
-      ],
-      "createdAtMs": 1781611525000
-    },
-    {
       "repo": "rainlanguage/raindex.deploy",
       "number": 2776,
       "url": "https://github.com/rainlanguage/raindex.deploy/issues/2776",
@@ -6997,16 +7005,6 @@
         "https://github.com/rainlanguage/rain.erc4626.words/pull/259"
       ],
       "createdAtMs": 1781691758000
-    },
-    {
-      "repo": "rainlanguage/rainix",
-      "number": 236,
-      "url": "https://github.com/rainlanguage/rainix/issues/236",
-      "title": "Upstream the versioned deploy-constants completeness check into rainix",
-      "prs": [
-        "https://github.com/rainlanguage/rainix/pull/238"
-      ],
-      "createdAtMs": 1781982249000
     },
     {
       "repo": "rainlanguage/rainix",
@@ -10444,6 +10442,14 @@
     },
     {
       "repo": "rainlanguage/rain.flare",
+      "number": 100,
+      "url": "https://github.com/rainlanguage/rain.flare/issues/100",
+      "title": "[F49] [LOW] Return param name 'ethAmount'/'tokenAmount' is a misnomer for a unitless ratio and risks scale confusion",
+      "prs": [],
+      "createdAtMs": 1781611525000
+    },
+    {
+      "repo": "rainlanguage/rain.flare",
       "number": 110,
       "url": "https://github.com/rainlanguage/rain.flare/issues/110",
       "title": "[F59] [INFO] Interface declares getPooledFlrByShares and submit which have no in-repo consumers",
@@ -10529,6 +10535,14 @@
       "title": "15 vault addresses + a pinned fork block + hand-computed expected outputs are three independent sources of truth with no enforced agreement",
       "prs": [],
       "createdAtMs": 1781691793000
+    },
+    {
+      "repo": "rainlanguage/rainix",
+      "number": 236,
+      "url": "https://github.com/rainlanguage/rainix/issues/236",
+      "title": "Upstream the versioned deploy-constants completeness check into rainix",
+      "prs": [],
+      "createdAtMs": 1781982249000
     },
     {
       "repo": "rainlanguage/raindex.deploy",
