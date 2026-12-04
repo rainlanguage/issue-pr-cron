@@ -4339,6 +4339,12 @@
       "title": "[F14] [MEDIUM] Only a single fork happy-path value is tested; no mocked edge cases (zero rate, max, non-1e18) for getSFLRPerFLR18"
     },
     {
+      "repo": "rainlanguage/rain.flare",
+      "number": 45,
+      "url": "https://github.com/rainlanguage/rain.flare/issues/45",
+      "title": "[M02] [LOW] LibFlareContractRegistry getters return address(0) for an unknown name with no revert"
+    },
+    {
       "repo": "cyclofinance/cyclo.site",
       "number": 384,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/384",
@@ -6474,7 +6480,7 @@
     "leaks": 0,
     "totalProducerPrs": 164,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 779,
+    "uncoveredIssues": 780,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 898
@@ -6482,8 +6488,8 @@
   "ages": {
     "openIssues": {
       "meanDays": 317.0,
-      "medianDays": 152.5,
-      "oldestDays": 1053.5
+      "medianDays": 152.6,
+      "oldestDays": 1053.6
     }
   },
   "issueWorklist": [
@@ -6877,16 +6883,6 @@
         "https://github.com/rainlanguage/raindex.deploy/pull/2777"
       ],
       "createdAtMs": 1781540865000
-    },
-    {
-      "repo": "rainlanguage/rain.flare",
-      "number": 45,
-      "url": "https://github.com/rainlanguage/rain.flare/issues/45",
-      "title": "[M02] [LOW] LibFlareContractRegistry getters return address(0) for an unknown name with no revert",
-      "prs": [
-        "https://github.com/rainlanguage/rain.flare/pull/153"
-      ],
-      "createdAtMs": 1781610963000
     },
     {
       "repo": "rainlanguage/rain.flare",
@@ -10422,6 +10418,14 @@
       "title": "Update vendored dynamic-spread strategy to rain.strategies v6 (halflife exponent clamp)",
       "prs": [],
       "createdAtMs": 1781550637000
+    },
+    {
+      "repo": "rainlanguage/rain.flare",
+      "number": 45,
+      "url": "https://github.com/rainlanguage/rain.flare/issues/45",
+      "title": "[M02] [LOW] LibFlareContractRegistry getters return address(0) for an unknown name with no revert",
+      "prs": [],
+      "createdAtMs": 1781610963000
     },
     {
       "repo": "rainlanguage/rain.flare",
