@@ -4334,6 +4334,12 @@
     },
     {
       "repo": "rainlanguage/rain.erc4626.words",
+      "number": 55,
+      "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/55",
+      "title": "Inconsistent pragma version style: floating ^0.8.25 vs pinned =0.8.25 across files"
+    },
+    {
+      "repo": "rainlanguage/rain.erc4626.words",
       "number": 31,
       "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/31",
       "title": "Opcode index enumeration duplicated across Extern and SubParser libs, kept aligned only by hand-typed positional literals"
@@ -6546,16 +6552,16 @@
     "leaks": 0,
     "totalProducerPrs": 164,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 791,
+    "uncoveredIssues": 792,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 898
   },
   "ages": {
     "openIssues": {
-      "meanDays": 317.3,
-      "medianDays": 152.8,
-      "oldestDays": 1053.9
+      "meanDays": 317.4,
+      "medianDays": 152.9,
+      "oldestDays": 1054.0
     }
   },
   "issueWorklist": [
@@ -6969,26 +6975,6 @@
         "https://github.com/rainlanguage/raindex.deploy/pull/2793"
       ],
       "createdAtMs": 1781656860000
-    },
-    {
-      "repo": "rainlanguage/rain.erc4626.words",
-      "number": 18,
-      "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/18",
-      "title": "Base fork RPC default is defined twice (foundry.toml rpc_endpoint + LibFork constant) and the test bypasses the configurable one",
-      "prs": [
-        "https://github.com/rainlanguage/rain.erc4626.words/pull/222"
-      ],
-      "createdAtMs": 1781691095000
-    },
-    {
-      "repo": "rainlanguage/rain.erc4626.words",
-      "number": 55,
-      "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/55",
-      "title": "Inconsistent pragma version style: floating ^0.8.25 vs pinned =0.8.25 across files",
-      "prs": [
-        "https://github.com/rainlanguage/rain.erc4626.words/pull/225"
-      ],
-      "createdAtMs": 1781691306000
     },
     {
       "repo": "rainlanguage/rain.erc4626.words",
@@ -10480,11 +10466,27 @@
     },
     {
       "repo": "rainlanguage/rain.erc4626.words",
+      "number": 18,
+      "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/18",
+      "title": "Base fork RPC default is defined twice (foundry.toml rpc_endpoint + LibFork constant) and the test bypasses the configurable one",
+      "prs": [],
+      "createdAtMs": 1781691095000
+    },
+    {
+      "repo": "rainlanguage/rain.erc4626.words",
       "number": 31,
       "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/31",
       "title": "Opcode index enumeration duplicated across Extern and SubParser libs, kept aligned only by hand-typed positional literals",
       "prs": [],
       "createdAtMs": 1781691169000
+    },
+    {
+      "repo": "rainlanguage/rain.erc4626.words",
+      "number": 55,
+      "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/55",
+      "title": "Inconsistent pragma version style: floating ^0.8.25 vs pinned =0.8.25 across files",
+      "prs": [],
+      "createdAtMs": 1781691306000
     },
     {
       "repo": "rainlanguage/rain.erc4626.words",
