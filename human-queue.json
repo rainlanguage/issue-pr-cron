@@ -4358,6 +4358,12 @@
     },
     {
       "repo": "rainlanguage/rain.flare",
+      "number": 53,
+      "url": "https://github.com/rainlanguage/rain.flare/issues/53",
+      "title": "[F06] [MEDIUM] Excess msg.value is stranded in the caller; library never refunds overpayment"
+    },
+    {
+      "repo": "rainlanguage/rain.flare",
       "number": 45,
       "url": "https://github.com/rainlanguage/rain.flare/issues/45",
       "title": "[M02] [LOW] LibFlareContractRegistry getters return address(0) for an unknown name with no revert"
@@ -4373,6 +4379,12 @@
       "number": 229,
       "url": "https://github.com/rainlanguage/rainix/issues/229",
       "title": "Upstream the npm-package-blacklist CI job into a rainix reusable workflow"
+    },
+    {
+      "repo": "rainlanguage/raindex.deploy",
+      "number": 2766,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2766",
+      "title": "historicalOrderCharts: weighted-average merge divides by zero (NaN/Infinity chart point) when same-timestamp trades' output amounts sum to zero"
     },
     {
       "repo": "rainlanguage/raindex.deploy",
@@ -6498,16 +6510,16 @@
     "leaks": 0,
     "totalProducerPrs": 164,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 783,
+    "uncoveredIssues": 785,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 898
   },
   "ages": {
     "openIssues": {
-      "meanDays": 317.1,
-      "medianDays": 152.6,
-      "oldestDays": 1053.6
+      "meanDays": 317.2,
+      "medianDays": 152.7,
+      "oldestDays": 1053.7
     }
   },
   "issueWorklist": [
@@ -6891,26 +6903,6 @@
         "https://github.com/cyclofinance/cyclo.site/pull/407"
       ],
       "createdAtMs": 1777376383000
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 2766,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2766",
-      "title": "historicalOrderCharts: weighted-average merge divides by zero (NaN/Infinity chart point) when same-timestamp trades' output amounts sum to zero",
-      "prs": [
-        "https://github.com/rainlanguage/raindex.deploy/pull/2777"
-      ],
-      "createdAtMs": 1781540865000
-    },
-    {
-      "repo": "rainlanguage/rain.flare",
-      "number": 53,
-      "url": "https://github.com/rainlanguage/rain.flare/issues/53",
-      "title": "[F06] [MEDIUM] Excess msg.value is stranded in the caller; library never refunds overpayment",
-      "prs": [
-        "https://github.com/rainlanguage/rain.flare/pull/164"
-      ],
-      "createdAtMs": 1781611231000
     },
     {
       "repo": "rainlanguage/rain.flare",
@@ -10392,6 +10384,14 @@
       "createdAtMs": 1781462222000
     },
     {
+      "repo": "rainlanguage/raindex.deploy",
+      "number": 2766,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2766",
+      "title": "historicalOrderCharts: weighted-average merge divides by zero (NaN/Infinity chart point) when same-timestamp trades' output amounts sum to zero",
+      "prs": [],
+      "createdAtMs": 1781540865000
+    },
+    {
       "repo": "rainlanguage/rainix",
       "number": 229,
       "url": "https://github.com/rainlanguage/rainix/issues/229",
@@ -10414,6 +10414,14 @@
       "title": "[M02] [LOW] LibFlareContractRegistry getters return address(0) for an unknown name with no revert",
       "prs": [],
       "createdAtMs": 1781610963000
+    },
+    {
+      "repo": "rainlanguage/rain.flare",
+      "number": 53,
+      "url": "https://github.com/rainlanguage/rain.flare/issues/53",
+      "title": "[F06] [MEDIUM] Excess msg.value is stranded in the caller; library never refunds overpayment",
+      "prs": [],
+      "createdAtMs": 1781611231000
     },
     {
       "repo": "rainlanguage/rain.flare",
