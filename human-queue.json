@@ -4334,9 +4334,27 @@
     },
     {
       "repo": "rainlanguage/rain.flare",
+      "number": 69,
+      "url": "https://github.com/rainlanguage/rain.flare/issues/69",
+      "title": "[F22] [MEDIUM] FtsoV2 LTS path assumes getFeedByIdInWei is 18-decimal but returns a bare uint with no decimals tag, so any future opcode consumer inherits an undetectable scale bug"
+    },
+    {
+      "repo": "rainlanguage/rain.flare",
+      "number": 68,
+      "url": "https://github.com/rainlanguage/rain.flare/issues/68",
+      "title": "[F21] [MEDIUM] sFLR exchange-rate opcode hardcodes 18 decimals against an external upgradeable proxy, pinned only by one exact-value fork assertion"
+    },
+    {
+      "repo": "rainlanguage/rain.flare",
       "number": 61,
       "url": "https://github.com/rainlanguage/rain.flare/issues/61",
       "title": "[F14] [MEDIUM] Only a single fork happy-path value is tested; no mocked edge cases (zero rate, max, non-1e18) for getSFLRPerFLR18"
+    },
+    {
+      "repo": "rainlanguage/rain.flare",
+      "number": 59,
+      "url": "https://github.com/rainlanguage/rain.flare/issues/59",
+      "title": "[F12] [MEDIUM] Only a single happy-path fork test; no unit/mock test, no rate-mapping or float-conversion assertions"
     },
     {
       "repo": "rainlanguage/rain.flare",
@@ -6480,14 +6498,14 @@
     "leaks": 0,
     "totalProducerPrs": 164,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 780,
+    "uncoveredIssues": 783,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 898
   },
   "ages": {
     "openIssues": {
-      "meanDays": 317.0,
+      "meanDays": 317.1,
       "medianDays": 152.6,
       "oldestDays": 1053.6
     }
@@ -6893,36 +6911,6 @@
         "https://github.com/rainlanguage/rain.flare/pull/164"
       ],
       "createdAtMs": 1781611231000
-    },
-    {
-      "repo": "rainlanguage/rain.flare",
-      "number": 59,
-      "url": "https://github.com/rainlanguage/rain.flare/issues/59",
-      "title": "[F12] [MEDIUM] Only a single happy-path fork test; no unit/mock test, no rate-mapping or float-conversion assertions",
-      "prs": [
-        "https://github.com/rainlanguage/rain.flare/pull/163"
-      ],
-      "createdAtMs": 1781611272000
-    },
-    {
-      "repo": "rainlanguage/rain.flare",
-      "number": 68,
-      "url": "https://github.com/rainlanguage/rain.flare/issues/68",
-      "title": "[F21] [MEDIUM] sFLR exchange-rate opcode hardcodes 18 decimals against an external upgradeable proxy, pinned only by one exact-value fork assertion",
-      "prs": [
-        "https://github.com/rainlanguage/rain.flare/pull/160"
-      ],
-      "createdAtMs": 1781611333000
-    },
-    {
-      "repo": "rainlanguage/rain.flare",
-      "number": 69,
-      "url": "https://github.com/rainlanguage/rain.flare/issues/69",
-      "title": "[F22] [MEDIUM] FtsoV2 LTS path assumes getFeedByIdInWei is 18-decimal but returns a bare uint with no decimals tag, so any future opcode consumer inherits an undetectable scale bug",
-      "prs": [
-        "https://github.com/rainlanguage/rain.flare/pull/160"
-      ],
-      "createdAtMs": 1781611340000
     },
     {
       "repo": "rainlanguage/rain.flare",
@@ -10429,11 +10417,35 @@
     },
     {
       "repo": "rainlanguage/rain.flare",
+      "number": 59,
+      "url": "https://github.com/rainlanguage/rain.flare/issues/59",
+      "title": "[F12] [MEDIUM] Only a single happy-path fork test; no unit/mock test, no rate-mapping or float-conversion assertions",
+      "prs": [],
+      "createdAtMs": 1781611272000
+    },
+    {
+      "repo": "rainlanguage/rain.flare",
       "number": 61,
       "url": "https://github.com/rainlanguage/rain.flare/issues/61",
       "title": "[F14] [MEDIUM] Only a single fork happy-path value is tested; no mocked edge cases (zero rate, max, non-1e18) for getSFLRPerFLR18",
       "prs": [],
       "createdAtMs": 1781611286000
+    },
+    {
+      "repo": "rainlanguage/rain.flare",
+      "number": 68,
+      "url": "https://github.com/rainlanguage/rain.flare/issues/68",
+      "title": "[F21] [MEDIUM] sFLR exchange-rate opcode hardcodes 18 decimals against an external upgradeable proxy, pinned only by one exact-value fork assertion",
+      "prs": [],
+      "createdAtMs": 1781611333000
+    },
+    {
+      "repo": "rainlanguage/rain.flare",
+      "number": 69,
+      "url": "https://github.com/rainlanguage/rain.flare/issues/69",
+      "title": "[F22] [MEDIUM] FtsoV2 LTS path assumes getFeedByIdInWei is 18-decimal but returns a bare uint with no decimals tag, so any future opcode consumer inherits an undetectable scale bug",
+      "prs": [],
+      "createdAtMs": 1781611340000
     },
     {
       "repo": "rainlanguage/rain.flare",
