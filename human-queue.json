@@ -4333,6 +4333,12 @@
       "title": "[C-flreth-registry] [LOW] 3 mutation-coverage gap(s) in src/lib/flreth/LibDineroFlrEth.sol, src/lib/registry/LibFlareContractRegistry.sol — tests on amt/flreth-registry"
     },
     {
+      "repo": "rainlanguage/rain.flare",
+      "number": 61,
+      "url": "https://github.com/rainlanguage/rain.flare/issues/61",
+      "title": "[F14] [MEDIUM] Only a single fork happy-path value is tested; no mocked edge cases (zero rate, max, non-1e18) for getSFLRPerFLR18"
+    },
+    {
       "repo": "cyclofinance/cyclo.site",
       "number": 384,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/384",
@@ -6468,7 +6474,7 @@
     "leaks": 0,
     "totalProducerPrs": 164,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 778,
+    "uncoveredIssues": 779,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 898
@@ -6477,7 +6483,7 @@
     "openIssues": {
       "meanDays": 316.9,
       "medianDays": 152.4,
-      "oldestDays": 1053.4
+      "oldestDays": 1053.5
     }
   },
   "issueWorklist": [
@@ -6901,16 +6907,6 @@
         "https://github.com/rainlanguage/rain.flare/pull/163"
       ],
       "createdAtMs": 1781611272000
-    },
-    {
-      "repo": "rainlanguage/rain.flare",
-      "number": 61,
-      "url": "https://github.com/rainlanguage/rain.flare/issues/61",
-      "title": "[F14] [MEDIUM] Only a single fork happy-path value is tested; no mocked edge cases (zero rate, max, non-1e18) for getSFLRPerFLR18",
-      "prs": [
-        "https://github.com/rainlanguage/rain.flare/pull/139"
-      ],
-      "createdAtMs": 1781611286000
     },
     {
       "repo": "rainlanguage/rain.flare",
@@ -10436,6 +10432,14 @@
       "title": "Update vendored dynamic-spread strategy to rain.strategies v6 (halflife exponent clamp)",
       "prs": [],
       "createdAtMs": 1781550637000
+    },
+    {
+      "repo": "rainlanguage/rain.flare",
+      "number": 61,
+      "url": "https://github.com/rainlanguage/rain.flare/issues/61",
+      "title": "[F14] [MEDIUM] Only a single fork happy-path value is tested; no mocked edge cases (zero rate, max, non-1e18) for getSFLRPerFLR18",
+      "prs": [],
+      "createdAtMs": 1781611286000
     },
     {
       "repo": "rainlanguage/rain.flare",
