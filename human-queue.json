@@ -4316,9 +4316,27 @@
     },
     {
       "repo": "rainlanguage/rain.erc4626.words",
+      "number": 116,
+      "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/116",
+      "title": "Authoring-meta descriptions omit the lossless-revert constraint and over-claim that any float amount works"
+    },
+    {
+      "repo": "rainlanguage/rain.erc4626.words",
       "number": 93,
       "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/93",
       "title": "Rounding direction of convertToAssets is undocumented and untested; no proof it favors the non-interactive party"
+    },
+    {
+      "repo": "rainlanguage/rain.erc4626.words",
+      "number": 68,
+      "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/68",
+      "title": "ERC4626 convert* rounding direction (floor, attacker-controllable) passed through unchecked and undocumented"
+    },
+    {
+      "repo": "rainlanguage/rain.erc4626.words",
+      "number": 31,
+      "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/31",
+      "title": "Opcode index enumeration duplicated across Extern and SubParser libs, kept aligned only by hand-typed positional literals"
     },
     {
       "repo": "rainlanguage/rain.erc4626.words",
@@ -6510,7 +6528,7 @@
     "leaks": 0,
     "totalProducerPrs": 164,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 785,
+    "uncoveredIssues": 788,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 898
@@ -6518,8 +6536,8 @@
   "ages": {
     "openIssues": {
       "meanDays": 317.2,
-      "medianDays": 152.7,
-      "oldestDays": 1053.7
+      "medianDays": 152.8,
+      "oldestDays": 1053.8
     }
   },
   "issueWorklist": [
@@ -6976,34 +6994,13 @@
     },
     {
       "repo": "rainlanguage/rain.erc4626.words",
-      "number": 31,
-      "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/31",
-      "title": "Opcode index enumeration duplicated across Extern and SubParser libs, kept aligned only by hand-typed positional literals",
-      "prs": [
-        "https://github.com/rainlanguage/rain.erc4626.words/pull/188"
-      ],
-      "createdAtMs": 1781691169000
-    },
-    {
-      "repo": "rainlanguage/rain.erc4626.words",
       "number": 55,
       "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/55",
       "title": "Inconsistent pragma version style: floating ^0.8.25 vs pinned =0.8.25 across files",
       "prs": [
-        "https://github.com/rainlanguage/rain.erc4626.words/pull/194",
         "https://github.com/rainlanguage/rain.erc4626.words/pull/225"
       ],
       "createdAtMs": 1781691306000
-    },
-    {
-      "repo": "rainlanguage/rain.erc4626.words",
-      "number": 68,
-      "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/68",
-      "title": "ERC4626 convert* rounding direction (floor, attacker-controllable) passed through unchecked and undocumented",
-      "prs": [
-        "https://github.com/rainlanguage/rain.erc4626.words/pull/162"
-      ],
-      "createdAtMs": 1781691380000
     },
     {
       "repo": "rainlanguage/rain.erc4626.words",
@@ -7014,16 +7011,6 @@
         "https://github.com/rainlanguage/rain.erc4626.words/pull/233"
       ],
       "createdAtMs": 1781691473000
-    },
-    {
-      "repo": "rainlanguage/rain.erc4626.words",
-      "number": 116,
-      "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/116",
-      "title": "Authoring-meta descriptions omit the lossless-revert constraint and over-claim that any float amount works",
-      "prs": [
-        "https://github.com/rainlanguage/rain.erc4626.words/pull/188"
-      ],
-      "createdAtMs": 1781691661000
     },
     {
       "repo": "rainlanguage/rain.erc4626.words",
@@ -10481,11 +10468,35 @@
     },
     {
       "repo": "rainlanguage/rain.erc4626.words",
+      "number": 31,
+      "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/31",
+      "title": "Opcode index enumeration duplicated across Extern and SubParser libs, kept aligned only by hand-typed positional literals",
+      "prs": [],
+      "createdAtMs": 1781691169000
+    },
+    {
+      "repo": "rainlanguage/rain.erc4626.words",
+      "number": 68,
+      "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/68",
+      "title": "ERC4626 convert* rounding direction (floor, attacker-controllable) passed through unchecked and undocumented",
+      "prs": [],
+      "createdAtMs": 1781691380000
+    },
+    {
+      "repo": "rainlanguage/rain.erc4626.words",
       "number": 93,
       "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/93",
       "title": "Rounding direction of convertToAssets is undocumented and untested; no proof it favors the non-interactive party",
       "prs": [],
       "createdAtMs": 1781691527000
+    },
+    {
+      "repo": "rainlanguage/rain.erc4626.words",
+      "number": 116,
+      "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/116",
+      "title": "Authoring-meta descriptions omit the lossless-revert constraint and over-claim that any float amount works",
+      "prs": [],
+      "createdAtMs": 1781691661000
     },
     {
       "repo": "rainlanguage/rain.erc4626.words",
