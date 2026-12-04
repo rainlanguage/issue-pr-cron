@@ -4340,6 +4340,12 @@
     },
     {
       "repo": "rainlanguage/rain.erc4626.words",
+      "number": 13,
+      "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/13",
+      "title": "Pointers regeneration (BuildPointers.sol) is not in any in-repo build step; the git-clean check depends on an external reusable workflow ass"
+    },
+    {
+      "repo": "rainlanguage/rain.erc4626.words",
       "number": 11,
       "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/11",
       "title": "\"Manual sol artifacts\" workflow only supports network 'base' but README implies free network choice"
@@ -6540,7 +6546,7 @@
     "leaks": 0,
     "totalProducerPrs": 164,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 790,
+    "uncoveredIssues": 791,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 898
@@ -6549,7 +6555,7 @@
     "openIssues": {
       "meanDays": 317.3,
       "medianDays": 152.8,
-      "oldestDays": 1053.8
+      "oldestDays": 1053.9
     }
   },
   "issueWorklist": [
@@ -6963,16 +6969,6 @@
         "https://github.com/rainlanguage/raindex.deploy/pull/2793"
       ],
       "createdAtMs": 1781656860000
-    },
-    {
-      "repo": "rainlanguage/rain.erc4626.words",
-      "number": 13,
-      "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/13",
-      "title": "Pointers regeneration (BuildPointers.sol) is not in any in-repo build step; the git-clean check depends on an external reusable workflow ass",
-      "prs": [
-        "https://github.com/rainlanguage/rain.erc4626.words/pull/220"
-      ],
-      "createdAtMs": 1781691066000
     },
     {
       "repo": "rainlanguage/rain.erc4626.words",
@@ -10473,6 +10469,14 @@
       "title": "\"Manual sol artifacts\" workflow only supports network 'base' but README implies free network choice",
       "prs": [],
       "createdAtMs": 1781691055000
+    },
+    {
+      "repo": "rainlanguage/rain.erc4626.words",
+      "number": 13,
+      "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/13",
+      "title": "Pointers regeneration (BuildPointers.sol) is not in any in-repo build step; the git-clean check depends on an external reusable workflow ass",
+      "prs": [],
+      "createdAtMs": 1781691066000
     },
     {
       "repo": "rainlanguage/rain.erc4626.words",
