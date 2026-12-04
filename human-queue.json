@@ -4381,6 +4381,12 @@
       "title": "\"Manual sol artifacts\" workflow only supports network 'base' but README implies free network choice"
     },
     {
+      "repo": "rainlanguage/raindex.deploy",
+      "number": 2776,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2776",
+      "title": "RaindexOrderBuilder: sequential RPC round-trips inflate order prep"
+    },
+    {
       "repo": "rainlanguage/rain.flare",
       "number": 100,
       "url": "https://github.com/rainlanguage/rain.flare/issues/100",
@@ -4397,6 +4403,12 @@
       "number": 88,
       "url": "https://github.com/rainlanguage/rain.flare/issues/88",
       "title": "[F37] [LOW] Both interface functions are undocumented (no NatSpec, no decimals/semantics)"
+    },
+    {
+      "repo": "rainlanguage/rain.flare",
+      "number": 79,
+      "url": "https://github.com/rainlanguage/rain.flare/issues/79",
+      "title": "[F28] [LOW] Library returns un-bounded decimals; DecimalsTooLarge guard is the caller's responsibility and undocumented"
     },
     {
       "repo": "rainlanguage/rain.flare",
@@ -6582,7 +6594,7 @@
     "leaks": 0,
     "totalProducerPrs": 166,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 795,
+    "uncoveredIssues": 797,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 898
@@ -6591,7 +6603,7 @@
     "openIssues": {
       "meanDays": 317.6,
       "medianDays": 153.1,
-      "oldestDays": 1054.1
+      "oldestDays": 1054.2
     }
   },
   "issueWorklist": [
@@ -6975,26 +6987,6 @@
         "https://github.com/cyclofinance/cyclo.site/pull/407"
       ],
       "createdAtMs": 1777376383000
-    },
-    {
-      "repo": "rainlanguage/rain.flare",
-      "number": 79,
-      "url": "https://github.com/rainlanguage/rain.flare/issues/79",
-      "title": "[F28] [LOW] Library returns un-bounded decimals; DecimalsTooLarge guard is the caller's responsibility and undocumented",
-      "prs": [
-        "https://github.com/rainlanguage/rain.flare/pull/188"
-      ],
-      "createdAtMs": 1781611380000
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 2776,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2776",
-      "title": "RaindexOrderBuilder: sequential RPC round-trips inflate order prep",
-      "prs": [
-        "https://github.com/rainlanguage/raindex.deploy/pull/2793"
-      ],
-      "createdAtMs": 1781656860000
     },
     {
       "repo": "rainlanguage/rain.erc4626.words",
@@ -10426,6 +10418,14 @@
     },
     {
       "repo": "rainlanguage/rain.flare",
+      "number": 79,
+      "url": "https://github.com/rainlanguage/rain.flare/issues/79",
+      "title": "[F28] [LOW] Library returns un-bounded decimals; DecimalsTooLarge guard is the caller's responsibility and undocumented",
+      "prs": [],
+      "createdAtMs": 1781611380000
+    },
+    {
+      "repo": "rainlanguage/rain.flare",
       "number": 88,
       "url": "https://github.com/rainlanguage/rain.flare/issues/88",
       "title": "[F37] [LOW] Both interface functions are undocumented (no NatSpec, no decimals/semantics)",
@@ -10455,6 +10455,14 @@
       "title": "[F59] [INFO] Interface declares getPooledFlrByShares and submit which have no in-repo consumers",
       "prs": [],
       "createdAtMs": 1781611592000
+    },
+    {
+      "repo": "rainlanguage/raindex.deploy",
+      "number": 2776,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2776",
+      "title": "RaindexOrderBuilder: sequential RPC round-trips inflate order prep",
+      "prs": [],
+      "createdAtMs": 1781656860000
     },
     {
       "repo": "rainlanguage/rain.erc4626.words",
