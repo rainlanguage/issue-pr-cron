@@ -6477,7 +6477,7 @@
     "openIssues": {
       "meanDays": 316.8,
       "medianDays": 152.3,
-      "oldestDays": 1053.3
+      "oldestDays": 1053.4
     }
   },
   "issueWorklist": [
@@ -6938,7 +6938,6 @@
       "url": "https://github.com/rainlanguage/rain.flare/issues/79",
       "title": "[F28] [LOW] Library returns un-bounded decimals; DecimalsTooLarge guard is the caller's responsibility and undocumented",
       "prs": [
-        "https://github.com/rainlanguage/rain.flare/pull/137",
         "https://github.com/rainlanguage/rain.flare/pull/188"
       ],
       "createdAtMs": 1781611380000
