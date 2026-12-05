@@ -640,10 +640,10 @@
         "count": 74,
         "prs": [
           {
-            "repo": "rainlanguage/rain.factory",
-            "number": 317,
-            "url": "https://github.com/rainlanguage/rain.factory/pull/317",
-            "title": "Write the ERC-1967 beacon slot when placing a proxy locally"
+            "repo": "rainlanguage/rain.factory.deploy",
+            "number": 101,
+            "url": "https://github.com/rainlanguage/rain.factory.deploy/pull/101",
+            "title": "Bump rain-factory to 0.2.26"
           },
           {
             "repo": "rainlanguage/rain.deploy",
@@ -4976,6 +4976,12 @@
     },
     {
       "repo": "cyclofinance/cyclo.site",
+      "number": 312,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/312",
+      "title": "[A03-1] [LOW] Symbol-keyed lookups in AccountStats are case-sensitive without normalization"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
       "number": 310,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/310",
       "title": "[A08-1] [LOW] Unhandled rejection in DataFetcherProvider onMount silently bricks pricing UI"
@@ -6732,7 +6738,7 @@
     "leaks": 0,
     "totalProducerPrs": 168,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 818,
+    "uncoveredIssues": 819,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 898
@@ -6804,16 +6810,6 @@
         "https://github.com/cyclofinance/cyclo.site/pull/434"
       ],
       "createdAtMs": 1777371671000
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
-      "number": 312,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/312",
-      "title": "[A03-1] [LOW] Symbol-keyed lookups in AccountStats are case-sensitive without normalization",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/404"
-      ],
-      "createdAtMs": 1777371683000
     },
     {
       "repo": "cyclofinance/cyclo.site",
@@ -9774,6 +9770,14 @@
       "title": "[A08-1] [LOW] Unhandled rejection in DataFetcherProvider onMount silently bricks pricing UI",
       "prs": [],
       "createdAtMs": 1777371669000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 312,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/312",
+      "title": "[A03-1] [LOW] Symbol-keyed lookups in AccountStats are case-sensitive without normalization",
+      "prs": [],
+      "createdAtMs": 1777371683000
     },
     {
       "repo": "cyclofinance/cyclo.site",
