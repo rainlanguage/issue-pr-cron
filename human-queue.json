@@ -4880,6 +4880,18 @@
     },
     {
       "repo": "cyclofinance/cyclo.site",
+      "number": 314,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/314",
+      "title": "[A03-3] [LOW] Unguarded totalRewards access in AccountStats"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 310,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/310",
+      "title": "[A08-1] [LOW] Unhandled rejection in DataFetcherProvider onMount silently bricks pricing UI"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
       "number": 307,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/307",
       "title": "[A02-1] [MEDIUM] blockNumberStore.refresh has no concurrency control; out-of-order responses corrupt store"
@@ -6630,15 +6642,15 @@
     "leaks": 0,
     "totalProducerPrs": 166,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 803,
+    "uncoveredIssues": 805,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 898
   },
   "ages": {
     "openIssues": {
-      "meanDays": 317.9,
-      "medianDays": 153.4,
+      "meanDays": 318.0,
+      "medianDays": 153.5,
       "oldestDays": 1054.5
     }
   },
@@ -6695,16 +6707,6 @@
     },
     {
       "repo": "cyclofinance/cyclo.site",
-      "number": 310,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/310",
-      "title": "[A08-1] [LOW] Unhandled rejection in DataFetcherProvider onMount silently bricks pricing UI",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/388"
-      ],
-      "createdAtMs": 1777371669000
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
       "number": 311,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/311",
       "title": "[A08-2] [MEDIUM] DataFetcherProvider serves stale Flare DataFetcher after network switch",
@@ -6722,16 +6724,6 @@
         "https://github.com/cyclofinance/cyclo.site/pull/404"
       ],
       "createdAtMs": 1777371683000
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
-      "number": 314,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/314",
-      "title": "[A03-3] [LOW] Unguarded totalRewards access in AccountStats",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/389"
-      ],
-      "createdAtMs": 1777371688000
     },
     {
       "repo": "cyclofinance/cyclo.site",
@@ -9815,6 +9807,22 @@
       "title": "[A02-1] [MEDIUM] blockNumberStore.refresh has no concurrency control; out-of-order responses corrupt store",
       "prs": [],
       "createdAtMs": 1777371662000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 310,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/310",
+      "title": "[A08-1] [LOW] Unhandled rejection in DataFetcherProvider onMount silently bricks pricing UI",
+      "prs": [],
+      "createdAtMs": 1777371669000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 314,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/314",
+      "title": "[A03-3] [LOW] Unguarded totalRewards access in AccountStats",
+      "prs": [],
+      "createdAtMs": 1777371688000
     },
     {
       "repo": "cyclofinance/cyclo.site",
