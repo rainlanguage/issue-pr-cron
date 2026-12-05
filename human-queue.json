@@ -637,13 +637,19 @@
         ]
       },
       "un-vetted": {
-        "count": 71,
+        "count": 72,
         "prs": [
           {
-            "repo": "rainlanguage/rain.factory",
-            "number": 316,
-            "url": "https://github.com/rainlanguage/rain.factory/pull/316",
-            "title": "Registry beacon proxy local step builds real proxy and beacon state"
+            "repo": "S01-Issuer/st0x.deploy",
+            "number": 698,
+            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/698",
+            "title": "Release 0.1.32 on rain-vats 0.2.30 and rain-factory 0.2.26"
+          },
+          {
+            "repo": "rainlanguage/rain.deploy",
+            "number": 430,
+            "url": "https://github.com/rainlanguage/rain.deploy/pull/430",
+            "title": "Release 0.1.49"
           },
           {
             "repo": "S01-Issuer/salt.deploy",
@@ -1764,6 +1770,12 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "rainlanguage/rain.factory",
+      "number": 318,
+      "url": "https://github.com/rainlanguage/rain.factory/issues/318",
+      "title": "Mutation: registry beacon proxy local step builds real state (#316)"
+    },
     {
       "repo": "rainlanguage/rain.deploy",
       "number": 429,
@@ -4916,6 +4928,18 @@
     },
     {
       "repo": "cyclofinance/cyclo.site",
+      "number": 330,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/330",
+      "title": "[A15-2] [LOW] Default no-op validate lets empty string and lone '.' reach amount in Input.svelte"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 328,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/328",
+      "title": "[A15-1] [LOW] External amount updates bypass handleDecimalSeparator sanitization in Input.svelte"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
       "number": 326,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/326",
       "title": "[A13-2] [LOW] HrefButton does not enforce rel=noopener for target=_blank"
@@ -4967,6 +4991,12 @@
       "number": 314,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/314",
       "title": "[A03-3] [LOW] Unguarded totalRewards access in AccountStats"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 312,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/312",
+      "title": "[A03-1] [LOW] Symbol-keyed lookups in AccountStats are case-sensitive without normalization"
     },
     {
       "repo": "cyclofinance/cyclo.site",
@@ -6713,7 +6743,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 71,
+    "unvetted": 72,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6724,18 +6754,18 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 165,
+    "totalProducerPrs": 166,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 820,
+    "uncoveredIssues": 824,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 900
+    "openIssues": 901
   },
   "ages": {
     "openIssues": {
-      "meanDays": 317.6,
+      "meanDays": 317.3,
       "medianDays": 153.8,
-      "oldestDays": 1054.8
+      "oldestDays": 1054.9
     }
   },
   "issueWorklist": [
@@ -6801,16 +6831,6 @@
     },
     {
       "repo": "cyclofinance/cyclo.site",
-      "number": 312,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/312",
-      "title": "[A03-1] [LOW] Symbol-keyed lookups in AccountStats are case-sensitive without normalization",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/404"
-      ],
-      "createdAtMs": 1777371683000
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
       "number": 318,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/318",
       "title": "[A01-4] [LOW] STALE_PERIOD of 30 days passed to Pyth getPriceNoOlderThan in frontend display",
@@ -6848,26 +6868,6 @@
         "https://github.com/cyclofinance/cyclo.site/pull/425"
       ],
       "createdAtMs": 1777372635000
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
-      "number": 328,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/328",
-      "title": "[A15-1] [LOW] External amount updates bypass handleDecimalSeparator sanitization in Input.svelte",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/405"
-      ],
-      "createdAtMs": 1777372636000
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
-      "number": 330,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/330",
-      "title": "[A15-2] [LOW] Default no-op validate lets empty string and lone '.' reach amount in Input.svelte",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/405"
-      ],
-      "createdAtMs": 1777372638000
     },
     {
       "repo": "cyclofinance/cyclo.site",
@@ -9771,6 +9771,14 @@
     },
     {
       "repo": "cyclofinance/cyclo.site",
+      "number": 312,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/312",
+      "title": "[A03-1] [LOW] Symbol-keyed lookups in AccountStats are case-sensitive without normalization",
+      "prs": [],
+      "createdAtMs": 1777371683000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
       "number": 314,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/314",
       "title": "[A03-3] [LOW] Unguarded totalRewards access in AccountStats",
@@ -9840,6 +9848,22 @@
       "title": "[A13-2] [LOW] HrefButton does not enforce rel=noopener for target=_blank",
       "prs": [],
       "createdAtMs": 1777372635000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 328,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/328",
+      "title": "[A15-1] [LOW] External amount updates bypass handleDecimalSeparator sanitization in Input.svelte",
+      "prs": [],
+      "createdAtMs": 1777372636000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 330,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/330",
+      "title": "[A15-2] [LOW] Default no-op validate lets empty string and lone '.' reach amount in Input.svelte",
+      "prs": [],
+      "createdAtMs": 1777372638000
     },
     {
       "repo": "cyclofinance/cyclo.site",
@@ -14056,6 +14080,14 @@
       "title": "Mutation: etchDependencyClosure places own-suite dependencies (#428)",
       "prs": [],
       "createdAtMs": 1796473895000
+    },
+    {
+      "repo": "rainlanguage/rain.factory",
+      "number": 318,
+      "url": "https://github.com/rainlanguage/rain.factory/issues/318",
+      "title": "Mutation: registry beacon proxy local step builds real state (#316)",
+      "prs": [],
+      "createdAtMs": 1796479396000
     }
   ]
 }

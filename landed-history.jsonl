@@ -1384,3 +1384,4 @@
 {"ts":"2026-12-05T12:31:26Z","observedAt":"2026-12-05T12:32:54Z","kind":"pr","repo":"rainlanguage/rain.deploy","number":428}
 {"ts":"2026-12-05T12:26:16Z","observedAt":"2026-12-05T12:32:54Z","kind":"pr","repo":"rainlanguage/rain.vats","number":373}
 {"ts":"2026-12-05T13:25:40Z","observedAt":"2026-12-05T13:32:05Z","kind":"pr","repo":"rainlanguage/rain.factory.deploy","number":101}
+{"ts":"2026-12-05T14:03:07Z","observedAt":"2026-12-05T14:31:54Z","kind":"pr","repo":"rainlanguage/rain.factory","number":316}
