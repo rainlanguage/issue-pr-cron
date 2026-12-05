@@ -4922,6 +4922,12 @@
     },
     {
       "repo": "cyclofinance/cyclo.site",
+      "number": 338,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/338",
+      "title": "[A24-1] Select.svelte: match bound selection by value/key by default (not reference)"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
       "number": 336,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/336",
       "title": "[A10-3] [MEDIUM] DsfStrategy disableDeploy guard for overrideDepositAmount never fires"
@@ -6804,7 +6810,7 @@
     "leaks": 0,
     "totalProducerPrs": 165,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 833,
+    "uncoveredIssues": 834,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 901
@@ -6866,16 +6872,6 @@
         "https://github.com/cyclofinance/cyclo.site/pull/425"
       ],
       "createdAtMs": 1777372635000
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
-      "number": 338,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/338",
-      "title": "[A24-1] Select.svelte: match bound selection by value/key by default (not reference)",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/418"
-      ],
-      "createdAtMs": 1777376318000
     },
     {
       "repo": "cyclofinance/cyclo.site",
@@ -9894,6 +9890,14 @@
       "title": "[A10-3] [MEDIUM] DsfStrategy disableDeploy guard for overrideDepositAmount never fires",
       "prs": [],
       "createdAtMs": 1777372645000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 338,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/338",
+      "title": "[A24-1] Select.svelte: match bound selection by value/key by default (not reference)",
+      "prs": [],
+      "createdAtMs": 1777376318000
     },
     {
       "repo": "cyclofinance/cyclo.site",
