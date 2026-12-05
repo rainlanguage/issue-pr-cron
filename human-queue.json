@@ -5036,15 +5036,33 @@
     },
     {
       "repo": "cyclofinance/cyclo.site",
+      "number": 306,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/306",
+      "title": "[A04-3] [LOW] transactionHash interpolated into explorer URL without validation"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
       "number": 305,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/305",
       "title": "[A04-2] [MEDIUM] AccountStatus.svelte trusts subgraph response shape unguarded"
     },
     {
       "repo": "cyclofinance/cyclo.site",
+      "number": 304,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/304",
+      "title": "[A04-1] [LOW] AccountStatus.svelte accepts unvalidated account address prop"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
       "number": 303,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/303",
       "title": "[A05-2] [INFO] Raw error.message rendered to user in AccountSummary.svelte"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 302,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/302",
+      "title": "[A05-1] Validate the account route param at the SvelteKit boundary (param matcher + load), not per-component"
     },
     {
       "repo": "cyclofinance/cyclo.site",
@@ -6786,49 +6804,19 @@
     "leaks": 0,
     "totalProducerPrs": 165,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 830,
+    "uncoveredIssues": 833,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 901
   },
   "ages": {
     "openIssues": {
-      "meanDays": 317.5,
+      "meanDays": 317.6,
       "medianDays": 154.1,
-      "oldestDays": 1055.1
+      "oldestDays": 1055.2
     }
   },
   "issueWorklist": [
-    {
-      "repo": "cyclofinance/cyclo.site",
-      "number": 302,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/302",
-      "title": "[A05-1] Validate the account route param at the SvelteKit boundary (param matcher + load), not per-component",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/414"
-      ],
-      "createdAtMs": 1777371646000
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
-      "number": 304,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/304",
-      "title": "[A04-1] [LOW] AccountStatus.svelte accepts unvalidated account address prop",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/413"
-      ],
-      "createdAtMs": 1777371655000
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
-      "number": 306,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/306",
-      "title": "[A04-3] [LOW] transactionHash interpolated into explorer URL without validation",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/413"
-      ],
-      "createdAtMs": 1777371659000
-    },
     {
       "repo": "cyclofinance/cyclo.site",
       "number": 309,
@@ -9717,6 +9705,14 @@
     },
     {
       "repo": "cyclofinance/cyclo.site",
+      "number": 302,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/302",
+      "title": "[A05-1] Validate the account route param at the SvelteKit boundary (param matcher + load), not per-component",
+      "prs": [],
+      "createdAtMs": 1777371646000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
       "number": 303,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/303",
       "title": "[A05-2] [INFO] Raw error.message rendered to user in AccountSummary.svelte",
@@ -9725,11 +9721,27 @@
     },
     {
       "repo": "cyclofinance/cyclo.site",
+      "number": 304,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/304",
+      "title": "[A04-1] [LOW] AccountStatus.svelte accepts unvalidated account address prop",
+      "prs": [],
+      "createdAtMs": 1777371655000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
       "number": 305,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/305",
       "title": "[A04-2] [MEDIUM] AccountStatus.svelte trusts subgraph response shape unguarded",
       "prs": [],
       "createdAtMs": 1777371657000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 306,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/306",
+      "title": "[A04-3] [LOW] transactionHash interpolated into explorer URL without validation",
+      "prs": [],
+      "createdAtMs": 1777371659000
     },
     {
       "repo": "cyclofinance/cyclo.site",
