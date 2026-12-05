@@ -637,7 +637,7 @@
         ]
       },
       "un-vetted": {
-        "count": 74,
+        "count": 73,
         "prs": [
           {
             "repo": "rainlanguage/rain.deploy",
@@ -662,12 +662,6 @@
             "number": 1,
             "url": "https://github.com/S01-Issuer/salt.deploy/pull/1",
             "title": "Initial salt.deploy build"
-          },
-          {
-            "repo": "S01-Issuer/st0x.deploy",
-            "number": 695,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/695",
-            "title": "Support every release on every network; bump stale dependencies"
           },
           {
             "repo": "rainlanguage/rain-org-health",
@@ -4874,6 +4868,18 @@
     },
     {
       "repo": "cyclofinance/cyclo.site",
+      "number": 347,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/347",
+      "title": "[A19-2] [LOW] NetworkSelector swallows switchNetwork errors with console.warn"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 343,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/343",
+      "title": "[A19-1] [MEDIUM] NetworkSelector commits active network before wallet switch resolves"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
       "number": 342,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/342",
       "title": "[A18-2] [LOW] NavButtons desktop links wrongly toggle mobile menu state"
@@ -6677,7 +6683,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 74,
+    "unvetted": 73,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6688,9 +6694,9 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 168,
+    "totalProducerPrs": 167,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 811,
+    "uncoveredIssues": 813,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 898
@@ -6698,8 +6704,8 @@
   "ages": {
     "openIssues": {
       "meanDays": 318.0,
-      "medianDays": 153.5,
-      "oldestDays": 1054.5
+      "medianDays": 153.6,
+      "oldestDays": 1054.6
     }
   },
   "issueWorklist": [
@@ -6896,16 +6902,6 @@
     },
     {
       "repo": "cyclofinance/cyclo.site",
-      "number": 343,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/343",
-      "title": "[A19-1] [MEDIUM] NetworkSelector commits active network before wallet switch resolves",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/396"
-      ],
-      "createdAtMs": 1777376326000
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
       "number": 345,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/345",
       "title": "[A18-3] [INFO] NavButtons mobile menu lacks keyboard and ARIA accessibility",
@@ -6913,16 +6909,6 @@
         "https://github.com/cyclofinance/cyclo.site/pull/436"
       ],
       "createdAtMs": 1777376327000
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
-      "number": 347,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/347",
-      "title": "[A19-2] [LOW] NetworkSelector swallows switchNetwork errors with console.warn",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/396"
-      ],
-      "createdAtMs": 1777376331000
     },
     {
       "repo": "cyclofinance/cyclo.site",
@@ -9883,6 +9869,22 @@
       "title": "[A18-2] [LOW] NavButtons desktop links wrongly toggle mobile menu state",
       "prs": [],
       "createdAtMs": 1777376325000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 343,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/343",
+      "title": "[A19-1] [MEDIUM] NetworkSelector commits active network before wallet switch resolves",
+      "prs": [],
+      "createdAtMs": 1777376326000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 347,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/347",
+      "title": "[A19-2] [LOW] NetworkSelector swallows switchNetwork errors with console.warn",
+      "prs": [],
+      "createdAtMs": 1777376331000
     },
     {
       "repo": "cyclofinance/cyclo.site",
