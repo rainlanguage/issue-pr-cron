@@ -4880,15 +4880,39 @@
     },
     {
       "repo": "cyclofinance/cyclo.site",
+      "number": 307,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/307",
+      "title": "[A02-1] [MEDIUM] blockNumberStore.refresh has no concurrency control; out-of-order responses corrupt store"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
       "number": 303,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/303",
       "title": "[A05-2] [INFO] Raw error.message rendered to user in AccountSummary.svelte"
     },
     {
       "repo": "cyclofinance/cyclo.site",
+      "number": 300,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/300",
+      "title": "[A01-4] [LOW] README never instructs copying env.example to .env"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
       "number": 299,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/299",
       "title": "[A01-3] [MEDIUM] env.example missing PUBLIC_ETHERSCAN_API_KEY required by CI"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 298,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/298",
+      "title": "[A01-2] [MEDIUM] README missing root npm install and graphql-codegen step"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 297,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/297",
+      "title": "[A01-1] [MEDIUM] README points to nonexistent ethgild directory"
     },
     {
       "repo": "S01-Issuer/st0x.deploy",
@@ -6606,49 +6630,19 @@
     "leaks": 0,
     "totalProducerPrs": 166,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 799,
+    "uncoveredIssues": 803,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 898
   },
   "ages": {
     "openIssues": {
-      "meanDays": 317.8,
-      "medianDays": 153.3,
+      "meanDays": 317.9,
+      "medianDays": 153.4,
       "oldestDays": 1054.4
     }
   },
   "issueWorklist": [
-    {
-      "repo": "cyclofinance/cyclo.site",
-      "number": 297,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/297",
-      "title": "[A01-1] [MEDIUM] README points to nonexistent ethgild directory",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/385"
-      ],
-      "createdAtMs": 1777360105000
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
-      "number": 298,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/298",
-      "title": "[A01-2] [MEDIUM] README missing root npm install and graphql-codegen step",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/385"
-      ],
-      "createdAtMs": 1777369432000
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
-      "number": 300,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/300",
-      "title": "[A01-4] [LOW] README never instructs copying env.example to .env",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/385"
-      ],
-      "createdAtMs": 1777369437000
-    },
     {
       "repo": "cyclofinance/cyclo.site",
       "number": 302,
@@ -6688,16 +6682,6 @@
         "https://github.com/cyclofinance/cyclo.site/pull/413"
       ],
       "createdAtMs": 1777371659000
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
-      "number": 307,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/307",
-      "title": "[A02-1] [MEDIUM] blockNumberStore.refresh has no concurrency control; out-of-order responses corrupt store",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/386"
-      ],
-      "createdAtMs": 1777371662000
     },
     {
       "repo": "cyclofinance/cyclo.site",
@@ -9786,6 +9770,22 @@
     },
     {
       "repo": "cyclofinance/cyclo.site",
+      "number": 297,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/297",
+      "title": "[A01-1] [MEDIUM] README points to nonexistent ethgild directory",
+      "prs": [],
+      "createdAtMs": 1777360105000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 298,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/298",
+      "title": "[A01-2] [MEDIUM] README missing root npm install and graphql-codegen step",
+      "prs": [],
+      "createdAtMs": 1777369432000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
       "number": 299,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/299",
       "title": "[A01-3] [MEDIUM] env.example missing PUBLIC_ETHERSCAN_API_KEY required by CI",
@@ -9794,11 +9794,27 @@
     },
     {
       "repo": "cyclofinance/cyclo.site",
+      "number": 300,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/300",
+      "title": "[A01-4] [LOW] README never instructs copying env.example to .env",
+      "prs": [],
+      "createdAtMs": 1777369437000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
       "number": 303,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/303",
       "title": "[A05-2] [INFO] Raw error.message rendered to user in AccountSummary.svelte",
       "prs": [],
       "createdAtMs": 1777371650000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 307,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/307",
+      "title": "[A02-1] [MEDIUM] blockNumberStore.refresh has no concurrency control; out-of-order responses corrupt store",
+      "prs": [],
+      "createdAtMs": 1777371662000
     },
     {
       "repo": "cyclofinance/cyclo.site",
