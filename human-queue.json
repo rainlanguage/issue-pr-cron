@@ -4970,6 +4970,12 @@
     },
     {
       "repo": "cyclofinance/cyclo.site",
+      "number": 318,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/318",
+      "title": "[A01-4] [LOW] STALE_PERIOD of 30 days passed to Pyth getPriceNoOlderThan in frontend display"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
       "number": 317,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/317",
       "title": "[A01-3] [LOW] getCyTokenUsdPrice swallows quoter errors as 0n, indistinguishable from real zero"
@@ -6756,7 +6762,7 @@
     "leaks": 0,
     "totalProducerPrs": 166,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 824,
+    "uncoveredIssues": 825,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 901
@@ -6764,7 +6770,7 @@
   "ages": {
     "openIssues": {
       "meanDays": 317.3,
-      "medianDays": 153.8,
+      "medianDays": 153.9,
       "oldestDays": 1054.9
     }
   },
@@ -6828,16 +6834,6 @@
         "https://github.com/cyclofinance/cyclo.site/pull/434"
       ],
       "createdAtMs": 1777371671000
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
-      "number": 318,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/318",
-      "title": "[A01-4] [LOW] STALE_PERIOD of 30 days passed to Pyth getPriceNoOlderThan in frontend display",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/406"
-      ],
-      "createdAtMs": 1777372220000
     },
     {
       "repo": "cyclofinance/cyclo.site",
@@ -9808,6 +9804,14 @@
       "title": "[A01-3] [LOW] getCyTokenUsdPrice swallows quoter errors as 0n, indistinguishable from real zero",
       "prs": [],
       "createdAtMs": 1777372217000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 318,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/318",
+      "title": "[A01-4] [LOW] STALE_PERIOD of 30 days passed to Pyth getPriceNoOlderThan in frontend display",
+      "prs": [],
+      "createdAtMs": 1777372220000
     },
     {
       "repo": "cyclofinance/cyclo.site",
