@@ -637,14 +637,8 @@
         ]
       },
       "un-vetted": {
-        "count": 72,
+        "count": 71,
         "prs": [
-          {
-            "repo": "rainlanguage/rain.factory",
-            "number": 319,
-            "url": "https://github.com/rainlanguage/rain.factory/pull/319",
-            "title": "Bump rain-deploy 0.1.47 -> 0.1.50"
-          },
           {
             "repo": "S01-Issuer/st0x.deploy",
             "number": 699,
@@ -6773,7 +6767,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 72,
+    "unvetted": 71,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6784,7 +6778,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 166,
+    "totalProducerPrs": 165,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 829,
     "designPresentable": 4,
@@ -6793,9 +6787,9 @@
   },
   "ages": {
     "openIssues": {
-      "meanDays": 317.4,
-      "medianDays": 154.0,
-      "oldestDays": 1055.0
+      "meanDays": 317.5,
+      "medianDays": 154.1,
+      "oldestDays": 1055.1
     }
   },
   "issueWorklist": [
