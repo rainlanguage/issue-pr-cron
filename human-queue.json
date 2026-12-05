@@ -640,10 +640,10 @@
         "count": 72,
         "prs": [
           {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 431,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/431",
-            "title": "Copy suites by struct, sharing their code, instead of an abi round trip"
+            "repo": "rainlanguage/rain.factory",
+            "number": 319,
+            "url": "https://github.com/rainlanguage/rain.factory/pull/319",
+            "title": "Bump rain-deploy 0.1.47 -> 0.1.50"
           },
           {
             "repo": "S01-Issuer/st0x.deploy",
@@ -4225,6 +4225,12 @@
       "title": "Formalize the comment-protocol as Rust subcommands so standard forms are enforced"
     },
     {
+      "repo": "rainlanguage/rain.math.fixedpoint",
+      "number": 24,
+      "url": "https://github.com/rainlanguage/rain.math.fixedpoint/issues/24",
+      "title": "Parser accepts a bare trailing decimal point ('1.') as a valid empty fraction — ruled invalid"
+    },
+    {
       "repo": "rainlanguage/issue-pr-cron",
       "number": 11,
       "url": "https://github.com/rainlanguage/issue-pr-cron/issues/11",
@@ -6780,7 +6786,7 @@
     "leaks": 0,
     "totalProducerPrs": 166,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 828,
+    "uncoveredIssues": 829,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 901
@@ -6932,16 +6938,6 @@
         "https://github.com/rainlanguage/rain.erc4626.words/pull/254"
       ],
       "createdAtMs": 1783018595000
-    },
-    {
-      "repo": "rainlanguage/rain.math.fixedpoint",
-      "number": 24,
-      "url": "https://github.com/rainlanguage/rain.math.fixedpoint/issues/24",
-      "title": "Parser accepts a bare trailing decimal point ('1.') as a valid empty fraction — ruled invalid",
-      "prs": [
-        "https://github.com/rainlanguage/rain.math.fixedpoint/pull/25"
-      ],
-      "createdAtMs": 1783194498000
     },
     {
       "repo": "cyclofinance/cyclo.site",
@@ -10832,6 +10828,14 @@
       "title": "Convert prompt-inline command recipes to Rust bin subcommands",
       "prs": [],
       "createdAtMs": 1783189734000
+    },
+    {
+      "repo": "rainlanguage/rain.math.fixedpoint",
+      "number": 24,
+      "url": "https://github.com/rainlanguage/rain.math.fixedpoint/issues/24",
+      "title": "Parser accepts a bare trailing decimal point ('1.') as a valid empty fraction — ruled invalid",
+      "prs": [],
+      "createdAtMs": 1783194498000
     },
     {
       "repo": "rainlanguage/issue-pr-cron",
