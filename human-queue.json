@@ -4892,9 +4892,27 @@
     },
     {
       "repo": "cyclofinance/cyclo.site",
+      "number": 336,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/336",
+      "title": "[A10-3] [MEDIUM] DsfStrategy disableDeploy guard for overrideDepositAmount never fires"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 335,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/335",
+      "title": "[A10-2] [MEDIUM] DsfStrategy ignores rotateDepositAmountError in disableDeploy"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
       "number": 334,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/334",
       "title": "[A16-3] [INFO] Leaderboard ranks rows by server order without client-side sort"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 332,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/332",
+      "title": "[A10-1] [MEDIUM] DsfStrategy multipliers and timePerEpoch reach getDsfDeploymentArgs without validation"
     },
     {
       "repo": "cyclofinance/cyclo.site",
@@ -4913,6 +4931,12 @@
       "number": 323,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/323",
       "title": "[A13-1] Adopt framework-native href/link safety (SvelteKit CSP + single sanitized <SafeLink>)"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 322,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/322",
+      "title": "[A09-1] [MEDIUM] DcaStrategy chain-switch race: deploy can fire on wrong chain"
     },
     {
       "repo": "cyclofinance/cyclo.site",
@@ -6696,14 +6720,14 @@
     "leaks": 0,
     "totalProducerPrs": 167,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 813,
+    "uncoveredIssues": 817,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 898
   },
   "ages": {
     "openIssues": {
-      "meanDays": 318.0,
+      "meanDays": 318.1,
       "medianDays": 153.6,
       "oldestDays": 1054.6
     }
@@ -6811,21 +6835,10 @@
     },
     {
       "repo": "cyclofinance/cyclo.site",
-      "number": 322,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/322",
-      "title": "[A09-1] [MEDIUM] DcaStrategy chain-switch race: deploy can fire on wrong chain",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/399"
-      ],
-      "createdAtMs": 1777372629000
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
       "number": 325,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/325",
       "title": "[A09-2] [MEDIUM] DcaStrategy handleDeploy bypasses validateDeploymentArgs as final gate",
       "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/399",
         "https://github.com/cyclofinance/cyclo.site/pull/457"
       ],
       "createdAtMs": 1777372633000
@@ -6859,36 +6872,6 @@
         "https://github.com/cyclofinance/cyclo.site/pull/405"
       ],
       "createdAtMs": 1777372638000
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
-      "number": 332,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/332",
-      "title": "[A10-1] [MEDIUM] DsfStrategy multipliers and timePerEpoch reach getDsfDeploymentArgs without validation",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/398"
-      ],
-      "createdAtMs": 1777372640000
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
-      "number": 335,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/335",
-      "title": "[A10-2] [MEDIUM] DsfStrategy ignores rotateDepositAmountError in disableDeploy",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/398"
-      ],
-      "createdAtMs": 1777372642000
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
-      "number": 336,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/336",
-      "title": "[A10-3] [MEDIUM] DsfStrategy disableDeploy guard for overrideDepositAmount never fires",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/398"
-      ],
-      "createdAtMs": 1777372645000
     },
     {
       "repo": "cyclofinance/cyclo.site",
@@ -9824,6 +9807,14 @@
     },
     {
       "repo": "cyclofinance/cyclo.site",
+      "number": 322,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/322",
+      "title": "[A09-1] [MEDIUM] DcaStrategy chain-switch race: deploy can fire on wrong chain",
+      "prs": [],
+      "createdAtMs": 1777372629000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
       "number": 323,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/323",
       "title": "[A13-1] Adopt framework-native href/link safety (SvelteKit CSP + single sanitized <SafeLink>)",
@@ -9848,11 +9839,35 @@
     },
     {
       "repo": "cyclofinance/cyclo.site",
+      "number": 332,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/332",
+      "title": "[A10-1] [MEDIUM] DsfStrategy multipliers and timePerEpoch reach getDsfDeploymentArgs without validation",
+      "prs": [],
+      "createdAtMs": 1777372640000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
       "number": 334,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/334",
       "title": "[A16-3] [INFO] Leaderboard ranks rows by server order without client-side sort",
       "prs": [],
       "createdAtMs": 1777372641000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 335,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/335",
+      "title": "[A10-2] [MEDIUM] DsfStrategy ignores rotateDepositAmountError in disableDeploy",
+      "prs": [],
+      "createdAtMs": 1777372642000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 336,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/336",
+      "title": "[A10-3] [MEDIUM] DsfStrategy disableDeploy guard for overrideDepositAmount never fires",
+      "prs": [],
+      "createdAtMs": 1777372645000
     },
     {
       "repo": "cyclofinance/cyclo.site",
