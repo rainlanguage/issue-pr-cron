@@ -637,19 +637,13 @@
         ]
       },
       "un-vetted": {
-        "count": 72,
+        "count": 71,
         "prs": [
           {
             "repo": "S01-Issuer/st0x.deploy",
             "number": 698,
             "url": "https://github.com/S01-Issuer/st0x.deploy/pull/698",
             "title": "Release 0.1.32 on rain-vats 0.2.30 and rain-factory 0.2.26"
-          },
-          {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 430,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/430",
-            "title": "Release 0.1.49"
           },
           {
             "repo": "S01-Issuer/salt.deploy",
@@ -6749,7 +6743,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 72,
+    "unvetted": 71,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6760,7 +6754,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 166,
+    "totalProducerPrs": 165,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 825,
     "designPresentable": 4,
@@ -6769,9 +6763,9 @@
   },
   "ages": {
     "openIssues": {
-      "meanDays": 317.3,
+      "meanDays": 317.4,
       "medianDays": 153.9,
-      "oldestDays": 1054.9
+      "oldestDays": 1055.0
     }
   },
   "issueWorklist": [
