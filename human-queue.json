@@ -637,7 +637,7 @@
         ]
       },
       "un-vetted": {
-        "count": 74,
+        "count": 72,
         "prs": [
           {
             "repo": "rainlanguage/rain.factory.deploy",
@@ -646,22 +646,10 @@
             "title": "Bump rain-factory to 0.2.26"
           },
           {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 428,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/428",
-            "title": "Place own-suite dependencies by their suite's local deploy"
-          },
-          {
             "repo": "rainlanguage/rain.factory",
             "number": 316,
             "url": "https://github.com/rainlanguage/rain.factory/pull/316",
             "title": "Registry beacon proxy local step builds real proxy and beacon state"
-          },
-          {
-            "repo": "rainlanguage/rain.vats",
-            "number": 373,
-            "url": "https://github.com/rainlanguage/rain.vats/pull/373",
-            "title": "Underlying asset (ticker, name, ISIN) on OffchainAssetReceiptVault + config V4"
           },
           {
             "repo": "S01-Issuer/salt.deploy",
@@ -1782,6 +1770,18 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 429,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/429",
+      "title": "Mutation: etchDependencyClosure places own-suite dependencies (#428)"
+    },
+    {
+      "repo": "rainlanguage/rain.vats",
+      "number": 375,
+      "url": "https://github.com/rainlanguage/rain.vats/issues/375",
+      "title": "Mutation: V4-only initialize and domainConfig hook (#373)"
+    },
     {
       "repo": "rainlanguage/rain.deploy",
       "number": 426,
@@ -6725,7 +6725,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 74,
+    "unvetted": 72,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6736,18 +6736,18 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 168,
+    "totalProducerPrs": 166,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 819,
+    "uncoveredIssues": 821,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 898
+    "openIssues": 900
   },
   "ages": {
     "openIssues": {
-      "meanDays": 318.2,
-      "medianDays": 153.7,
-      "oldestDays": 1054.7
+      "meanDays": 317.5,
+      "medianDays": 153.8,
+      "oldestDays": 1054.8
     }
   },
   "issueWorklist": [
@@ -14050,6 +14050,22 @@
       "title": "Mutation pass on broadcast mechanism on-chain checks",
       "prs": [],
       "createdAtMs": 1796296468000
+    },
+    {
+      "repo": "rainlanguage/rain.vats",
+      "number": 375,
+      "url": "https://github.com/rainlanguage/rain.vats/issues/375",
+      "title": "Mutation: V4-only initialize and domainConfig hook (#373)",
+      "prs": [],
+      "createdAtMs": 1796473588000
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 429,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/429",
+      "title": "Mutation: etchDependencyClosure places own-suite dependencies (#428)",
+      "prs": [],
+      "createdAtMs": 1796473895000
     }
   ]
 }
