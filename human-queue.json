@@ -5036,6 +5036,12 @@
     },
     {
       "repo": "cyclofinance/cyclo.site",
+      "number": 305,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/305",
+      "title": "[A04-2] [MEDIUM] AccountStatus.svelte trusts subgraph response shape unguarded"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
       "number": 303,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/303",
       "title": "[A05-2] [INFO] Raw error.message rendered to user in AccountSummary.svelte"
@@ -6780,7 +6786,7 @@
     "leaks": 0,
     "totalProducerPrs": 165,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 829,
+    "uncoveredIssues": 830,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 901
@@ -6812,16 +6818,6 @@
         "https://github.com/cyclofinance/cyclo.site/pull/413"
       ],
       "createdAtMs": 1777371655000
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
-      "number": 305,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/305",
-      "title": "[A04-2] [MEDIUM] AccountStatus.svelte trusts subgraph response shape unguarded",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/412"
-      ],
-      "createdAtMs": 1777371657000
     },
     {
       "repo": "cyclofinance/cyclo.site",
@@ -9726,6 +9722,14 @@
       "title": "[A05-2] [INFO] Raw error.message rendered to user in AccountSummary.svelte",
       "prs": [],
       "createdAtMs": 1777371650000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 305,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/305",
+      "title": "[A04-2] [MEDIUM] AccountStatus.svelte trusts subgraph response shape unguarded",
+      "prs": [],
+      "createdAtMs": 1777371657000
     },
     {
       "repo": "cyclofinance/cyclo.site",
