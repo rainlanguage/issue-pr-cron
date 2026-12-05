@@ -4279,6 +4279,12 @@
       "title": "verify() dispatches deploy-vs-grants bundle by tx count — fragile to grant-set changes (follow-up to #209)"
     },
     {
+      "repo": "rainlanguage/rainix",
+      "number": 248,
+      "url": "https://github.com/rainlanguage/rainix/issues/248",
+      "title": "CI: single-source the rainix flake-pin sha instead of repeating it across reusables"
+    },
+    {
       "repo": "rainlanguage/rain.solver",
       "number": 453,
       "url": "https://github.com/rainlanguage/rain.solver/issues/453",
@@ -6600,7 +6606,7 @@
     "leaks": 0,
     "totalProducerPrs": 166,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 798,
+    "uncoveredIssues": 799,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 898
@@ -6608,8 +6614,8 @@
   "ages": {
     "openIssues": {
       "meanDays": 317.7,
-      "medianDays": 153.2,
-      "oldestDays": 1054.2
+      "medianDays": 153.3,
+      "oldestDays": 1054.3
     }
   },
   "issueWorklist": [
@@ -7003,16 +7009,6 @@
         "https://github.com/rainlanguage/rain.erc4626.words/pull/259"
       ],
       "createdAtMs": 1781691758000
-    },
-    {
-      "repo": "rainlanguage/rainix",
-      "number": 248,
-      "url": "https://github.com/rainlanguage/rainix/issues/248",
-      "title": "CI: single-source the rainix flake-pin sha instead of repeating it across reusables",
-      "prs": [
-        "https://github.com/rainlanguage/rainix/pull/252"
-      ],
-      "createdAtMs": 1782663679000
     },
     {
       "repo": "rainlanguage/rain.erc4626.words",
@@ -10611,6 +10607,14 @@
       "title": "update E2E tests",
       "prs": [],
       "createdAtMs": 1782606666000
+    },
+    {
+      "repo": "rainlanguage/rainix",
+      "number": 248,
+      "url": "https://github.com/rainlanguage/rainix/issues/248",
+      "title": "CI: single-source the rainix flake-pin sha instead of repeating it across reusables",
+      "prs": [],
+      "createdAtMs": 1782663679000
     },
     {
       "repo": "S01-Issuer/st0x.deploy",
