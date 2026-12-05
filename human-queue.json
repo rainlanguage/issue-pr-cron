@@ -4952,6 +4952,12 @@
     },
     {
       "repo": "cyclofinance/cyclo.site",
+      "number": 317,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/317",
+      "title": "[A01-3] [LOW] getCyTokenUsdPrice swallows quoter errors as 0n, indistinguishable from real zero"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
       "number": 316,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/316",
       "title": "[A01-2] [MEDIUM] Pyth price scale factor uses Number arithmetic, loses precision for high deltaExponent"
@@ -6726,15 +6732,15 @@
     "leaks": 0,
     "totalProducerPrs": 168,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 817,
+    "uncoveredIssues": 818,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 898
   },
   "ages": {
     "openIssues": {
-      "meanDays": 318.1,
-      "medianDays": 153.6,
+      "meanDays": 318.2,
+      "medianDays": 153.7,
       "oldestDays": 1054.7
     }
   },
@@ -6808,16 +6814,6 @@
         "https://github.com/cyclofinance/cyclo.site/pull/404"
       ],
       "createdAtMs": 1777371683000
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
-      "number": 317,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/317",
-      "title": "[A01-3] [LOW] getCyTokenUsdPrice swallows quoter errors as 0n, indistinguishable from real zero",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/403"
-      ],
-      "createdAtMs": 1777372217000
     },
     {
       "repo": "cyclofinance/cyclo.site",
@@ -9802,6 +9798,14 @@
       "title": "[A01-2] [MEDIUM] Pyth price scale factor uses Number arithmetic, loses precision for high deltaExponent",
       "prs": [],
       "createdAtMs": 1777372215000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 317,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/317",
+      "title": "[A01-3] [LOW] getCyTokenUsdPrice swallows quoter errors as 0n, indistinguishable from real zero",
+      "prs": [],
+      "createdAtMs": 1777372217000
     },
     {
       "repo": "cyclofinance/cyclo.site",
