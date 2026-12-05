@@ -637,14 +637,8 @@
         ]
       },
       "un-vetted": {
-        "count": 72,
+        "count": 71,
         "prs": [
-          {
-            "repo": "rainlanguage/rain.factory.deploy",
-            "number": 101,
-            "url": "https://github.com/rainlanguage/rain.factory.deploy/pull/101",
-            "title": "Bump rain-factory to 0.2.26"
-          },
           {
             "repo": "rainlanguage/rain.factory",
             "number": 316,
@@ -4976,12 +4970,6 @@
     },
     {
       "repo": "cyclofinance/cyclo.site",
-      "number": 312,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/312",
-      "title": "[A03-1] [LOW] Symbol-keyed lookups in AccountStats are case-sensitive without normalization"
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
       "number": 310,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/310",
       "title": "[A08-1] [LOW] Unhandled rejection in DataFetcherProvider onMount silently bricks pricing UI"
@@ -6725,7 +6713,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 72,
+    "unvetted": 71,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6736,16 +6724,16 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 166,
+    "totalProducerPrs": 165,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 821,
+    "uncoveredIssues": 820,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 900
   },
   "ages": {
     "openIssues": {
-      "meanDays": 317.5,
+      "meanDays": 317.6,
       "medianDays": 153.8,
       "oldestDays": 1054.8
     }
@@ -6810,6 +6798,16 @@
         "https://github.com/cyclofinance/cyclo.site/pull/434"
       ],
       "createdAtMs": 1777371671000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 312,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/312",
+      "title": "[A03-1] [LOW] Symbol-keyed lookups in AccountStats are case-sensitive without normalization",
+      "prs": [
+        "https://github.com/cyclofinance/cyclo.site/pull/404"
+      ],
+      "createdAtMs": 1777371683000
     },
     {
       "repo": "cyclofinance/cyclo.site",
@@ -9770,14 +9768,6 @@
       "title": "[A08-1] [LOW] Unhandled rejection in DataFetcherProvider onMount silently bricks pricing UI",
       "prs": [],
       "createdAtMs": 1777371669000
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
-      "number": 312,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/312",
-      "title": "[A03-1] [LOW] Symbol-keyed lookups in AccountStats are case-sensitive without normalization",
-      "prs": [],
-      "createdAtMs": 1777371683000
     },
     {
       "repo": "cyclofinance/cyclo.site",
