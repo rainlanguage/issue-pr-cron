@@ -637,8 +637,14 @@
         ]
       },
       "un-vetted": {
-        "count": 73,
+        "count": 74,
         "prs": [
+          {
+            "repo": "rainlanguage/rain.factory",
+            "number": 317,
+            "url": "https://github.com/rainlanguage/rain.factory/pull/317",
+            "title": "Write the ERC-1967 beacon slot when placing a proxy locally"
+          },
           {
             "repo": "rainlanguage/rain.deploy",
             "number": 428,
@@ -6707,7 +6713,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 73,
+    "unvetted": 74,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6718,7 +6724,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 167,
+    "totalProducerPrs": 168,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 817,
     "designPresentable": 4,
@@ -6729,7 +6735,7 @@
     "openIssues": {
       "meanDays": 318.1,
       "medianDays": 153.6,
-      "oldestDays": 1054.6
+      "oldestDays": 1054.7
     }
   },
   "issueWorklist": [
