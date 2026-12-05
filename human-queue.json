@@ -637,13 +637,19 @@
         ]
       },
       "un-vetted": {
-        "count": 71,
+        "count": 72,
         "prs": [
           {
+            "repo": "rainlanguage/rain.deploy",
+            "number": 431,
+            "url": "https://github.com/rainlanguage/rain.deploy/pull/431",
+            "title": "Copy suites by struct, sharing their code, instead of an abi round trip"
+          },
+          {
             "repo": "S01-Issuer/st0x.deploy",
-            "number": 698,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/698",
-            "title": "Release 0.1.32 on rain-vats 0.2.30 and rain-factory 0.2.26"
+            "number": 699,
+            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/699",
+            "title": "Build the declaration once per call frame in the memory-heavy tests"
           },
           {
             "repo": "S01-Issuer/salt.deploy",
@@ -4862,6 +4868,24 @@
     },
     {
       "repo": "cyclofinance/cyclo.site",
+      "number": 360,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/360",
+      "title": "[A21-4] [LOW] mappedReceipts is non-reactive; stale rows after receipts prop changes"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 359,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/359",
+      "title": "[A20-4] [LOW] ReceiptModal does not validate tokenId and bare-catches previewRedeem errors, masking diagnostic state"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 358,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/358",
+      "title": "[A21-3] [LOW] receipt.balance passed to formatUnits without BigInt() coercion"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
       "number": 356,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/356",
       "title": "[A21-2] [MEDIUM] tokenId='0' or malformed string crashes ReceiptsTable render"
@@ -6743,7 +6767,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 71,
+    "unvetted": 72,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6754,9 +6778,9 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 165,
+    "totalProducerPrs": 166,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 825,
+    "uncoveredIssues": 828,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 901
@@ -6764,7 +6788,7 @@
   "ages": {
     "openIssues": {
       "meanDays": 317.4,
-      "medianDays": 153.9,
+      "medianDays": 154.0,
       "oldestDays": 1055.0
     }
   },
@@ -6888,36 +6912,6 @@
         "https://github.com/cyclofinance/cyclo.site/pull/429"
       ],
       "createdAtMs": 1777376363000
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
-      "number": 358,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/358",
-      "title": "[A21-3] [LOW] receipt.balance passed to formatUnits without BigInt() coercion",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/407"
-      ],
-      "createdAtMs": 1777376380000
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
-      "number": 359,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/359",
-      "title": "[A20-4] [LOW] ReceiptModal does not validate tokenId and bare-catches previewRedeem errors, masking diagnostic state",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/409"
-      ],
-      "createdAtMs": 1777376381000
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
-      "number": 360,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/360",
-      "title": "[A21-4] [LOW] mappedReceipts is non-reactive; stale rows after receipts prop changes",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/407"
-      ],
-      "createdAtMs": 1777376383000
     },
     {
       "repo": "rainlanguage/rain.erc4626.words",
@@ -9942,6 +9936,30 @@
       "title": "[A21-2] [MEDIUM] tokenId='0' or malformed string crashes ReceiptsTable render",
       "prs": [],
       "createdAtMs": 1777376378000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 358,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/358",
+      "title": "[A21-3] [LOW] receipt.balance passed to formatUnits without BigInt() coercion",
+      "prs": [],
+      "createdAtMs": 1777376380000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 359,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/359",
+      "title": "[A20-4] [LOW] ReceiptModal does not validate tokenId and bare-catches previewRedeem errors, masking diagnostic state",
+      "prs": [],
+      "createdAtMs": 1777376381000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 360,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/360",
+      "title": "[A21-4] [LOW] mappedReceipts is non-reactive; stale rows after receipts prop changes",
+      "prs": [],
+      "createdAtMs": 1777376383000
     },
     {
       "repo": "S01-Issuer/st0x.deploy",
