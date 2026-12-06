@@ -6879,7 +6879,7 @@
     "openIssues": {
       "meanDays": 318.0,
       "medianDays": 154.9,
-      "oldestDays": 1055.9
+      "oldestDays": 1056.0
     }
   },
   "issueWorklist": [
@@ -6932,16 +6932,6 @@
         "https://github.com/rainlanguage/rain.dia/pull/69"
       ],
       "createdAtMs": 1784128036000
-    },
-    {
-      "repo": "rainlanguage/rain.dia",
-      "number": 14,
-      "url": "https://github.com/rainlanguage/rain.dia/issues/14",
-      "title": "[AUDIT-M09] [medium] NatSpec claims revert on zero price but only (0,0) sentinel reverts",
-      "prs": [
-        "https://github.com/rainlanguage/rain.dia/pull/61"
-      ],
-      "createdAtMs": 1784128045000
     },
     {
       "repo": "rainlanguage/adversarial-mutation-test",
@@ -11330,6 +11320,14 @@
       "title": "[AUDIT-M03] [medium] ZeroDiaPrice / unknown key path never exercised",
       "prs": [],
       "createdAtMs": 1784128034000
+    },
+    {
+      "repo": "rainlanguage/rain.dia",
+      "number": 14,
+      "url": "https://github.com/rainlanguage/rain.dia/issues/14",
+      "title": "[AUDIT-M09] [medium] NatSpec claims revert on zero price but only (0,0) sentinel reverts",
+      "prs": [],
+      "createdAtMs": 1784128045000
     },
     {
       "repo": "S01-Issuer/st0x.deploy",
