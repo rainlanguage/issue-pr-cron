@@ -4952,6 +4952,12 @@
     },
     {
       "repo": "cyclofinance/cyclo.site",
+      "number": 345,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/345",
+      "title": "[A18-3] [INFO] NavButtons mobile menu lacks keyboard and ARIA accessibility"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
       "number": 343,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/343",
       "title": "[A19-1] [MEDIUM] NetworkSelector commits active network before wallet switch resolves"
@@ -6882,7 +6888,7 @@
     "leaks": 0,
     "totalProducerPrs": 164,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 847,
+    "uncoveredIssues": 848,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 902
@@ -6890,8 +6896,8 @@
   "ages": {
     "openIssues": {
       "meanDays": 318.1,
-      "medianDays": 155.0,
-      "oldestDays": 1056.0
+      "medianDays": 155.1,
+      "oldestDays": 1056.1
     }
   },
   "issueWorklist": [
@@ -6904,16 +6910,6 @@
         "https://github.com/cyclofinance/cyclo.site/pull/457"
       ],
       "createdAtMs": 1777372633000
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
-      "number": 345,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/345",
-      "title": "[A18-3] [INFO] NavButtons mobile menu lacks keyboard and ARIA accessibility",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/436"
-      ],
-      "createdAtMs": 1777376327000
     },
     {
       "repo": "rainlanguage/rain.dia",
@@ -9896,6 +9892,14 @@
       "title": "[A19-1] [MEDIUM] NetworkSelector commits active network before wallet switch resolves",
       "prs": [],
       "createdAtMs": 1777376326000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 345,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/345",
+      "title": "[A18-3] [INFO] NavButtons mobile menu lacks keyboard and ARIA accessibility",
+      "prs": [],
+      "createdAtMs": 1777376327000
     },
     {
       "repo": "cyclofinance/cyclo.site",
