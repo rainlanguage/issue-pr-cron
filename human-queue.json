@@ -4069,6 +4069,12 @@
       "title": "rainix-static: allowlist file extensions at the repo level"
     },
     {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 420,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/420",
+      "title": "sanitizeHref lets protocol-relative URLs (//host) through as relative — open-redirect vector"
+    },
+    {
       "repo": "S01-Issuer/st0x.deploy",
       "number": 244,
       "url": "https://github.com/S01-Issuer/st0x.deploy/issues/244",
@@ -6816,7 +6822,7 @@
     "leaks": 0,
     "totalProducerPrs": 165,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 835,
+    "uncoveredIssues": 836,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 901
@@ -6824,7 +6830,7 @@
   "ages": {
     "openIssues": {
       "meanDays": 317.8,
-      "medianDays": 154.3,
+      "medianDays": 154.4,
       "oldestDays": 1055.4
     }
   },
@@ -6908,16 +6914,6 @@
         "https://github.com/rainlanguage/rain.erc4626.words/pull/259"
       ],
       "createdAtMs": 1781691758000
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
-      "number": 420,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/420",
-      "title": "sanitizeHref lets protocol-relative URLs (//host) through as relative — open-redirect vector",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/421"
-      ],
-      "createdAtMs": 1783607864000
     },
     {
       "repo": "rainlanguage/rainlang-codemirror",
@@ -11054,6 +11050,14 @@
       "title": "st0x-deploy release lifecycle: foundry.toml = next version, generate-into-it, publish+bump+regenerate on merge",
       "prs": [],
       "createdAtMs": 1783602503000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 420,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/420",
+      "title": "sanitizeHref lets protocol-relative URLs (//host) through as relative — open-redirect vector",
+      "prs": [],
+      "createdAtMs": 1783607864000
     },
     {
       "repo": "rainlanguage/rainix",
