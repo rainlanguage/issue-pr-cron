@@ -3373,6 +3373,12 @@
       "title": "withdraw4 silently destroys sub-precision vault value: Raindex debits the full Float but transfers only the floored raw amount"
     },
     {
+      "repo": "rainlanguage/issue-pr-cron",
+      "number": 275,
+      "url": "https://github.com/rainlanguage/issue-pr-cron/issues/275",
+      "title": "vetter auditor recovery redispatches from scratch while logging \"resuming\" — resume the dead session instead"
+    },
+    {
       "repo": "S01-Issuer/st0x.deploy",
       "number": 297,
       "url": "https://github.com/S01-Issuer/st0x.deploy/issues/297",
@@ -6888,15 +6894,15 @@
     "leaks": 0,
     "totalProducerPrs": 164,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 848,
+    "uncoveredIssues": 849,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 902
   },
   "ages": {
     "openIssues": {
-      "meanDays": 318.2,
-      "medianDays": 155.1,
+      "meanDays": 318.3,
+      "medianDays": 155.2,
       "oldestDays": 1056.2
     }
   },
@@ -6930,16 +6936,6 @@
         "https://github.com/rainlanguage/adversarial-mutation-test/pull/19"
       ],
       "createdAtMs": 1785919572000
-    },
-    {
-      "repo": "rainlanguage/issue-pr-cron",
-      "number": 275,
-      "url": "https://github.com/rainlanguage/issue-pr-cron/issues/275",
-      "title": "vetter auditor recovery redispatches from scratch while logging \"resuming\" — resume the dead session instead",
-      "prs": [
-        "https://github.com/rainlanguage/issue-pr-cron/pull/276"
-      ],
-      "createdAtMs": 1786436619000
     },
     {
       "repo": "rainlanguage/raindex.governance",
@@ -12028,6 +12024,14 @@
       "title": "Nothing verifies the token tables are COMPLETE — enumerate deployments from chain, not from the pins",
       "prs": [],
       "createdAtMs": 1786373722000
+    },
+    {
+      "repo": "rainlanguage/issue-pr-cron",
+      "number": 275,
+      "url": "https://github.com/rainlanguage/issue-pr-cron/issues/275",
+      "title": "vetter auditor recovery redispatches from scratch while logging \"resuming\" — resume the dead session instead",
+      "prs": [],
+      "createdAtMs": 1786436619000
     },
     {
       "repo": "rainlanguage/raindex.governance",
