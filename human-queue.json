@@ -4940,6 +4940,12 @@
     },
     {
       "repo": "cyclofinance/cyclo.site",
+      "number": 350,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/350",
+      "title": "[A17-6] [MEDIUM] selectedCyToken can change during pending lock tx"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
       "number": 347,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/347",
       "title": "[A19-2] [LOW] NetworkSelector swallows switchNetwork errors with console.warn"
@@ -6870,7 +6876,7 @@
     "leaks": 0,
     "totalProducerPrs": 164,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 845,
+    "uncoveredIssues": 846,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 902
@@ -6878,7 +6884,7 @@
   "ages": {
     "openIssues": {
       "meanDays": 318.0,
-      "medianDays": 154.9,
+      "medianDays": 155.0,
       "oldestDays": 1056.0
     }
   },
@@ -6912,16 +6918,6 @@
         "https://github.com/cyclofinance/cyclo.site/pull/436"
       ],
       "createdAtMs": 1777376327000
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
-      "number": 350,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/350",
-      "title": "[A17-6] [MEDIUM] selectedCyToken can change during pending lock tx",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/429"
-      ],
-      "createdAtMs": 1777376363000
     },
     {
       "repo": "rainlanguage/rain.dia",
@@ -9904,6 +9900,14 @@
       "title": "[A19-2] [LOW] NetworkSelector swallows switchNetwork errors with console.warn",
       "prs": [],
       "createdAtMs": 1777376331000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 350,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/350",
+      "title": "[A17-6] [MEDIUM] selectedCyToken can change during pending lock tx",
+      "prs": [],
+      "createdAtMs": 1777376363000
     },
     {
       "repo": "cyclofinance/cyclo.site",
