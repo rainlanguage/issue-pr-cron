@@ -4988,6 +4988,12 @@
     },
     {
       "repo": "cyclofinance/cyclo.site",
+      "number": 327,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/327",
+      "title": "[A11-2] [INFO] Footer.svelte mixes non-reactive supportedNetworks snapshot with reactive allTokens"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
       "number": 324,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/324",
       "title": "[A11-1] [LOW] Footer.svelte casts large bigints through Number, losing precision past 2^53"
@@ -6828,7 +6834,7 @@
     "leaks": 0,
     "totalProducerPrs": 164,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 838,
+    "uncoveredIssues": 839,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 902
@@ -6836,8 +6842,8 @@
   "ages": {
     "openIssues": {
       "meanDays": 317.6,
-      "medianDays": 154.5,
-      "oldestDays": 1055.5
+      "medianDays": 154.6,
+      "oldestDays": 1055.6
     }
   },
   "issueWorklist": [
@@ -6880,16 +6886,6 @@
         "https://github.com/cyclofinance/cyclo.site/pull/457"
       ],
       "createdAtMs": 1777372633000
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
-      "number": 327,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/327",
-      "title": "[A11-2] [INFO] Footer.svelte mixes non-reactive supportedNetworks snapshot with reactive allTokens",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/425"
-      ],
-      "createdAtMs": 1777372635000
     },
     {
       "repo": "cyclofinance/cyclo.site",
@@ -9828,6 +9824,14 @@
       "number": 326,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/326",
       "title": "[A13-2] [LOW] HrefButton does not enforce rel=noopener for target=_blank",
+      "prs": [],
+      "createdAtMs": 1777372635000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 327,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/327",
+      "title": "[A11-2] [INFO] Footer.svelte mixes non-reactive supportedNetworks snapshot with reactive allTokens",
       "prs": [],
       "createdAtMs": 1777372635000
     },
