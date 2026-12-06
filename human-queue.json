@@ -3883,6 +3883,12 @@
       "title": "Scripts as migrations: on-chain migration registry, state-relevant tests, drop the deadline-gated dual-state invariant"
     },
     {
+      "repo": "rainlanguage/rain.dia",
+      "number": 7,
+      "url": "https://github.com/rainlanguage/rain.dia/issues/7",
+      "title": "[AUDIT-M02] [medium] StaleDiaPrice path never exercised by tests"
+    },
+    {
       "repo": "cyclofinance/cyclo.sol",
       "number": 55,
       "url": "https://github.com/cyclofinance/cyclo.sol/issues/55",
@@ -6846,7 +6852,7 @@
     "leaks": 0,
     "totalProducerPrs": 164,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 841,
+    "uncoveredIssues": 842,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 902
@@ -6908,16 +6914,6 @@
         "https://github.com/cyclofinance/cyclo.site/pull/429"
       ],
       "createdAtMs": 1777376363000
-    },
-    {
-      "repo": "rainlanguage/rain.dia",
-      "number": 7,
-      "url": "https://github.com/rainlanguage/rain.dia/issues/7",
-      "title": "[AUDIT-M02] [medium] StaleDiaPrice path never exercised by tests",
-      "prs": [
-        "https://github.com/rainlanguage/rain.dia/pull/53"
-      ],
-      "createdAtMs": 1784128032000
     },
     {
       "repo": "rainlanguage/rain.dia",
@@ -11322,6 +11318,14 @@
       "title": "Adopt per-release deploy snapshots (src/generated/<tag>/) via the shared LibSnapshot",
       "prs": [],
       "createdAtMs": 1784095505000
+    },
+    {
+      "repo": "rainlanguage/rain.dia",
+      "number": 7,
+      "url": "https://github.com/rainlanguage/rain.dia/issues/7",
+      "title": "[AUDIT-M02] [medium] StaleDiaPrice path never exercised by tests",
+      "prs": [],
+      "createdAtMs": 1784128032000
     },
     {
       "repo": "S01-Issuer/st0x.deploy",
