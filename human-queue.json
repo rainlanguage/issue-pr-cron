@@ -5012,6 +5012,12 @@
     },
     {
       "repo": "cyclofinance/cyclo.site",
+      "number": 321,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/321",
+      "title": "[A01-7] [INFO] Quoter outputs consumed without sanity bounds in getDepositPreviewSwapValue / getCyTokenUsdPrice"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
       "number": 319,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/319",
       "title": "[A01-5] Migrate cyclo.site data-fetching to @tanstack/svelte-query (fixes refreshBalances race + status flicker)"
@@ -6834,14 +6840,14 @@
     "leaks": 0,
     "totalProducerPrs": 164,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 839,
+    "uncoveredIssues": 840,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 902
   },
   "ages": {
     "openIssues": {
-      "meanDays": 317.6,
+      "meanDays": 317.7,
       "medianDays": 154.6,
       "oldestDays": 1055.6
     }
@@ -6866,16 +6872,6 @@
         "https://github.com/cyclofinance/cyclo.site/pull/434"
       ],
       "createdAtMs": 1777371671000
-    },
-    {
-      "repo": "cyclofinance/cyclo.site",
-      "number": 321,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/321",
-      "title": "[A01-7] [INFO] Quoter outputs consumed without sanity bounds in getDepositPreviewSwapValue / getCyTokenUsdPrice",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/426"
-      ],
-      "createdAtMs": 1777372228000
     },
     {
       "repo": "cyclofinance/cyclo.site",
@@ -9794,6 +9790,14 @@
       "title": "[A01-5] Migrate cyclo.site data-fetching to @tanstack/svelte-query (fixes refreshBalances race + status flicker)",
       "prs": [],
       "createdAtMs": 1777372222000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 321,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/321",
+      "title": "[A01-7] [INFO] Quoter outputs consumed without sanity bounds in getDepositPreviewSwapValue / getCyTokenUsdPrice",
+      "prs": [],
+      "createdAtMs": 1777372228000
     },
     {
       "repo": "cyclofinance/cyclo.site",
