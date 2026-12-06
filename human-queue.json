@@ -3860,6 +3860,12 @@
     },
     {
       "repo": "rainlanguage/rain.dia",
+      "number": 44,
+      "url": "https://github.com/rainlanguage/rain.dia/issues/44",
+      "title": "[AUDIT-L13] [low] PARSE_META constant not asserted against LibGenParseMeta regeneration"
+    },
+    {
+      "repo": "rainlanguage/rain.dia",
       "number": 42,
       "url": "https://github.com/rainlanguage/rain.dia/issues/42",
       "title": "[AUDIT-M13] [medium] BYTECODE_HASH and deploy codehash are duplicate unpinned sources"
@@ -6858,14 +6864,14 @@
     "leaks": 0,
     "totalProducerPrs": 164,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 843,
+    "uncoveredIssues": 844,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 902
   },
   "ages": {
     "openIssues": {
-      "meanDays": 317.8,
+      "meanDays": 317.9,
       "medianDays": 154.8,
       "oldestDays": 1055.8
     }
@@ -6940,16 +6946,6 @@
         "https://github.com/rainlanguage/rain.dia/pull/61"
       ],
       "createdAtMs": 1784128045000
-    },
-    {
-      "repo": "rainlanguage/rain.dia",
-      "number": 44,
-      "url": "https://github.com/rainlanguage/rain.dia/issues/44",
-      "title": "[AUDIT-L13] [low] PARSE_META constant not asserted against LibGenParseMeta regeneration",
-      "prs": [
-        "https://github.com/rainlanguage/rain.dia/pull/56"
-      ],
-      "createdAtMs": 1784203332000
     },
     {
       "repo": "rainlanguage/adversarial-mutation-test",
@@ -11362,6 +11358,14 @@
       "title": "[AUDIT-M13] [medium] BYTECODE_HASH and deploy codehash are duplicate unpinned sources",
       "prs": [],
       "createdAtMs": 1784203328000
+    },
+    {
+      "repo": "rainlanguage/rain.dia",
+      "number": 44,
+      "url": "https://github.com/rainlanguage/rain.dia/issues/44",
+      "title": "[AUDIT-L13] [low] PARSE_META constant not asserted against LibGenParseMeta regeneration",
+      "prs": [],
+      "createdAtMs": 1784203332000
     },
     {
       "repo": "rainlanguage/rain-org-health",
