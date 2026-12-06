@@ -3991,6 +3991,12 @@
       "title": "Expose pipeline/queue system metrics on the dashboard (dead-run rate, startup %, create/land/red rates)"
     },
     {
+      "repo": "rainlanguage/rainlang-codemirror",
+      "number": 31,
+      "url": "https://github.com/rainlanguage/rainlang-codemirror/issues/31",
+      "title": "CI: replace deprecated `DeterminateSystems/nix-installer-action` with org-standard nix-quick-install"
+    },
+    {
       "repo": "rainlanguage/claude-audit-skills",
       "number": 41,
       "url": "https://github.com/rainlanguage/claude-audit-skills/issues/41",
@@ -6822,7 +6828,7 @@
     "leaks": 0,
     "totalProducerPrs": 165,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 836,
+    "uncoveredIssues": 837,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 901
@@ -6830,7 +6836,7 @@
   "ages": {
     "openIssues": {
       "meanDays": 317.9,
-      "medianDays": 154.4,
+      "medianDays": 154.5,
       "oldestDays": 1055.5
     }
   },
@@ -6914,16 +6920,6 @@
         "https://github.com/rainlanguage/rain.erc4626.words/pull/259"
       ],
       "createdAtMs": 1781691758000
-    },
-    {
-      "repo": "rainlanguage/rainlang-codemirror",
-      "number": 31,
-      "url": "https://github.com/rainlanguage/rainlang-codemirror/issues/31",
-      "title": "CI: replace deprecated `DeterminateSystems/nix-installer-action` with org-standard nix-quick-install",
-      "prs": [
-        "https://github.com/rainlanguage/rainlang-codemirror/pull/32"
-      ],
-      "createdAtMs": 1783790202000
     },
     {
       "repo": "rainlanguage/rain.dia",
@@ -11162,6 +11158,14 @@
       "title": "Flag byte-index string slicing that panics on multi-byte UTF-8 (not-a-char-boundary)",
       "prs": [],
       "createdAtMs": 1783777541000
+    },
+    {
+      "repo": "rainlanguage/rainlang-codemirror",
+      "number": 31,
+      "url": "https://github.com/rainlanguage/rainlang-codemirror/issues/31",
+      "title": "CI: replace deprecated `DeterminateSystems/nix-installer-action` with org-standard nix-quick-install",
+      "prs": [],
+      "createdAtMs": 1783790202000
     },
     {
       "repo": "rainlanguage/rain-org-health",
