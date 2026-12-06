@@ -4285,6 +4285,12 @@
       "title": "Scan: flag deploy-pattern drift (manual-sol-artifacts shape, rain.deploy adoption, rpc alias env names, rain-deploy version)"
     },
     {
+      "repo": "rainlanguage/rain.erc4626.words",
+      "number": 245,
+      "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/245",
+      "title": "Bump rainlang once the bytes32 NotAnAddress ships (rainlang#539)"
+    },
+    {
       "repo": "rainlanguage/rainix",
       "number": 250,
       "url": "https://github.com/rainlanguage/rainix/issues/250",
@@ -6810,16 +6816,16 @@
     "leaks": 0,
     "totalProducerPrs": 165,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 834,
+    "uncoveredIssues": 835,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 901
   },
   "ages": {
     "openIssues": {
-      "meanDays": 317.6,
-      "medianDays": 154.2,
-      "oldestDays": 1055.2
+      "meanDays": 317.7,
+      "medianDays": 154.3,
+      "oldestDays": 1055.3
     }
   },
   "issueWorklist": [
@@ -6902,16 +6908,6 @@
         "https://github.com/rainlanguage/rain.erc4626.words/pull/259"
       ],
       "createdAtMs": 1781691758000
-    },
-    {
-      "repo": "rainlanguage/rain.erc4626.words",
-      "number": 245,
-      "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/245",
-      "title": "Bump rainlang once the bytes32 NotAnAddress ships (rainlang#539)",
-      "prs": [
-        "https://github.com/rainlanguage/rain.erc4626.words/pull/254"
-      ],
-      "createdAtMs": 1783018595000
     },
     {
       "repo": "cyclofinance/cyclo.site",
@@ -10762,6 +10758,14 @@
       "title": "Static check: enforce pragma convention (^ for lib/abstract files, = for concrete) alongside single-contract rule",
       "prs": [],
       "createdAtMs": 1783001561000
+    },
+    {
+      "repo": "rainlanguage/rain.erc4626.words",
+      "number": 245,
+      "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/245",
+      "title": "Bump rainlang once the bytes32 NotAnAddress ships (rainlang#539)",
+      "prs": [],
+      "createdAtMs": 1783018595000
     },
     {
       "repo": "rainlanguage/claude-audit-skills",
