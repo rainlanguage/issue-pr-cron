@@ -3884,6 +3884,12 @@
     },
     {
       "repo": "rainlanguage/rain.dia",
+      "number": 8,
+      "url": "https://github.com/rainlanguage/rain.dia/issues/8",
+      "title": "[AUDIT-M03] [medium] ZeroDiaPrice / unknown key path never exercised"
+    },
+    {
+      "repo": "rainlanguage/rain.dia",
       "number": 7,
       "url": "https://github.com/rainlanguage/rain.dia/issues/7",
       "title": "[AUDIT-M02] [medium] StaleDiaPrice path never exercised by tests"
@@ -6852,7 +6858,7 @@
     "leaks": 0,
     "totalProducerPrs": 164,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 842,
+    "uncoveredIssues": 843,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 902
@@ -6860,8 +6866,8 @@
   "ages": {
     "openIssues": {
       "meanDays": 317.8,
-      "medianDays": 154.7,
-      "oldestDays": 1055.7
+      "medianDays": 154.8,
+      "oldestDays": 1055.8
     }
   },
   "issueWorklist": [
@@ -6914,16 +6920,6 @@
         "https://github.com/cyclofinance/cyclo.site/pull/429"
       ],
       "createdAtMs": 1777376363000
-    },
-    {
-      "repo": "rainlanguage/rain.dia",
-      "number": 8,
-      "url": "https://github.com/rainlanguage/rain.dia/issues/8",
-      "title": "[AUDIT-M03] [medium] ZeroDiaPrice / unknown key path never exercised",
-      "prs": [
-        "https://github.com/rainlanguage/rain.dia/pull/54"
-      ],
-      "createdAtMs": 1784128034000
     },
     {
       "repo": "rainlanguage/rain.dia",
@@ -11326,6 +11322,14 @@
       "title": "[AUDIT-M02] [medium] StaleDiaPrice path never exercised by tests",
       "prs": [],
       "createdAtMs": 1784128032000
+    },
+    {
+      "repo": "rainlanguage/rain.dia",
+      "number": 8,
+      "url": "https://github.com/rainlanguage/rain.dia/issues/8",
+      "title": "[AUDIT-M03] [medium] ZeroDiaPrice / unknown key path never exercised",
+      "prs": [],
+      "createdAtMs": 1784128034000
     },
     {
       "repo": "S01-Issuer/st0x.deploy",
