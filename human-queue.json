@@ -5090,6 +5090,12 @@
     },
     {
       "repo": "cyclofinance/cyclo.site",
+      "number": 311,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/311",
+      "title": "[A08-2] [MEDIUM] DataFetcherProvider serves stale Flare DataFetcher after network switch"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
       "number": 310,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/310",
       "title": "[A08-1] [LOW] Unhandled rejection in DataFetcherProvider onMount silently bricks pricing UI"
@@ -6876,29 +6882,19 @@
     "leaks": 0,
     "totalProducerPrs": 164,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 846,
+    "uncoveredIssues": 847,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 902
   },
   "ages": {
     "openIssues": {
-      "meanDays": 318.0,
+      "meanDays": 318.1,
       "medianDays": 155.0,
       "oldestDays": 1056.0
     }
   },
   "issueWorklist": [
-    {
-      "repo": "cyclofinance/cyclo.site",
-      "number": 311,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/311",
-      "title": "[A08-2] [MEDIUM] DataFetcherProvider serves stale Flare DataFetcher after network switch",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/434"
-      ],
-      "createdAtMs": 1777371671000
-    },
     {
       "repo": "cyclofinance/cyclo.site",
       "number": 325,
@@ -9708,6 +9704,14 @@
       "title": "[A08-1] [LOW] Unhandled rejection in DataFetcherProvider onMount silently bricks pricing UI",
       "prs": [],
       "createdAtMs": 1777371669000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 311,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/311",
+      "title": "[A08-2] [MEDIUM] DataFetcherProvider serves stale Flare DataFetcher after network switch",
+      "prs": [],
+      "createdAtMs": 1777371671000
     },
     {
       "repo": "cyclofinance/cyclo.site",
