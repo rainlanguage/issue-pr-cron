@@ -5090,6 +5090,12 @@
     },
     {
       "repo": "cyclofinance/cyclo.site",
+      "number": 309,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/309",
+      "title": "[A02-3] [INFO] blockNumberStore.refresh produces unhandled rejections at the caller"
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
       "number": 307,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/307",
       "title": "[A02-1] [MEDIUM] blockNumberStore.refresh has no concurrency control; out-of-order responses corrupt store"
@@ -6864,29 +6870,19 @@
     "leaks": 0,
     "totalProducerPrs": 164,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 844,
+    "uncoveredIssues": 845,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 902
   },
   "ages": {
     "openIssues": {
-      "meanDays": 317.9,
-      "medianDays": 154.8,
-      "oldestDays": 1055.8
+      "meanDays": 318.0,
+      "medianDays": 154.9,
+      "oldestDays": 1055.9
     }
   },
   "issueWorklist": [
-    {
-      "repo": "cyclofinance/cyclo.site",
-      "number": 309,
-      "url": "https://github.com/cyclofinance/cyclo.site/issues/309",
-      "title": "[A02-3] [INFO] blockNumberStore.refresh produces unhandled rejections at the caller",
-      "prs": [
-        "https://github.com/cyclofinance/cyclo.site/pull/428"
-      ],
-      "createdAtMs": 1777371668000
-    },
     {
       "repo": "cyclofinance/cyclo.site",
       "number": 311,
@@ -9710,6 +9706,14 @@
       "title": "[A02-1] [MEDIUM] blockNumberStore.refresh has no concurrency control; out-of-order responses corrupt store",
       "prs": [],
       "createdAtMs": 1777371662000
+    },
+    {
+      "repo": "cyclofinance/cyclo.site",
+      "number": 309,
+      "url": "https://github.com/cyclofinance/cyclo.site/issues/309",
+      "title": "[A02-3] [INFO] blockNumberStore.refresh produces unhandled rejections at the caller",
+      "prs": [],
+      "createdAtMs": 1777371668000
     },
     {
       "repo": "cyclofinance/cyclo.site",
