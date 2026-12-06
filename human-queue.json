@@ -4382,6 +4382,12 @@
     },
     {
       "repo": "rainlanguage/rain.erc4626.words",
+      "number": 133,
+      "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/133",
+      "title": "Word names, input ordering, and decimal semantics are duplicated in the README as a second hand-maintained source the meta consumer reads"
+    },
+    {
+      "repo": "rainlanguage/rain.erc4626.words",
       "number": 116,
       "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/116",
       "title": "Authoring-meta descriptions omit the lossless-revert constraint and over-claim that any float amount works"
@@ -6840,7 +6846,7 @@
     "leaks": 0,
     "totalProducerPrs": 164,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 840,
+    "uncoveredIssues": 841,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 902
@@ -6849,7 +6855,7 @@
     "openIssues": {
       "meanDays": 317.7,
       "medianDays": 154.6,
-      "oldestDays": 1055.6
+      "oldestDays": 1055.7
     }
   },
   "issueWorklist": [
@@ -6902,16 +6908,6 @@
         "https://github.com/cyclofinance/cyclo.site/pull/429"
       ],
       "createdAtMs": 1777376363000
-    },
-    {
-      "repo": "rainlanguage/rain.erc4626.words",
-      "number": 133,
-      "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/133",
-      "title": "Word names, input ordering, and decimal semantics are duplicated in the README as a second hand-maintained source the meta consumer reads",
-      "prs": [
-        "https://github.com/rainlanguage/rain.erc4626.words/pull/259"
-      ],
-      "createdAtMs": 1781691758000
     },
     {
       "repo": "rainlanguage/rain.dia",
@@ -10654,6 +10650,14 @@
       "title": "Authoring-meta descriptions omit the lossless-revert constraint and over-claim that any float amount works",
       "prs": [],
       "createdAtMs": 1781691661000
+    },
+    {
+      "repo": "rainlanguage/rain.erc4626.words",
+      "number": 133,
+      "url": "https://github.com/rainlanguage/rain.erc4626.words/issues/133",
+      "title": "Word names, input ordering, and decimal semantics are duplicated in the README as a second hand-maintained source the meta consumer reads",
+      "prs": [],
+      "createdAtMs": 1781691758000
     },
     {
       "repo": "rainlanguage/rain.erc4626.words",
