@@ -637,13 +637,31 @@
         ]
       },
       "un-vetted": {
-        "count": 72,
+        "count": 75,
         "prs": [
           {
+            "repo": "S01-Issuer/st0x.deploy",
+            "number": 701,
+            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/701",
+            "title": "Retire the spent multisig-artifact workflow"
+          },
+          {
             "repo": "S01-Issuer/salt.deploy",
-            "number": 11,
-            "url": "https://github.com/S01-Issuer/salt.deploy/pull/11",
-            "title": "Move salt token name/symbol into LibSaltTokenConfig"
+            "number": 14,
+            "url": "https://github.com/S01-Issuer/salt.deploy/pull/14",
+            "title": "Config libs, beacons, authoriser clone, preDeployCheck: match st0x conventions"
+          },
+          {
+            "repo": "S01-Issuer/salt.deploy",
+            "number": 13,
+            "url": "https://github.com/S01-Issuer/salt.deploy/pull/13",
+            "title": "Repo conventions: files, declaration tests"
+          },
+          {
+            "repo": "S01-Issuer/salt.deploy",
+            "number": 12,
+            "url": "https://github.com/S01-Issuer/salt.deploy/pull/12",
+            "title": "Migration script conventions (st0x.deploy precedent)"
           },
           {
             "repo": "S01-Issuer/st0x.deploy",
@@ -1771,6 +1789,42 @@
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
     {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 442,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/442",
+      "title": "Mutation pass: SafeQueueBundleScript (#441)"
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 439,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/439",
+      "title": "Mutation pass: idempotent dependency-closure placement (#434)"
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 438,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/438",
+      "title": "Mutation pass: embedded-deployments dependency check (#433)"
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 437,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/437",
+      "title": "Registry-entry dependencies: declare and verify dependencies resolved through ConfigRegistry"
+    },
+    {
+      "repo": "S01-Issuer/salt.deploy",
+      "number": 15,
+      "url": "https://github.com/S01-Issuer/salt.deploy/issues/15",
+      "title": "Mutation pass: token config table and suite conventions (#11)"
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 436,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/436",
+      "title": "Mutation pass: script-migration library (#435)"
+    },
+    {
       "repo": "S01-Issuer/salt.deploy",
       "number": 9,
       "url": "https://github.com/S01-Issuer/salt.deploy/issues/9",
@@ -2867,6 +2921,12 @@
       "number": 365,
       "url": "https://github.com/rainlanguage/rainix/issues/365",
       "title": "Upstream the graph-node API schema snapshot check as a reusable workflow, once two consumers have defined its seam"
+    },
+    {
+      "repo": "rainlanguage/raindex.deploy",
+      "number": 2852,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2852",
+      "title": "Nothing verifies the committed graph-node API schema snapshot; deploy to a throwaway graph-node in CI and diff"
     },
     {
       "repo": "rainlanguage/rainix",
@@ -6959,7 +7019,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 72,
+    "unvetted": 75,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6970,18 +7030,18 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 166,
+    "totalProducerPrs": 169,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 860,
+    "uncoveredIssues": 867,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 903
+    "openIssues": 909
   },
   "ages": {
     "openIssues": {
-      "meanDays": 318.5,
-      "medianDays": 155.8,
-      "oldestDays": 1056.8
+      "meanDays": 316.8,
+      "medianDays": 156.1,
+      "oldestDays": 1057.2
     }
   },
   "issueWorklist": [
@@ -6994,16 +7054,6 @@
         "https://github.com/cyclofinance/cyclo.site/pull/457"
       ],
       "createdAtMs": 1777372633000
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 2852,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2852",
-      "title": "Nothing verifies the committed graph-node API schema snapshot; deploy to a throwaway graph-node in CI and diff",
-      "prs": [
-        "https://github.com/rainlanguage/raindex.deploy/pull/2854"
-      ],
-      "createdAtMs": 1787802834000
     },
     {
       "repo": "rainlanguage/rain-org-health",
@@ -12786,6 +12836,14 @@
       "createdAtMs": 1787653731000
     },
     {
+      "repo": "rainlanguage/raindex.deploy",
+      "number": 2852,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2852",
+      "title": "Nothing verifies the committed graph-node API schema snapshot; deploy to a throwaway graph-node in CI and diff",
+      "prs": [],
+      "createdAtMs": 1787802834000
+    },
+    {
       "repo": "rainlanguage/rainix",
       "number": 365,
       "url": "https://github.com/rainlanguage/rainix/issues/365",
@@ -14248,6 +14306,54 @@
       "title": "Mutation pass: #8 at 79bb24a9f9e61c512da601f14faad3602efc3f07",
       "prs": [],
       "createdAtMs": 1796638838000
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 436,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/436",
+      "title": "Mutation pass: script-migration library (#435)",
+      "prs": [],
+      "createdAtMs": 1796657524000
+    },
+    {
+      "repo": "S01-Issuer/salt.deploy",
+      "number": 15,
+      "url": "https://github.com/S01-Issuer/salt.deploy/issues/15",
+      "title": "Mutation pass: token config table and suite conventions (#11)",
+      "prs": [],
+      "createdAtMs": 1796657529000
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 437,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/437",
+      "title": "Registry-entry dependencies: declare and verify dependencies resolved through ConfigRegistry",
+      "prs": [],
+      "createdAtMs": 1796658047000
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 438,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/438",
+      "title": "Mutation pass: embedded-deployments dependency check (#433)",
+      "prs": [],
+      "createdAtMs": 1796658397000
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 439,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/439",
+      "title": "Mutation pass: idempotent dependency-closure placement (#434)",
+      "prs": [],
+      "createdAtMs": 1796659662000
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 442,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/442",
+      "title": "Mutation pass: SafeQueueBundleScript (#441)",
+      "prs": [],
+      "createdAtMs": 1796662699000
     }
   ]
 }
