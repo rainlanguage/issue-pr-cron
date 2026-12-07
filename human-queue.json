@@ -3271,6 +3271,12 @@
       "title": "LibSnapshot already implements the release freeze in Solidity; which layer owns it?"
     },
     {
+      "repo": "rainlanguage/rain.verify",
+      "number": 28,
+      "url": "https://github.com/rainlanguage/rain.verify/issues/28",
+      "title": "BuildPointers hand-rolls an address-constant emitter LibCodeGen already provides"
+    },
+    {
       "repo": "rainlanguage/rainix",
       "number": 304,
       "url": "https://github.com/rainlanguage/rainix/issues/304",
@@ -6894,7 +6900,7 @@
     "leaks": 0,
     "totalProducerPrs": 164,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 849,
+    "uncoveredIssues": 850,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 902
@@ -6902,8 +6908,8 @@
   "ages": {
     "openIssues": {
       "meanDays": 318.3,
-      "medianDays": 155.2,
-      "oldestDays": 1056.2
+      "medianDays": 155.3,
+      "oldestDays": 1056.3
     }
   },
   "issueWorklist": [
@@ -6946,16 +6952,6 @@
         "https://github.com/rainlanguage/raindex.governance/pull/7"
       ],
       "createdAtMs": 1786534379000
-    },
-    {
-      "repo": "rainlanguage/rain.verify",
-      "number": 28,
-      "url": "https://github.com/rainlanguage/rain.verify/issues/28",
-      "title": "BuildPointers hand-rolls an address-constant emitter LibCodeGen already provides",
-      "prs": [
-        "https://github.com/rainlanguage/rain.verify/pull/29"
-      ],
-      "createdAtMs": 1786640988000
     },
     {
       "repo": "rainlanguage/rain.verify",
@@ -12168,6 +12164,14 @@
       "title": "BuildPointers should not exist: pointer generation is part of build",
       "prs": [],
       "createdAtMs": 1786623979000
+    },
+    {
+      "repo": "rainlanguage/rain.verify",
+      "number": 28,
+      "url": "https://github.com/rainlanguage/rain.verify/issues/28",
+      "title": "BuildPointers hand-rolls an address-constant emitter LibCodeGen already provides",
+      "prs": [],
+      "createdAtMs": 1786640988000
     },
     {
       "repo": "rainlanguage/rainix",
