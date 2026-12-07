@@ -637,8 +637,20 @@
         ]
       },
       "un-vetted": {
-        "count": 70,
+        "count": 72,
         "prs": [
+          {
+            "repo": "S01-Issuer/salt.deploy",
+            "number": 11,
+            "url": "https://github.com/S01-Issuer/salt.deploy/pull/11",
+            "title": "Move salt token name/symbol into LibSaltTokenConfig"
+          },
+          {
+            "repo": "S01-Issuer/st0x.deploy",
+            "number": 700,
+            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/700",
+            "title": "Bump rain-vats to 0.2.31"
+          },
           {
             "repo": "S01-Issuer/st0x.deploy",
             "number": 699,
@@ -2971,10 +2983,22 @@
       "title": "Turn on tag protection: immutable sol-v* and next-v* via org rulesets"
     },
     {
+      "repo": "rainlanguage/adversarial-mutation-test",
+      "number": 29,
+      "url": "https://github.com/rainlanguage/adversarial-mutation-test/issues/29",
+      "title": "Forge FAIL lines with nested ']' silently defeat kill attribution via the natural fail-pattern"
+    },
+    {
       "repo": "rainlanguage/rainix",
       "number": 328,
       "url": "https://github.com/rainlanguage/rainix/issues/328",
       "title": "Bump solc to current and enable via_ir: the legacy pipeline is taxing structurally-correct code"
+    },
+    {
+      "repo": "rainlanguage/issue-pr-cron",
+      "number": 336,
+      "url": "https://github.com/rainlanguage/issue-pr-cron/issues/336",
+      "title": "QA-GUIDE §3 teaches a hand-rolled mutation loop and never names mutation-probe, so producers build their own harness and their evidence is unfalsifiable"
     },
     {
       "repo": "rainlanguage/claude-audit-skills",
@@ -3137,6 +3161,12 @@
       "number": 317,
       "url": "https://github.com/rainlanguage/rainix/issues/317",
       "title": "Six repos' worth of static analysis is being hand-rolled in Solidity because rainix-static has no home for repo-wide lint checks"
+    },
+    {
+      "repo": "rainlanguage/rainix",
+      "number": 314,
+      "url": "https://github.com/rainlanguage/rainix/issues/314",
+      "title": "rainix-copy-artifacts runs codegen exactly once, so a non-converging build is indistinguishable from a forgotten regeneration"
     },
     {
       "repo": "rainlanguage/rainix",
@@ -6929,7 +6959,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 70,
+    "unvetted": 72,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6940,18 +6970,18 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 164,
+    "totalProducerPrs": 166,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 857,
+    "uncoveredIssues": 860,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 903
   },
   "ages": {
     "openIssues": {
-      "meanDays": 318.4,
-      "medianDays": 155.7,
-      "oldestDays": 1056.7
+      "meanDays": 318.5,
+      "medianDays": 155.8,
+      "oldestDays": 1056.8
     }
   },
   "issueWorklist": [
@@ -6964,46 +6994,6 @@
         "https://github.com/cyclofinance/cyclo.site/pull/457"
       ],
       "createdAtMs": 1777372633000
-    },
-    {
-      "repo": "rainlanguage/rain.dia",
-      "number": 9,
-      "url": "https://github.com/rainlanguage/rain.dia/issues/9",
-      "title": "[AUDIT-M04] [medium] maxAge exact boundary elapsed==staleAfter untested",
-      "prs": [
-        "https://github.com/rainlanguage/rain.dia/pull/69"
-      ],
-      "createdAtMs": 1784128036000
-    },
-    {
-      "repo": "rainlanguage/rainix",
-      "number": 314,
-      "url": "https://github.com/rainlanguage/rainix/issues/314",
-      "title": "rainix-copy-artifacts runs codegen exactly once, so a non-converging build is indistinguishable from a forgotten regeneration",
-      "prs": [
-        "https://github.com/rainlanguage/rainix/pull/319"
-      ],
-      "createdAtMs": 1786903036000
-    },
-    {
-      "repo": "rainlanguage/issue-pr-cron",
-      "number": 336,
-      "url": "https://github.com/rainlanguage/issue-pr-cron/issues/336",
-      "title": "QA-GUIDE §3 teaches a hand-rolled mutation loop and never names mutation-probe, so producers build their own harness and their evidence is unfalsifiable",
-      "prs": [
-        "https://github.com/rainlanguage/issue-pr-cron/pull/337"
-      ],
-      "createdAtMs": 1787061414000
-    },
-    {
-      "repo": "rainlanguage/adversarial-mutation-test",
-      "number": 29,
-      "url": "https://github.com/rainlanguage/adversarial-mutation-test/issues/29",
-      "title": "Forge FAIL lines with nested ']' silently defeat kill attribution via the natural fail-pattern",
-      "prs": [
-        "https://github.com/rainlanguage/adversarial-mutation-test/pull/32"
-      ],
-      "createdAtMs": 1787142279000
     },
     {
       "repo": "rainlanguage/raindex.deploy",
@@ -11309,6 +11299,14 @@
     },
     {
       "repo": "rainlanguage/rain.dia",
+      "number": 9,
+      "url": "https://github.com/rainlanguage/rain.dia/issues/9",
+      "title": "[AUDIT-M04] [medium] maxAge exact boundary elapsed==staleAfter untested",
+      "prs": [],
+      "createdAtMs": 1784128036000
+    },
+    {
+      "repo": "rainlanguage/rain.dia",
       "number": 14,
       "url": "https://github.com/rainlanguage/rain.dia/issues/14",
       "title": "[AUDIT-M09] [medium] NatSpec claims revert on zero price but only (0,0) sentinel reverts",
@@ -12389,6 +12387,14 @@
     },
     {
       "repo": "rainlanguage/rainix",
+      "number": 314,
+      "url": "https://github.com/rainlanguage/rainix/issues/314",
+      "title": "rainix-copy-artifacts runs codegen exactly once, so a non-converging build is indistinguishable from a forgotten regeneration",
+      "prs": [],
+      "createdAtMs": 1786903036000
+    },
+    {
+      "repo": "rainlanguage/rainix",
       "number": 317,
       "url": "https://github.com/rainlanguage/rainix/issues/317",
       "title": "Six repos' worth of static analysis is being hand-rolled in Solidity because rainix-static has no home for repo-wide lint checks",
@@ -12604,12 +12610,28 @@
       "createdAtMs": 1787060844000
     },
     {
+      "repo": "rainlanguage/issue-pr-cron",
+      "number": 336,
+      "url": "https://github.com/rainlanguage/issue-pr-cron/issues/336",
+      "title": "QA-GUIDE §3 teaches a hand-rolled mutation loop and never names mutation-probe, so producers build their own harness and their evidence is unfalsifiable",
+      "prs": [],
+      "createdAtMs": 1787061414000
+    },
+    {
       "repo": "rainlanguage/rainix",
       "number": 328,
       "url": "https://github.com/rainlanguage/rainix/issues/328",
       "title": "Bump solc to current and enable via_ir: the legacy pipeline is taxing structurally-correct code",
       "prs": [],
       "createdAtMs": 1787061639000
+    },
+    {
+      "repo": "rainlanguage/adversarial-mutation-test",
+      "number": 29,
+      "url": "https://github.com/rainlanguage/adversarial-mutation-test/issues/29",
+      "title": "Forge FAIL lines with nested ']' silently defeat kill attribution via the natural fail-pattern",
+      "prs": [],
+      "createdAtMs": 1787142279000
     },
     {
       "repo": "rainlanguage/rainix",
