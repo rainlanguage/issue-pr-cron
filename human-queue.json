@@ -3259,6 +3259,12 @@
       "title": "Remove the submodule-era residue — dead `foundry.lock`, and `CLAUDE.md` documenting a `lib/` git submodule that does not exist"
     },
     {
+      "repo": "rainlanguage/rain.verify",
+      "number": 30,
+      "url": "https://github.com/rainlanguage/rain.verify/issues/30",
+      "title": "Remove the submodule-era residue — four dangling `REUSE.toml` entries, and `CLAUDE.md` still describing `lib/` submodules"
+    },
+    {
       "repo": "rainlanguage/rainix",
       "number": 306,
       "url": "https://github.com/rainlanguage/rainix/issues/306",
@@ -6906,15 +6912,15 @@
     "leaks": 0,
     "totalProducerPrs": 164,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 851,
+    "uncoveredIssues": 852,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 902
   },
   "ages": {
     "openIssues": {
-      "meanDays": 318.4,
-      "medianDays": 155.3,
+      "meanDays": 318.5,
+      "medianDays": 155.4,
       "oldestDays": 1056.4
     }
   },
@@ -6948,16 +6954,6 @@
         "https://github.com/rainlanguage/adversarial-mutation-test/pull/19"
       ],
       "createdAtMs": 1785919572000
-    },
-    {
-      "repo": "rainlanguage/rain.verify",
-      "number": 30,
-      "url": "https://github.com/rainlanguage/rain.verify/issues/30",
-      "title": "Remove the submodule-era residue — four dangling `REUSE.toml` entries, and `CLAUDE.md` still describing `lib/` submodules",
-      "prs": [
-        "https://github.com/rainlanguage/rain.verify/pull/31"
-      ],
-      "createdAtMs": 1786779124000
     },
     {
       "repo": "rainlanguage/rain.flare",
@@ -12192,6 +12188,14 @@
       "title": "sol repos can commit forge fmt drift: no Solidity hook in the pre-commit suite rainix-sol-static gates on",
       "prs": [],
       "createdAtMs": 1786713867000
+    },
+    {
+      "repo": "rainlanguage/rain.verify",
+      "number": 30,
+      "url": "https://github.com/rainlanguage/rain.verify/issues/30",
+      "title": "Remove the submodule-era residue — four dangling `REUSE.toml` entries, and `CLAUDE.md` still describing `lib/` submodules",
+      "prs": [],
+      "createdAtMs": 1786779124000
     },
     {
       "repo": "rainlanguage/raindex.interface",
