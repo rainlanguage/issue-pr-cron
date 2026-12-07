@@ -3374,6 +3374,12 @@
     },
     {
       "repo": "rainlanguage/raindex.governance",
+      "number": 5,
+      "url": "https://github.com/rainlanguage/raindex.governance/issues/5",
+      "title": "Contract NatSpec claims pause fails ALL admin fund movement closed, but rescue() is not pause-gated"
+    },
+    {
+      "repo": "rainlanguage/raindex.governance",
       "number": 4,
       "url": "https://github.com/rainlanguage/raindex.governance/issues/4",
       "title": "withdraw4 silently destroys sub-precision vault value: Raindex debits the full Float but transfers only the floored raw amount"
@@ -6900,7 +6906,7 @@
     "leaks": 0,
     "totalProducerPrs": 164,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 850,
+    "uncoveredIssues": 851,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 902
@@ -6909,7 +6915,7 @@
     "openIssues": {
       "meanDays": 318.4,
       "medianDays": 155.3,
-      "oldestDays": 1056.3
+      "oldestDays": 1056.4
     }
   },
   "issueWorklist": [
@@ -6942,16 +6948,6 @@
         "https://github.com/rainlanguage/adversarial-mutation-test/pull/19"
       ],
       "createdAtMs": 1785919572000
-    },
-    {
-      "repo": "rainlanguage/raindex.governance",
-      "number": 5,
-      "url": "https://github.com/rainlanguage/raindex.governance/issues/5",
-      "title": "Contract NatSpec claims pause fails ALL admin fund movement closed, but rescue() is not pause-gated",
-      "prs": [
-        "https://github.com/rainlanguage/raindex.governance/pull/7"
-      ],
-      "createdAtMs": 1786534379000
     },
     {
       "repo": "rainlanguage/rain.verify",
@@ -12036,6 +12032,14 @@
       "title": "withdraw4 silently destroys sub-precision vault value: Raindex debits the full Float but transfers only the floored raw amount",
       "prs": [],
       "createdAtMs": 1786534366000
+    },
+    {
+      "repo": "rainlanguage/raindex.governance",
+      "number": 5,
+      "url": "https://github.com/rainlanguage/raindex.governance/issues/5",
+      "title": "Contract NatSpec claims pause fails ALL admin fund movement closed, but rescue() is not pause-gated",
+      "prs": [],
+      "createdAtMs": 1786534379000
     },
     {
       "repo": "rainlanguage/issue-pr-cron",
