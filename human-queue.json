@@ -3259,6 +3259,12 @@
       "title": "Remove the submodule-era residue — dead `foundry.lock`, and `CLAUDE.md` documenting a `lib/` git submodule that does not exist"
     },
     {
+      "repo": "rainlanguage/rain.flare",
+      "number": 208,
+      "url": "https://github.com/rainlanguage/rain.flare/issues/208",
+      "title": "Remove the submodule-era residue — `.soldeerignore` still names `foundry.lock`, `.gitmodules` and `/lib`"
+    },
+    {
       "repo": "rainlanguage/rain.verify",
       "number": 30,
       "url": "https://github.com/rainlanguage/rain.verify/issues/30",
@@ -6912,7 +6918,7 @@
     "leaks": 0,
     "totalProducerPrs": 164,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 852,
+    "uncoveredIssues": 853,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 902
@@ -6921,7 +6927,7 @@
     "openIssues": {
       "meanDays": 318.5,
       "medianDays": 155.4,
-      "oldestDays": 1056.4
+      "oldestDays": 1056.5
     }
   },
   "issueWorklist": [
@@ -6954,16 +6960,6 @@
         "https://github.com/rainlanguage/adversarial-mutation-test/pull/19"
       ],
       "createdAtMs": 1785919572000
-    },
-    {
-      "repo": "rainlanguage/rain.flare",
-      "number": 208,
-      "url": "https://github.com/rainlanguage/rain.flare/issues/208",
-      "title": "Remove the submodule-era residue — `.soldeerignore` still names `foundry.lock`, `.gitmodules` and `/lib`",
-      "prs": [
-        "https://github.com/rainlanguage/rain.flare/pull/209"
-      ],
-      "createdAtMs": 1786779141000
     },
     {
       "repo": "rainlanguage/raindex.deploy",
@@ -12196,6 +12192,14 @@
       "title": "Remove the submodule-era residue — four dangling `REUSE.toml` entries, and `CLAUDE.md` still describing `lib/` submodules",
       "prs": [],
       "createdAtMs": 1786779124000
+    },
+    {
+      "repo": "rainlanguage/rain.flare",
+      "number": 208,
+      "url": "https://github.com/rainlanguage/rain.flare/issues/208",
+      "title": "Remove the submodule-era residue — `.soldeerignore` still names `foundry.lock`, `.gitmodules` and `/lib`",
+      "prs": [],
+      "createdAtMs": 1786779141000
     },
     {
       "repo": "rainlanguage/raindex.interface",
