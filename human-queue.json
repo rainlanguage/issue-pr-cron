@@ -1760,6 +1760,12 @@
   "uncoveredIssues": [
     {
       "repo": "S01-Issuer/salt.deploy",
+      "number": 9,
+      "url": "https://github.com/S01-Issuer/salt.deploy/issues/9",
+      "title": "Mutation pass: #8 at 79bb24a9f9e61c512da601f14faad3602efc3f07"
+    },
+    {
+      "repo": "S01-Issuer/salt.deploy",
       "number": 2,
       "url": "https://github.com/S01-Issuer/salt.deploy/issues/2",
       "title": "Mutation pass: #1 at 96d1f550020c3b6ce8510d4e29bbd79628ba1f3c"
@@ -3131,6 +3137,12 @@
       "number": 317,
       "url": "https://github.com/rainlanguage/rainix/issues/317",
       "title": "Six repos' worth of static analysis is being hand-rolled in Solidity because rainix-static has no home for repo-wide lint checks"
+    },
+    {
+      "repo": "rainlanguage/rainix",
+      "number": 313,
+      "url": "https://github.com/rainlanguage/rainix/issues/313",
+      "title": "Three rainix mechanisms hardcode src/generated independently instead of reading one canonical value"
     },
     {
       "repo": "rainlanguage/claude-audit-skills",
@@ -6930,15 +6942,15 @@
     "leaks": 0,
     "totalProducerPrs": 164,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 855,
+    "uncoveredIssues": 857,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 902
+    "openIssues": 903
   },
   "ages": {
     "openIssues": {
-      "meanDays": 318.7,
-      "medianDays": 155.6,
+      "meanDays": 318.4,
+      "medianDays": 155.7,
       "oldestDays": 1056.7
     }
   },
@@ -6962,16 +6974,6 @@
         "https://github.com/rainlanguage/rain.dia/pull/69"
       ],
       "createdAtMs": 1784128036000
-    },
-    {
-      "repo": "rainlanguage/rainix",
-      "number": 313,
-      "url": "https://github.com/rainlanguage/rainix/issues/313",
-      "title": "Three rainix mechanisms hardcode src/generated independently instead of reading one canonical value",
-      "prs": [
-        "https://github.com/rainlanguage/rainix/pull/318"
-      ],
-      "createdAtMs": 1786903033000
     },
     {
       "repo": "rainlanguage/rainix",
@@ -12379,6 +12381,14 @@
     },
     {
       "repo": "rainlanguage/rainix",
+      "number": 313,
+      "url": "https://github.com/rainlanguage/rainix/issues/313",
+      "title": "Three rainix mechanisms hardcode src/generated independently instead of reading one canonical value",
+      "prs": [],
+      "createdAtMs": 1786903033000
+    },
+    {
+      "repo": "rainlanguage/rainix",
       "number": 317,
       "url": "https://github.com/rainlanguage/rainix/issues/317",
       "title": "Six repos' worth of static analysis is being hand-rolled in Solidity because rainix-static has no home for repo-wide lint checks",
@@ -14208,6 +14218,14 @@
       "title": "Mutation pass: #1 at 96d1f550020c3b6ce8510d4e29bbd79628ba1f3c",
       "prs": [],
       "createdAtMs": 1796538278000
+    },
+    {
+      "repo": "S01-Issuer/salt.deploy",
+      "number": 9,
+      "url": "https://github.com/S01-Issuer/salt.deploy/issues/9",
+      "title": "Mutation pass: #8 at 79bb24a9f9e61c512da601f14faad3602efc3f07",
+      "prs": [],
+      "createdAtMs": 1796638838000
     }
   ]
 }
