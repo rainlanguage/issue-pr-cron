@@ -3259,6 +3259,12 @@
       "title": "Remove the submodule-era residue — dead `foundry.lock`, and `CLAUDE.md` documenting a `lib/` git submodule that does not exist"
     },
     {
+      "repo": "rainlanguage/raindex.deploy",
+      "number": 2834,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2834",
+      "title": "Remove the submodule-era residue — dangling `.soldeerignore`/`REUSE.toml` entries, and a submodule-era build recipe in copilot-instructions"
+    },
+    {
       "repo": "rainlanguage/rain.flare",
       "number": 208,
       "url": "https://github.com/rainlanguage/rain.flare/issues/208",
@@ -6918,7 +6924,7 @@
     "leaks": 0,
     "totalProducerPrs": 164,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 853,
+    "uncoveredIssues": 854,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 902
@@ -6926,7 +6932,7 @@
   "ages": {
     "openIssues": {
       "meanDays": 318.5,
-      "medianDays": 155.4,
+      "medianDays": 155.5,
       "oldestDays": 1056.5
     }
   },
@@ -6960,16 +6966,6 @@
         "https://github.com/rainlanguage/adversarial-mutation-test/pull/19"
       ],
       "createdAtMs": 1785919572000
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 2834,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2834",
-      "title": "Remove the submodule-era residue — dangling `.soldeerignore`/`REUSE.toml` entries, and a submodule-era build recipe in copilot-instructions",
-      "prs": [
-        "https://github.com/rainlanguage/raindex.deploy/pull/2835"
-      ],
-      "createdAtMs": 1786779145000
     },
     {
       "repo": "rainlanguage/rainix",
@@ -12200,6 +12196,14 @@
       "title": "Remove the submodule-era residue — `.soldeerignore` still names `foundry.lock`, `.gitmodules` and `/lib`",
       "prs": [],
       "createdAtMs": 1786779141000
+    },
+    {
+      "repo": "rainlanguage/raindex.deploy",
+      "number": 2834,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2834",
+      "title": "Remove the submodule-era residue — dangling `.soldeerignore`/`REUSE.toml` entries, and a submodule-era build recipe in copilot-instructions",
+      "prs": [],
+      "createdAtMs": 1786779145000
     },
     {
       "repo": "rainlanguage/raindex.interface",
