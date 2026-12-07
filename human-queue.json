@@ -3523,6 +3523,12 @@
       "title": "rainlang is untyped, so whether a word can validate its own operand is an accident of the encoding"
     },
     {
+      "repo": "rainlanguage/adversarial-mutation-test",
+      "number": 9,
+      "url": "https://github.com/rainlanguage/adversarial-mutation-test/issues/9",
+      "title": "the restore rule is scoped to the first probe, but every restore discards uncommitted work — three agents lost edits mid-pass"
+    },
+    {
       "repo": "S01-Issuer/s01.ops",
       "number": 183,
       "url": "https://github.com/S01-Issuer/s01.ops/issues/183",
@@ -6924,7 +6930,7 @@
     "leaks": 0,
     "totalProducerPrs": 164,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 854,
+    "uncoveredIssues": 855,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 902
@@ -6932,8 +6938,8 @@
   "ages": {
     "openIssues": {
       "meanDays": 318.6,
-      "medianDays": 155.5,
-      "oldestDays": 1056.5
+      "medianDays": 155.6,
+      "oldestDays": 1056.6
     }
   },
   "issueWorklist": [
@@ -6956,16 +6962,6 @@
         "https://github.com/rainlanguage/rain.dia/pull/69"
       ],
       "createdAtMs": 1784128036000
-    },
-    {
-      "repo": "rainlanguage/adversarial-mutation-test",
-      "number": 9,
-      "url": "https://github.com/rainlanguage/adversarial-mutation-test/issues/9",
-      "title": "the restore rule is scoped to the first probe, but every restore discards uncommitted work — three agents lost edits mid-pass",
-      "prs": [
-        "https://github.com/rainlanguage/adversarial-mutation-test/pull/19"
-      ],
-      "createdAtMs": 1785919572000
     },
     {
       "repo": "rainlanguage/rainix",
@@ -11852,6 +11848,14 @@
       "title": "rwa.xyz integration — market data on S01 assets + get ST0x listed",
       "prs": [],
       "createdAtMs": 1785914983000
+    },
+    {
+      "repo": "rainlanguage/adversarial-mutation-test",
+      "number": 9,
+      "url": "https://github.com/rainlanguage/adversarial-mutation-test/issues/9",
+      "title": "the restore rule is scoped to the first probe, but every restore discards uncommitted work — three agents lost edits mid-pass",
+      "prs": [],
+      "createdAtMs": 1785919572000
     },
     {
       "repo": "rainlanguage/rainlang",
