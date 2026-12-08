@@ -637,7 +637,7 @@
         ]
       },
       "un-vetted": {
-        "count": 78,
+        "count": 77,
         "prs": [
           {
             "repo": "rainlanguage/rain.deploy",
@@ -668,12 +668,6 @@
             "number": 705,
             "url": "https://github.com/S01-Issuer/st0x.deploy/pull/705",
             "title": "Bump rain cascade; fix main-red tests"
-          },
-          {
-            "repo": "S01-Issuer/salt.deploy",
-            "number": 20,
-            "url": "https://github.com/S01-Issuer/salt.deploy/pull/20",
-            "title": "Bump rain-deploy to 0.1.54 and dependents"
           },
           {
             "repo": "S01-Issuer/st0x.deploy",
@@ -6527,7 +6521,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 78,
+    "unvetted": 77,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6538,7 +6532,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 172,
+    "totalProducerPrs": 171,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 782,
     "designPresentable": 4,
