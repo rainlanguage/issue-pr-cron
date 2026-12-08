@@ -637,7 +637,7 @@
         ]
       },
       "un-vetted": {
-        "count": 75,
+        "count": 73,
         "prs": [
           {
             "repo": "S01-Issuer/st0x.deploy",
@@ -650,18 +650,6 @@
             "number": 14,
             "url": "https://github.com/S01-Issuer/salt.deploy/pull/14",
             "title": "Config libs, beacons, authoriser clone, preDeployCheck: match st0x conventions"
-          },
-          {
-            "repo": "S01-Issuer/salt.deploy",
-            "number": 13,
-            "url": "https://github.com/S01-Issuer/salt.deploy/pull/13",
-            "title": "Repo conventions: files, declaration tests"
-          },
-          {
-            "repo": "S01-Issuer/salt.deploy",
-            "number": 12,
-            "url": "https://github.com/S01-Issuer/salt.deploy/pull/12",
-            "title": "Migration script conventions (st0x.deploy precedent)"
           },
           {
             "repo": "S01-Issuer/st0x.deploy",
@@ -1788,6 +1776,12 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "S01-Issuer/salt.deploy",
+      "number": 16,
+      "url": "https://github.com/S01-Issuer/salt.deploy/issues/16",
+      "title": "Mutation: migration script conventions (#12)"
+    },
     {
       "repo": "rainlanguage/rain.deploy",
       "number": 442,
@@ -7019,7 +7013,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 75,
+    "unvetted": 73,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -7030,18 +7024,18 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 169,
+    "totalProducerPrs": 167,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 867,
+    "uncoveredIssues": 868,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 909
+    "openIssues": 910
   },
   "ages": {
     "openIssues": {
-      "meanDays": 317.2,
+      "meanDays": 316.9,
       "medianDays": 156.5,
-      "oldestDays": 1057.6
+      "oldestDays": 1057.7
     }
   },
   "issueWorklist": [
@@ -14354,6 +14348,14 @@
       "title": "Mutation pass: SafeQueueBundleScript (#441)",
       "prs": [],
       "createdAtMs": 1796662699000
+    },
+    {
+      "repo": "S01-Issuer/salt.deploy",
+      "number": 16,
+      "url": "https://github.com/S01-Issuer/salt.deploy/issues/16",
+      "title": "Mutation: migration script conventions (#12)",
+      "prs": [],
+      "createdAtMs": 1796724115000
     }
   ]
 }
