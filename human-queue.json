@@ -6230,6 +6230,36 @@
     },
     {
       "repo": "rainlanguage/raindex.deploy",
+      "number": 320,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/320",
+      "title": "Take an order from the UI"
+    },
+    {
+      "repo": "rainlanguage/raindex.deploy",
+      "number": 316,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/316",
+      "title": "Always convert returned subgraph structs into our own structs, with values converted from string to usable types in desired format"
+    },
+    {
+      "repo": "rainlanguage/raindex.deploy",
+      "number": 315,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/315",
+      "title": "Subgraph vaultId should should be a \"0x\" prefixed hex value"
+    },
+    {
+      "repo": "rainlanguage/raindex.deploy",
+      "number": 313,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/313",
+      "title": "verify decoded order meta matches actually deployed order"
+    },
+    {
+      "repo": "rainlanguage/raindex.deploy",
+      "number": 301,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/301",
+      "title": "Support Legacy & abritarary Ledger Derviation Paths"
+    },
+    {
+      "repo": "rainlanguage/raindex.deploy",
       "number": 299,
       "url": "https://github.com/rainlanguage/raindex.deploy/issues/299",
       "title": "Hovering orders table column changes width on mac os"
@@ -6450,15 +6480,15 @@
     "leaks": 0,
     "totalProducerPrs": 171,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 768,
+    "uncoveredIssues": 773,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 901
+    "openIssues": 906
   },
   "ages": {
     "openIssues": {
-      "meanDays": 309.4,
-      "medianDays": 156.6,
+      "meanDays": 313.3,
+      "medianDays": 156.8,
       "oldestDays": 1058.4
     }
   },
@@ -7865,6 +7895,46 @@
       "title": "Hovering orders table column changes width on mac os",
       "prs": [],
       "createdAtMs": 1708131324000
+    },
+    {
+      "repo": "rainlanguage/raindex.deploy",
+      "number": 301,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/301",
+      "title": "Support Legacy & abritarary Ledger Derviation Paths",
+      "prs": [],
+      "createdAtMs": 1708202355000
+    },
+    {
+      "repo": "rainlanguage/raindex.deploy",
+      "number": 313,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/313",
+      "title": "verify decoded order meta matches actually deployed order",
+      "prs": [],
+      "createdAtMs": 1708225811000
+    },
+    {
+      "repo": "rainlanguage/raindex.deploy",
+      "number": 315,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/315",
+      "title": "Subgraph vaultId should should be a \"0x\" prefixed hex value",
+      "prs": [],
+      "createdAtMs": 1708281620000
+    },
+    {
+      "repo": "rainlanguage/raindex.deploy",
+      "number": 316,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/316",
+      "title": "Always convert returned subgraph structs into our own structs, with values converted from string to usable types in desired format",
+      "prs": [],
+      "createdAtMs": 1708283450000
+    },
+    {
+      "repo": "rainlanguage/raindex.deploy",
+      "number": 320,
+      "url": "https://github.com/rainlanguage/raindex.deploy/issues/320",
+      "title": "Take an order from the UI",
+      "prs": [],
+      "createdAtMs": 1708365686000
     },
     {
       "repo": "rainlanguage/raindex.deploy",
