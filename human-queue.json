@@ -637,13 +637,25 @@
         ]
       },
       "un-vetted": {
-        "count": 72,
+        "count": 74,
         "prs": [
           {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 461,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/461",
-            "title": "Per-network dependencies: check a dependency only on its network"
+            "repo": "rainlanguage/rain.vats",
+            "number": 386,
+            "url": "https://github.com/rainlanguage/rain.vats/pull/386",
+            "title": "Bump rain-deploy 0.1.57, rain-factory 0.2.34"
+          },
+          {
+            "repo": "rainlanguage/rain.factory.deploy",
+            "number": 113,
+            "url": "https://github.com/rainlanguage/rain.factory.deploy/pull/113",
+            "title": "Bump rain-deploy 0.1.57, rain-factory 0.2.34; release 0.2.23"
+          },
+          {
+            "repo": "rainlanguage/rainix",
+            "number": 471,
+            "url": "https://github.com/rainlanguage/rainix/pull/471",
+            "title": "Restore the Foundry build cache on exact key hit only"
           },
           {
             "repo": "rainlanguage/rain.deploy",
@@ -1770,6 +1782,24 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "rainlanguage/rain.factory",
+      "number": 328,
+      "url": "https://github.com/rainlanguage/rain.factory/issues/328",
+      "title": "Mutation: per-network dependencies (#327)"
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 464,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/464",
+      "title": "Released-lib generator emits import lines longer than forge fmt's line_length"
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 462,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/462",
+      "title": "Mutation: per-network dependencies (#461)"
+    },
     {
       "repo": "S01-Issuer/st0x.deploy",
       "number": 708,
@@ -6449,7 +6479,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 72,
+    "unvetted": 74,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6460,18 +6490,18 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 166,
+    "totalProducerPrs": 168,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 775,
+    "uncoveredIssues": 778,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 908
+    "openIssues": 911
   },
   "ages": {
     "openIssues": {
-      "meanDays": 313.3,
-      "medianDays": 157.4,
-      "oldestDays": 1059.1
+      "meanDays": 312.4,
+      "medianDays": 157.5,
+      "oldestDays": 1059.2
     }
   },
   "issueWorklist": [
@@ -13973,6 +14003,30 @@
       "title": "Mutation: Build deploys the released beacon implementations (#707)",
       "prs": [],
       "createdAtMs": 1796836775000
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 462,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/462",
+      "title": "Mutation: per-network dependencies (#461)",
+      "prs": [],
+      "createdAtMs": 1796848030000
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 464,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/464",
+      "title": "Released-lib generator emits import lines longer than forge fmt's line_length",
+      "prs": [],
+      "createdAtMs": 1796852821000
+    },
+    {
+      "repo": "rainlanguage/rain.factory",
+      "number": 328,
+      "url": "https://github.com/rainlanguage/rain.factory/issues/328",
+      "title": "Mutation: per-network dependencies (#327)",
+      "prs": [],
+      "createdAtMs": 1796853818000
     }
   ]
 }
