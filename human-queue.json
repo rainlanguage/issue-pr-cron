@@ -637,8 +637,14 @@
         ]
       },
       "un-vetted": {
-        "count": 76,
+        "count": 72,
         "prs": [
+          {
+            "repo": "rainlanguage/rain.deploy",
+            "number": 461,
+            "url": "https://github.com/rainlanguage/rain.deploy/pull/461",
+            "title": "Per-network dependencies: check a dependency only on its network"
+          },
           {
             "repo": "rainlanguage/rain.deploy",
             "number": 458,
@@ -656,36 +662,6 @@
             "number": 455,
             "url": "https://github.com/rainlanguage/rain.deploy/pull/455",
             "title": "W2: declared-state Safe bundle writer + fork simulation"
-          },
-          {
-            "repo": "S01-Issuer/st0x.deploy",
-            "number": 705,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/705",
-            "title": "Bump rain cascade; fix main-red tests"
-          },
-          {
-            "repo": "S01-Issuer/st0x.deploy",
-            "number": 703,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/703",
-            "title": "Import other packages' frozen release pins, not their candidates"
-          },
-          {
-            "repo": "S01-Issuer/st0x.deploy",
-            "number": 701,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/701",
-            "title": "Retire the spent multisig-artifact workflow"
-          },
-          {
-            "repo": "S01-Issuer/st0x.deploy",
-            "number": 700,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/700",
-            "title": "Bump rain-vats to 0.2.31"
-          },
-          {
-            "repo": "S01-Issuer/st0x.deploy",
-            "number": 699,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/699",
-            "title": "Build the declaration once per call frame in the memory-heavy tests"
           },
           {
             "repo": "rainlanguage/rain-org-health",
@@ -1794,6 +1770,18 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 708,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/708",
+      "title": "Mutation: Build deploys the released beacon implementations (#707)"
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 706,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/706",
+      "title": "Mutation pass: #705 factory-suite freeze and snapshot dependencies"
+    },
     {
       "repo": "rainlanguage/rain.deploy",
       "number": 457,
@@ -6461,7 +6449,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 76,
+    "unvetted": 72,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6472,18 +6460,18 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 170,
+    "totalProducerPrs": 166,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 773,
+    "uncoveredIssues": 775,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 906
+    "openIssues": 908
   },
   "ages": {
     "openIssues": {
-      "meanDays": 313.8,
-      "medianDays": 157.2,
-      "oldestDays": 1058.8
+      "meanDays": 313.3,
+      "medianDays": 157.4,
+      "oldestDays": 1059.1
     }
   },
   "issueWorklist": [
@@ -13969,6 +13957,22 @@
       "title": "Mutation pass: deploy broadcast after dropping the declared copy and the unrecorded-network hook (#452)",
       "prs": [],
       "createdAtMs": 1796762300000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 706,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/706",
+      "title": "Mutation pass: #705 factory-suite freeze and snapshot dependencies",
+      "prs": [],
+      "createdAtMs": 1796833228000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 708,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/708",
+      "title": "Mutation: Build deploys the released beacon implementations (#707)",
+      "prs": [],
+      "createdAtMs": 1796836775000
     }
   ]
 }
