@@ -637,8 +637,14 @@
         ]
       },
       "un-vetted": {
-        "count": 77,
+        "count": 78,
         "prs": [
+          {
+            "repo": "rainlanguage/rain.deploy",
+            "number": 460,
+            "url": "https://github.com/rainlanguage/rain.deploy/pull/460",
+            "title": "Write generated libs into src/generated"
+          },
           {
             "repo": "rainlanguage/rain.deploy",
             "number": 458,
@@ -6467,7 +6473,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 77,
+    "unvetted": 78,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6478,7 +6484,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 171,
+    "totalProducerPrs": 172,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 773,
     "designPresentable": 4,
@@ -6487,7 +6493,7 @@
   },
   "ages": {
     "openIssues": {
-      "meanDays": 313.5,
+      "meanDays": 313.6,
       "medianDays": 157.0,
       "oldestDays": 1058.6
     }
