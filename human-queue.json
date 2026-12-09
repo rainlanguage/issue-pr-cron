@@ -637,14 +637,8 @@
         ]
       },
       "un-vetted": {
-        "count": 78,
+        "count": 76,
         "prs": [
-          {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 460,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/460",
-            "title": "Write generated libs into src/generated"
-          },
           {
             "repo": "rainlanguage/rain.deploy",
             "number": 458,
@@ -662,12 +656,6 @@
             "number": 455,
             "url": "https://github.com/rainlanguage/rain.deploy/pull/455",
             "title": "W2: declared-state Safe bundle writer + fork simulation"
-          },
-          {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 453,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/453",
-            "title": "Declared state: observation staticcalls + PreStateChecker"
           },
           {
             "repo": "S01-Issuer/st0x.deploy",
@@ -6473,7 +6461,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 78,
+    "unvetted": 76,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6484,7 +6472,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 172,
+    "totalProducerPrs": 170,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 773,
     "designPresentable": 4,
@@ -6494,8 +6482,8 @@
   "ages": {
     "openIssues": {
       "meanDays": 313.6,
-      "medianDays": 157.0,
-      "oldestDays": 1058.6
+      "medianDays": 157.1,
+      "oldestDays": 1058.7
     }
   },
   "issueWorklist": [

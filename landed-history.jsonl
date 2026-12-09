@@ -1397,3 +1397,5 @@
 {"ts":"2026-12-08T13:59:42Z","observedAt":"2026-12-08T22:33:07Z","kind":"pr","repo":"S01-Issuer/salt.deploy","number":14}
 {"ts":"2026-12-08T14:56:13Z","observedAt":"2026-12-08T22:33:07Z","kind":"pr","repo":"rainlanguage/rainix","number":466}
 {"ts":"2026-12-08T22:32:32Z","observedAt":"2026-12-08T23:32:52Z","kind":"pr","repo":"S01-Issuer/salt.deploy","number":20}
+{"ts":"2026-12-09T09:20:31Z","observedAt":"2026-12-09T09:32:59Z","kind":"pr","repo":"rainlanguage/rain.deploy","number":453}
+{"ts":"2026-12-09T08:48:27Z","observedAt":"2026-12-09T09:32:59Z","kind":"pr","repo":"rainlanguage/rain.deploy","number":460}
