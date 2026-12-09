@@ -5216,12 +5216,6 @@
     },
     {
       "repo": "rainlanguage/raindex.deploy",
-      "number": 2049,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2049",
-      "title": "Track Schwab fill prices"
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
       "number": 2041,
       "url": "https://github.com/rainlanguage/raindex.deploy/issues/2041",
       "title": "Re-deploy orderbook v5 and related infra across all networks"
@@ -5258,24 +5252,6 @@
     },
     {
       "repo": "rainlanguage/raindex.deploy",
-      "number": 2023,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2023",
-      "title": "Fix deposit/withdraw buttons"
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 2022,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2022",
-      "title": "Improve token selection UI/UX"
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 2021,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2021",
-      "title": "Improve page load time"
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
       "number": 2016,
       "url": "https://github.com/rainlanguage/raindex.deploy/issues/2016",
       "title": "Wallet Connect Error"
@@ -5291,18 +5267,6 @@
       "number": 234,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/234",
       "title": "receipts not showing in GUI"
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 1991,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/1991",
-      "title": "Create types to parse YAML to/from and isolate the YAML handling. Use well-typed values everywhere else"
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 1990,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/1990",
-      "title": "Create strongly typed equivalents of subgraph types, convert between them directly in the subgraph crate, and make the current Sg* types private to the subgraph crate"
     },
     {
       "repo": "rainlanguage/raindex.deploy",
@@ -5329,18 +5293,6 @@
       "title": "Move query filters in get orders and get vaults queries to the new RaindexClient"
     },
     {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 1953,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/1953",
-      "title": "Remove alloy-ethers-typecast dependency from rain.orderbook"
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 1951,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/1951",
-      "title": "Passing default vault_id value to DepositArgs in js_api shouldn't be required"
-    },
-    {
       "repo": "rainlanguage/rain.strategies",
       "number": 43,
       "url": "https://github.com/rainlanguage/rain.strategies/issues/43",
@@ -5351,12 +5303,6 @@
       "number": 1898,
       "url": "https://github.com/rainlanguage/raindex.deploy/issues/1898",
       "title": "callback closure for getting prices"
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 1887,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/1887",
-      "title": "Optimize PR CI by conditional execution"
     },
     {
       "repo": "rainlanguage/raindex.deploy",
@@ -6284,36 +6230,6 @@
     },
     {
       "repo": "rainlanguage/raindex.deploy",
-      "number": 320,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/320",
-      "title": "Take an order from the UI"
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 316,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/316",
-      "title": "Always convert returned subgraph structs into our own structs, with values converted from string to usable types in desired format"
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 315,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/315",
-      "title": "Subgraph vaultId should should be a \"0x\" prefixed hex value"
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 313,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/313",
-      "title": "verify decoded order meta matches actually deployed order"
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 301,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/301",
-      "title": "Support Legacy & abritarary Ledger Derviation Paths"
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
       "number": 299,
       "url": "https://github.com/rainlanguage/raindex.deploy/issues/299",
       "title": "Hovering orders table column changes width on mac os"
@@ -6534,29 +6450,19 @@
     "leaks": 0,
     "totalProducerPrs": 171,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 782,
+    "uncoveredIssues": 768,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 916
+    "openIssues": 901
   },
   "ages": {
     "openIssues": {
-      "meanDays": 315.5,
-      "medianDays": 157.0,
-      "oldestDays": 1058.3
+      "meanDays": 309.4,
+      "medianDays": 156.6,
+      "oldestDays": 1058.4
     }
   },
   "issueWorklist": [
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 2024,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2024",
-      "title": "Allow withdrawing at the same time as canceling an order",
-      "prs": [
-        "https://github.com/rainlanguage/raindex.deploy/pull/2722"
-      ],
-      "createdAtMs": 1753383464000
-    },
     {
       "repo": "rainlanguage/raindex.deploy",
       "number": 2046,
@@ -7962,46 +7868,6 @@
     },
     {
       "repo": "rainlanguage/raindex.deploy",
-      "number": 301,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/301",
-      "title": "Support Legacy & abritarary Ledger Derviation Paths",
-      "prs": [],
-      "createdAtMs": 1708202355000
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 313,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/313",
-      "title": "verify decoded order meta matches actually deployed order",
-      "prs": [],
-      "createdAtMs": 1708225811000
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 315,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/315",
-      "title": "Subgraph vaultId should should be a \"0x\" prefixed hex value",
-      "prs": [],
-      "createdAtMs": 1708281620000
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 316,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/316",
-      "title": "Always convert returned subgraph structs into our own structs, with values converted from string to usable types in desired format",
-      "prs": [],
-      "createdAtMs": 1708283450000
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 320,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/320",
-      "title": "Take an order from the UI",
-      "prs": [],
-      "createdAtMs": 1708365686000
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
       "number": 321,
       "url": "https://github.com/rainlanguage/raindex.deploy/issues/321",
       "title": "Volume Chart for trading pair",
@@ -9362,14 +9228,6 @@
     },
     {
       "repo": "rainlanguage/raindex.deploy",
-      "number": 1887,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/1887",
-      "title": "Optimize PR CI by conditional execution",
-      "prs": [],
-      "createdAtMs": 1747910818000
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
       "number": 1898,
       "url": "https://github.com/rainlanguage/raindex.deploy/issues/1898",
       "title": "callback closure for getting prices",
@@ -9383,22 +9241,6 @@
       "title": "Rouzwelt  comms",
       "prs": [],
       "createdAtMs": 1750700742000
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 1951,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/1951",
-      "title": "Passing default vault_id value to DepositArgs in js_api shouldn't be required",
-      "prs": [],
-      "createdAtMs": 1750855432000
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 1953,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/1953",
-      "title": "Remove alloy-ethers-typecast dependency from rain.orderbook",
-      "prs": [],
-      "createdAtMs": 1750866705000
     },
     {
       "repo": "rainlanguage/raindex.deploy",
@@ -9433,22 +9275,6 @@
       "createdAtMs": 1751545129000
     },
     {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 1990,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/1990",
-      "title": "Create strongly typed equivalents of subgraph types, convert between them directly in the subgraph crate, and make the current Sg* types private to the subgraph crate",
-      "prs": [],
-      "createdAtMs": 1752260610000
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 1991,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/1991",
-      "title": "Create types to parse YAML to/from and isolate the YAML handling. Use well-typed values everywhere else",
-      "prs": [],
-      "createdAtMs": 1752260671000
-    },
-    {
       "repo": "cyclofinance/cyclo.site",
       "number": 234,
       "url": "https://github.com/cyclofinance/cyclo.site/issues/234",
@@ -9471,30 +9297,6 @@
       "title": "Wallet Connect Error",
       "prs": [],
       "createdAtMs": 1753248590000
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 2021,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2021",
-      "title": "Improve page load time",
-      "prs": [],
-      "createdAtMs": 1753376197000
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 2022,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2022",
-      "title": "Improve token selection UI/UX",
-      "prs": [],
-      "createdAtMs": 1753376242000
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 2023,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2023",
-      "title": "Fix deposit/withdraw buttons",
-      "prs": [],
-      "createdAtMs": 1753376304000
     },
     {
       "repo": "rainlanguage/raindex.deploy",
@@ -9543,14 +9345,6 @@
       "title": "Re-deploy orderbook v5 and related infra across all networks",
       "prs": [],
       "createdAtMs": 1753701138000
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 2049,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/2049",
-      "title": "Track Schwab fill prices",
-      "prs": [],
-      "createdAtMs": 1754050222000
     },
     {
       "repo": "rainlanguage/raindex.deploy",
