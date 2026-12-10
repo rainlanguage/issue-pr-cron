@@ -1402,3 +1402,5 @@
 {"ts":"2026-12-09T16:19:35Z","observedAt":"2026-12-09T19:32:45Z","kind":"pr","repo":"S01-Issuer/st0x.deploy","number":701}
 {"ts":"2026-12-09T16:19:32Z","observedAt":"2026-12-09T19:32:45Z","kind":"pr","repo":"S01-Issuer/st0x.deploy","number":705}
 {"ts":"2026-12-09T20:26:56Z","observedAt":"2026-12-09T22:33:01Z","kind":"pr","repo":"rainlanguage/rain.deploy","number":461}
+{"ts":"2026-12-10T04:50:20Z","observedAt":"2026-12-10T05:31:34Z","kind":"pr","repo":"rainlanguage/rain.factory.deploy","number":113}
+{"ts":"2026-12-10T04:59:37Z","observedAt":"2026-12-10T05:31:34Z","kind":"pr","repo":"rainlanguage/rain.vats","number":386}

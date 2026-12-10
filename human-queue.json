@@ -637,20 +637,8 @@
         ]
       },
       "un-vetted": {
-        "count": 74,
+        "count": 72,
         "prs": [
-          {
-            "repo": "rainlanguage/rain.vats",
-            "number": 386,
-            "url": "https://github.com/rainlanguage/rain.vats/pull/386",
-            "title": "Bump rain-deploy 0.1.57, rain-factory 0.2.34"
-          },
-          {
-            "repo": "rainlanguage/rain.factory.deploy",
-            "number": 113,
-            "url": "https://github.com/rainlanguage/rain.factory.deploy/pull/113",
-            "title": "Bump rain-deploy 0.1.57, rain-factory 0.2.34; release 0.2.23"
-          },
           {
             "repo": "rainlanguage/rainix",
             "number": 471,
@@ -1782,6 +1770,18 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "rainlanguage/rain.vats",
+      "number": 387,
+      "url": "https://github.com/rainlanguage/rain.vats/issues/387",
+      "title": "Mutation: rain-deploy 0.1.57 / rain-factory 0.2.34 / rain-factory-deploy 0.2.23 bump"
+    },
+    {
+      "repo": "rainlanguage/rain.factory.deploy",
+      "number": 114,
+      "url": "https://github.com/rainlanguage/rain.factory.deploy/issues/114",
+      "title": "Mutation: release 0.2.23 (rain-deploy 0.1.57 / rain-factory 0.2.34 bump)"
+    },
     {
       "repo": "rainlanguage/rain.factory",
       "number": 328,
@@ -6479,7 +6479,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 74,
+    "unvetted": 72,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6490,18 +6490,18 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 168,
+    "totalProducerPrs": 166,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 778,
+    "uncoveredIssues": 780,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 911
+    "openIssues": 913
   },
   "ages": {
     "openIssues": {
-      "meanDays": 312.6,
-      "medianDays": 157.6,
-      "oldestDays": 1059.4
+      "meanDays": 312.0,
+      "medianDays": 156.9,
+      "oldestDays": 1059.5
     }
   },
   "issueWorklist": [
@@ -14027,6 +14027,22 @@
       "title": "Mutation: per-network dependencies (#327)",
       "prs": [],
       "createdAtMs": 1796853818000
+    },
+    {
+      "repo": "rainlanguage/rain.factory.deploy",
+      "number": 114,
+      "url": "https://github.com/rainlanguage/rain.factory.deploy/issues/114",
+      "title": "Mutation: release 0.2.23 (rain-deploy 0.1.57 / rain-factory 0.2.34 bump)",
+      "prs": [],
+      "createdAtMs": 1796878238000
+    },
+    {
+      "repo": "rainlanguage/rain.vats",
+      "number": 387,
+      "url": "https://github.com/rainlanguage/rain.vats/issues/387",
+      "title": "Mutation: rain-deploy 0.1.57 / rain-factory 0.2.34 / rain-factory-deploy 0.2.23 bump",
+      "prs": [],
+      "createdAtMs": 1796878784000
     }
   ]
 }
