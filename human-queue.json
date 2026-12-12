@@ -637,20 +637,8 @@
         ]
       },
       "un-vetted": {
-        "count": 78,
+        "count": 76,
         "prs": [
-          {
-            "repo": "rainlanguage/rainix",
-            "number": 472,
-            "url": "https://github.com/rainlanguage/rainix/pull/472",
-            "title": "frozen-snapshots: canonical DEPENDENCIES (exempt + flag NETWORK_DEPENDENCIES)"
-          },
-          {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 467,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/467",
-            "title": "One canonical dependency format: DEPENDENCIES as NetworkDependency[]"
-          },
           {
             "repo": "S01-Issuer/st0x.deploy",
             "number": 715,
@@ -6575,7 +6563,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 78,
+    "unvetted": 76,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6586,17 +6574,17 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 172,
+    "totalProducerPrs": 170,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 790,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 925
+    "openIssues": 924
   },
   "ages": {
     "openIssues": {
-      "meanDays": 316.0,
-      "medianDays": 160.4,
+      "meanDays": 316.4,
+      "medianDays": 160.6,
       "oldestDays": 1062.0
     }
   },
@@ -7757,16 +7745,6 @@
         "https://github.com/rainlanguage/rain-org-health/pull/273"
       ],
       "createdAtMs": 1796229613000
-    },
-    {
-      "repo": "rainlanguage/rain.deploy",
-      "number": 466,
-      "url": "https://github.com/rainlanguage/rain.deploy/issues/466",
-      "title": "NETWORK_DEPENDENCIES repeats each dependency's runtime code per network",
-      "prs": [
-        "https://github.com/rainlanguage/rain.deploy/pull/467"
-      ],
-      "createdAtMs": 1797078289000
     },
     {
       "repo": "rainlanguage/dotrain",
