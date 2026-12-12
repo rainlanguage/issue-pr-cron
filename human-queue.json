@@ -637,8 +637,32 @@
         ]
       },
       "un-vetted": {
-        "count": 72,
+        "count": 76,
         "prs": [
+          {
+            "repo": "S01-Issuer/st0x.deploy",
+            "number": 715,
+            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/715",
+            "title": "Token RBAC owner check expects the chain's governance timelock"
+          },
+          {
+            "repo": "S01-Issuer/st0x.deploy",
+            "number": 714,
+            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/714",
+            "title": "Beacon checks expect the chain's governance timelock"
+          },
+          {
+            "repo": "S01-Issuer/st0x.deploy",
+            "number": 713,
+            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/713",
+            "title": "Remove corrupt 0.1.33 proxy records; emit Released libs only for recorded names"
+          },
+          {
+            "repo": "S01-Issuer/st0x.deploy",
+            "number": 712,
+            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/712",
+            "title": "Bump rain-deploy 0.1.57, rain-factory 0.2.34, rain-vats 0.2.37"
+          },
           {
             "repo": "rainlanguage/rainix",
             "number": 471,
@@ -6533,7 +6557,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 72,
+    "unvetted": 76,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6544,7 +6568,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 166,
+    "totalProducerPrs": 170,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 789,
     "designPresentable": 4,
@@ -6555,7 +6579,7 @@
     "openIssues": {
       "meanDays": 316.3,
       "medianDays": 160.2,
-      "oldestDays": 1061.5
+      "oldestDays": 1061.6
     }
   },
   "issueWorklist": [
