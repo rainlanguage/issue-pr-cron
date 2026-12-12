@@ -1795,6 +1795,12 @@
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
     {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 465,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/465",
+      "title": "dependencyClosure memory grows with suites × networks × dependencies"
+    },
+    {
       "repo": "rainlanguage/rain.vats",
       "number": 387,
       "url": "https://github.com/rainlanguage/rain.vats/issues/387",
@@ -6570,14 +6576,14 @@
     "leaks": 0,
     "totalProducerPrs": 170,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 789,
+    "uncoveredIssues": 790,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 923
+    "openIssues": 924
   },
   "ages": {
     "openIssues": {
-      "meanDays": 316.5,
+      "meanDays": 316.2,
       "medianDays": 160.3,
       "oldestDays": 1061.7
     }
@@ -14203,6 +14209,14 @@
       "title": "Mutation: rain-deploy 0.1.57 / rain-factory 0.2.34 / rain-factory-deploy 0.2.23 bump",
       "prs": [],
       "createdAtMs": 1796878784000
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 465,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/465",
+      "title": "dependencyClosure memory grows with suites × networks × dependencies",
+      "prs": [],
+      "createdAtMs": 1797073424000
     }
   ]
 }
