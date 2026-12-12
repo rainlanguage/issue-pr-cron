@@ -637,13 +637,19 @@
         ]
       },
       "un-vetted": {
-        "count": 77,
+        "count": 78,
         "prs": [
+          {
+            "repo": "rainlanguage/rainix",
+            "number": 472,
+            "url": "https://github.com/rainlanguage/rainix/pull/472",
+            "title": "frozen-snapshots: canonical DEPENDENCIES (exempt + flag NETWORK_DEPENDENCIES)"
+          },
           {
             "repo": "rainlanguage/rain.deploy",
             "number": 467,
             "url": "https://github.com/rainlanguage/rain.deploy/pull/467",
-            "title": "Store each network dependency once with its networks"
+            "title": "One canonical dependency format: DEPENDENCIES as NetworkDependency[]"
           },
           {
             "repo": "S01-Issuer/st0x.deploy",
@@ -6569,7 +6575,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 77,
+    "unvetted": 78,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6580,7 +6586,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 171,
+    "totalProducerPrs": 172,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 790,
     "designPresentable": 4,
@@ -6589,7 +6595,7 @@
   },
   "ages": {
     "openIssues": {
-      "meanDays": 315.9,
+      "meanDays": 316.0,
       "medianDays": 160.3,
       "oldestDays": 1061.9
     }
