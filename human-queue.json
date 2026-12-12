@@ -637,7 +637,7 @@
         ]
       },
       "un-vetted": {
-        "count": 76,
+        "count": 75,
         "prs": [
           {
             "repo": "S01-Issuer/st0x.deploy",
@@ -656,12 +656,6 @@
             "number": 713,
             "url": "https://github.com/S01-Issuer/st0x.deploy/pull/713",
             "title": "Remove corrupt 0.1.33 proxy records; emit Released libs only for recorded names"
-          },
-          {
-            "repo": "S01-Issuer/st0x.deploy",
-            "number": 712,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/712",
-            "title": "Bump rain-deploy 0.1.57, rain-factory 0.2.34, rain-vats 0.2.37"
           },
           {
             "repo": "rainlanguage/rainix",
@@ -6563,7 +6557,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 76,
+    "unvetted": 75,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6574,7 +6568,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 170,
+    "totalProducerPrs": 169,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 790,
     "designPresentable": 4,
@@ -6583,9 +6577,9 @@
   },
   "ages": {
     "openIssues": {
-      "meanDays": 316.5,
-      "medianDays": 160.6,
-      "oldestDays": 1062.1
+      "meanDays": 316.6,
+      "medianDays": 160.7,
+      "oldestDays": 1062.2
     }
   },
   "issueWorklist": [
