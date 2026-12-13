@@ -637,8 +637,20 @@
         ]
       },
       "un-vetted": {
-        "count": 75,
+        "count": 77,
         "prs": [
+          {
+            "repo": "rainlanguage/rain.factory",
+            "number": 330,
+            "url": "https://github.com/rainlanguage/rain.factory/pull/330",
+            "title": "Registry beacon proxy: per-network step data; local step serves the declared implementation"
+          },
+          {
+            "repo": "rainlanguage/rain.deploy",
+            "number": 470,
+            "url": "https://github.com/rainlanguage/rain.deploy/pull/470",
+            "title": "Declaration checks: hold a dependency to its own networks"
+          },
           {
             "repo": "S01-Issuer/st0x.deploy",
             "number": 715,
@@ -6557,7 +6569,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 75,
+    "unvetted": 77,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6568,7 +6580,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 169,
+    "totalProducerPrs": 171,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 790,
     "designPresentable": 4,
