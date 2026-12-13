@@ -655,7 +655,7 @@
             "repo": "S01-Issuer/st0x.deploy",
             "number": 713,
             "url": "https://github.com/S01-Issuer/st0x.deploy/pull/713",
-            "title": "Remove corrupt 0.1.33 proxy records; emit Released libs only for recorded names"
+            "title": "Delete corrupt 0.1.33; cut a complete 0.1.34 with per-chain live-beacon proxy records"
           },
           {
             "repo": "rainlanguage/rainix",
@@ -6577,9 +6577,9 @@
   },
   "ages": {
     "openIssues": {
-      "meanDays": 316.7,
-      "medianDays": 160.8,
-      "oldestDays": 1062.3
+      "meanDays": 316.8,
+      "medianDays": 160.9,
+      "oldestDays": 1062.4
     }
   },
   "issueWorklist": [
