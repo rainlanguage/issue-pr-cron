@@ -637,13 +637,25 @@
         ]
       },
       "un-vetted": {
-        "count": 76,
+        "count": 78,
         "prs": [
           {
             "repo": "rainlanguage/rain.factory",
-            "number": 330,
-            "url": "https://github.com/rainlanguage/rain.factory/pull/330",
-            "title": "Registry beacon proxy: per-network step data; local step serves the declared implementation"
+            "number": 332,
+            "url": "https://github.com/rainlanguage/rain.factory/pull/332",
+            "title": "Report references for every requested chain in one call"
+          },
+          {
+            "repo": "rainlanguage/rain.deploy",
+            "number": 475,
+            "url": "https://github.com/rainlanguage/rain.deploy/pull/475",
+            "title": "Compute references once per suite and look them up in a sorted deployment set"
+          },
+          {
+            "repo": "rainlanguage/rain.factory.deploy",
+            "number": 117,
+            "url": "https://github.com/rainlanguage/rain.factory.deploy/pull/117",
+            "title": "Bump rain-deploy to 0.1.59 and rain-factory to 0.2.36; release 0.2.26"
           },
           {
             "repo": "S01-Issuer/st0x.deploy",
@@ -1794,12 +1806,6 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
-    {
-      "repo": "rainlanguage/rain.deploy",
-      "number": 473,
-      "url": "https://github.com/rainlanguage/rain.deploy/issues/473",
-      "title": "Zoltu references rescans the creation code once per network"
-    },
     {
       "repo": "rainlanguage/rain.deploy",
       "number": 472,
@@ -6587,7 +6593,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 76,
+    "unvetted": 78,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6598,9 +6604,9 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 170,
+    "totalProducerPrs": 172,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 794,
+    "uncoveredIssues": 793,
     "designPresentable": 4,
     "designNoQuestion": 0,
     "openIssues": 928
@@ -6609,7 +6615,7 @@
     "openIssues": {
       "meanDays": 315.9,
       "medianDays": 161.2,
-      "oldestDays": 1062.8
+      "oldestDays": 1062.9
     }
   },
   "issueWorklist": [
@@ -7769,6 +7775,17 @@
         "https://github.com/rainlanguage/rain-org-health/pull/273"
       ],
       "createdAtMs": 1796229613000
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 473,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/473",
+      "title": "Zoltu references rescans the creation code once per network",
+      "prs": [
+        "https://github.com/rainlanguage/rain.deploy/pull/475",
+        "https://github.com/rainlanguage/rain.factory/pull/332"
+      ],
+      "createdAtMs": 1797155360000
     },
     {
       "repo": "rainlanguage/dotrain",
@@ -14265,14 +14282,6 @@
       "title": "Embedded-dependency check skips networks a suite does not record yet",
       "prs": [],
       "createdAtMs": 1797155357000
-    },
-    {
-      "repo": "rainlanguage/rain.deploy",
-      "number": 473,
-      "url": "https://github.com/rainlanguage/rain.deploy/issues/473",
-      "title": "Zoltu references rescans the creation code once per network",
-      "prs": [],
-      "createdAtMs": 1797155360000
     }
   ]
 }
