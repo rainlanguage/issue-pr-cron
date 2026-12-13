@@ -637,19 +637,13 @@
         ]
       },
       "un-vetted": {
-        "count": 77,
+        "count": 76,
         "prs": [
           {
             "repo": "rainlanguage/rain.factory",
             "number": 330,
             "url": "https://github.com/rainlanguage/rain.factory/pull/330",
             "title": "Registry beacon proxy: per-network step data; local step serves the declared implementation"
-          },
-          {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 470,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/470",
-            "title": "Declaration checks: hold a dependency to its own networks"
           },
           {
             "repo": "S01-Issuer/st0x.deploy",
@@ -1800,6 +1794,30 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 473,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/473",
+      "title": "Zoltu references rescans the creation code once per network"
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 472,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/472",
+      "title": "Embedded-dependency check skips networks a suite does not record yet"
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 471,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/471",
+      "title": "Nothing ties a mechanism's references to its deploy step data"
+    },
+    {
+      "repo": "rainlanguage/rain.factory",
+      "number": 331,
+      "url": "https://github.com/rainlanguage/rain.factory/issues/331",
+      "title": "Clone references read init data only as whole 32-byte words"
+    },
     {
       "repo": "rainlanguage/rain.deploy",
       "number": 465,
@@ -6569,7 +6587,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 77,
+    "unvetted": 76,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6580,17 +6598,17 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 171,
+    "totalProducerPrs": 170,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 790,
+    "uncoveredIssues": 794,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 924
+    "openIssues": 928
   },
   "ages": {
     "openIssues": {
-      "meanDays": 317.1,
-      "medianDays": 161.2,
+      "meanDays": 315.7,
+      "medianDays": 161.0,
       "oldestDays": 1062.7
     }
   },
@@ -14223,6 +14241,38 @@
       "title": "dependencyClosure memory grows with suites × networks × dependencies",
       "prs": [],
       "createdAtMs": 1797073424000
+    },
+    {
+      "repo": "rainlanguage/rain.factory",
+      "number": 331,
+      "url": "https://github.com/rainlanguage/rain.factory/issues/331",
+      "title": "Clone references read init data only as whole 32-byte words",
+      "prs": [],
+      "createdAtMs": 1797155352000
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 471,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/471",
+      "title": "Nothing ties a mechanism's references to its deploy step data",
+      "prs": [],
+      "createdAtMs": 1797155355000
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 472,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/472",
+      "title": "Embedded-dependency check skips networks a suite does not record yet",
+      "prs": [],
+      "createdAtMs": 1797155357000
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 473,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/473",
+      "title": "Zoltu references rescans the creation code once per network",
+      "prs": [],
+      "createdAtMs": 1797155360000
     }
   ]
 }
