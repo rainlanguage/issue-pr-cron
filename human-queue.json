@@ -637,8 +637,14 @@
         ]
       },
       "un-vetted": {
-        "count": 78,
+        "count": 79,
         "prs": [
+          {
+            "repo": "rainlanguage/rain.deploy",
+            "number": 476,
+            "url": "https://github.com/rainlanguage/rain.deploy/pull/476",
+            "title": "Lazy suite bytes: declaration carries code by reference"
+          },
           {
             "repo": "rainlanguage/rain.factory",
             "number": 332,
@@ -6593,7 +6599,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 78,
+    "unvetted": 79,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6604,7 +6610,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 172,
+    "totalProducerPrs": 173,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 793,
     "designPresentable": 4,
@@ -6615,7 +6621,7 @@
     "openIssues": {
       "meanDays": 316.2,
       "medianDays": 161.5,
-      "oldestDays": 1063.1
+      "oldestDays": 1063.2
     }
   },
   "issueWorklist": [
