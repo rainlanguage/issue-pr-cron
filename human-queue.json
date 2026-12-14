@@ -637,14 +637,8 @@
         ]
       },
       "un-vetted": {
-        "count": 78,
+        "count": 77,
         "prs": [
-          {
-            "repo": "rainlanguage/rain.factory",
-            "number": 333,
-            "url": "https://github.com/rainlanguage/rain.factory/pull/333",
-            "title": "Port to rain-deploy 0.1.60"
-          },
           {
             "repo": "rainlanguage/rain.factory",
             "number": 332,
@@ -1806,6 +1800,12 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "rainlanguage/rain.factory",
+      "number": 334,
+      "url": "https://github.com/rainlanguage/rain.factory/issues/334",
+      "title": "Mutation: rain-deploy 0.1.60 port (#333)"
+    },
     {
       "repo": "rainlanguage/rain.deploy",
       "number": 478,
@@ -6599,7 +6599,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 78,
+    "unvetted": 77,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6610,16 +6610,16 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 172,
+    "totalProducerPrs": 171,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 794,
+    "uncoveredIssues": 795,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 928
+    "openIssues": 929
   },
   "ages": {
     "openIssues": {
-      "meanDays": 316.6,
+      "meanDays": 316.3,
       "medianDays": 161.9,
       "oldestDays": 1063.6
     }
@@ -14285,6 +14285,14 @@
       "title": "Mutation: lazy suite bytes and index lookups (#476)",
       "prs": [],
       "createdAtMs": 1797227122000
+    },
+    {
+      "repo": "rainlanguage/rain.factory",
+      "number": 334,
+      "url": "https://github.com/rainlanguage/rain.factory/issues/334",
+      "title": "Mutation: rain-deploy 0.1.60 port (#333)",
+      "prs": [],
+      "createdAtMs": 1797234434000
     }
   ]
 }
