@@ -637,8 +637,14 @@
         ]
       },
       "un-vetted": {
-        "count": 75,
+        "count": 76,
         "prs": [
+          {
+            "repo": "rainlanguage/rain.deploy",
+            "number": 479,
+            "url": "https://github.com/rainlanguage/rain.deploy/pull/479",
+            "title": "Writers free their memory, read the record once and build text without accumulating concat"
+          },
           {
             "repo": "S01-Issuer/st0x.deploy",
             "number": 715,
@@ -1788,6 +1794,12 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "rainlanguage/rain.string",
+      "number": 143,
+      "url": "https://github.com/rainlanguage/rain.string/issues/143",
+      "title": "Mutation: LibStringList"
+    },
     {
       "repo": "rainlanguage/rain.factory",
       "number": 334,
@@ -6587,7 +6599,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 75,
+    "unvetted": 76,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6598,18 +6610,18 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 169,
+    "totalProducerPrs": 170,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 795,
+    "uncoveredIssues": 796,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 929
+    "openIssues": 930
   },
   "ages": {
     "openIssues": {
-      "meanDays": 316.6,
-      "medianDays": 162.1,
-      "oldestDays": 1063.9
+      "meanDays": 316.5,
+      "medianDays": 162.4,
+      "oldestDays": 1064.1
     }
   },
   "issueWorklist": [
@@ -14281,6 +14293,14 @@
       "title": "Mutation: rain-deploy 0.1.60 port (#333)",
       "prs": [],
       "createdAtMs": 1797234434000
+    },
+    {
+      "repo": "rainlanguage/rain.string",
+      "number": 143,
+      "url": "https://github.com/rainlanguage/rain.string/issues/143",
+      "title": "Mutation: LibStringList",
+      "prs": [],
+      "createdAtMs": 1797275480000
     }
   ]
 }
