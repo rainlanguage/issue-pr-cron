@@ -6620,7 +6620,7 @@
   "ages": {
     "openIssues": {
       "meanDays": 316.4,
-      "medianDays": 161.9,
+      "medianDays": 162.0,
       "oldestDays": 1063.7
     }
   },
