@@ -640,10 +640,10 @@
         "count": 78,
         "prs": [
           {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 476,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/476",
-            "title": "Lazy suite bytes: declaration carries code by reference"
+            "repo": "rainlanguage/rain.factory",
+            "number": 333,
+            "url": "https://github.com/rainlanguage/rain.factory/pull/333",
+            "title": "Port to rain-deploy 0.1.60"
           },
           {
             "repo": "rainlanguage/rain.factory",
@@ -1806,6 +1806,12 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 478,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/478",
+      "title": "Mutation: lazy suite bytes and index lookups (#476)"
+    },
     {
       "repo": "rainlanguage/rain.deploy",
       "number": 472,
@@ -6606,14 +6612,14 @@
     "leaks": 0,
     "totalProducerPrs": 172,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 793,
+    "uncoveredIssues": 794,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 927
+    "openIssues": 928
   },
   "ages": {
     "openIssues": {
-      "meanDays": 316.9,
+      "meanDays": 316.6,
       "medianDays": 161.9,
       "oldestDays": 1063.5
     }
@@ -14271,6 +14277,14 @@
       "title": "Embedded-dependency check skips networks a suite does not record yet",
       "prs": [],
       "createdAtMs": 1797155357000
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 478,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/478",
+      "title": "Mutation: lazy suite bytes and index lookups (#476)",
+      "prs": [],
+      "createdAtMs": 1797227122000
     }
   ]
 }
