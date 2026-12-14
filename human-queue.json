@@ -637,19 +637,13 @@
         ]
       },
       "un-vetted": {
-        "count": 77,
+        "count": 76,
         "prs": [
-          {
-            "repo": "rainlanguage/rain.factory",
-            "number": 332,
-            "url": "https://github.com/rainlanguage/rain.factory/pull/332",
-            "title": "Report references for every requested chain in one call"
-          },
           {
             "repo": "rainlanguage/rain.factory.deploy",
             "number": 117,
             "url": "https://github.com/rainlanguage/rain.factory.deploy/pull/117",
-            "title": "Bump rain-deploy to 0.1.59 and rain-factory to 0.2.36; release 0.2.26"
+            "title": "Bump rain-deploy to 0.1.60 and rain-factory to 0.2.37; release 0.2.26"
           },
           {
             "repo": "S01-Issuer/st0x.deploy",
@@ -6599,7 +6593,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 77,
+    "unvetted": 76,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6610,7 +6604,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 171,
+    "totalProducerPrs": 170,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 795,
     "designPresentable": 4,
