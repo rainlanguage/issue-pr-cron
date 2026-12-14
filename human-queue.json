@@ -637,7 +637,7 @@
         ]
       },
       "un-vetted": {
-        "count": 79,
+        "count": 78,
         "prs": [
           {
             "repo": "rainlanguage/rain.deploy",
@@ -650,12 +650,6 @@
             "number": 332,
             "url": "https://github.com/rainlanguage/rain.factory/pull/332",
             "title": "Report references for every requested chain in one call"
-          },
-          {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 475,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/475",
-            "title": "Compute references once per suite and look them up in a sorted deployment set"
           },
           {
             "repo": "rainlanguage/rain.factory.deploy",
@@ -6599,7 +6593,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 79,
+    "unvetted": 78,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6610,18 +6604,18 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 173,
+    "totalProducerPrs": 172,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 793,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 928
+    "openIssues": 927
   },
   "ages": {
     "openIssues": {
-      "meanDays": 316.5,
-      "medianDays": 161.7,
-      "oldestDays": 1063.4
+      "meanDays": 316.8,
+      "medianDays": 161.9,
+      "oldestDays": 1063.5
     }
   },
   "issueWorklist": [
@@ -7781,17 +7775,6 @@
         "https://github.com/rainlanguage/rain-org-health/pull/273"
       ],
       "createdAtMs": 1796229613000
-    },
-    {
-      "repo": "rainlanguage/rain.deploy",
-      "number": 473,
-      "url": "https://github.com/rainlanguage/rain.deploy/issues/473",
-      "title": "Zoltu references rescans the creation code once per network",
-      "prs": [
-        "https://github.com/rainlanguage/rain.deploy/pull/475",
-        "https://github.com/rainlanguage/rain.factory/pull/332"
-      ],
-      "createdAtMs": 1797155360000
     },
     {
       "repo": "rainlanguage/dotrain",

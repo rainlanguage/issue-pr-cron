@@ -1409,3 +1409,4 @@
 {"ts":"2026-12-12T20:34:12Z","observedAt":"2026-12-12T21:31:28Z","kind":"pr","repo":"S01-Issuer/st0x.deploy","number":712}
 {"ts":"2026-12-13T09:58:57Z","observedAt":"2026-12-13T10:32:55Z","kind":"pr","repo":"rainlanguage/rain.deploy","number":470}
 {"ts":"2026-12-13T13:42:05Z","observedAt":"2026-12-13T14:31:18Z","kind":"pr","repo":"rainlanguage/rain.factory","number":330}
+{"ts":"2026-12-14T04:03:23Z","observedAt":"2026-12-14T04:31:15Z","kind":"pr","repo":"rainlanguage/rain.deploy","number":475}
