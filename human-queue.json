@@ -637,14 +637,8 @@
         ]
       },
       "un-vetted": {
-        "count": 76,
+        "count": 75,
         "prs": [
-          {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 479,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/479",
-            "title": "Writers free their memory, read the record once and build text without accumulating concat"
-          },
           {
             "repo": "S01-Issuer/st0x.deploy",
             "number": 715,
@@ -1794,6 +1788,12 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 480,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/480",
+      "title": "Mutation pass: writer memory reclaim and StringList builders (#479)"
+    },
     {
       "repo": "rainlanguage/rain.string",
       "number": 143,
@@ -6599,7 +6599,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 76,
+    "unvetted": 75,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6610,18 +6610,18 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 170,
+    "totalProducerPrs": 169,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 796,
+    "uncoveredIssues": 797,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 930
+    "openIssues": 931
   },
   "ages": {
     "openIssues": {
-      "meanDays": 316.8,
+      "meanDays": 316.5,
       "medianDays": 162.7,
-      "oldestDays": 1064.4
+      "oldestDays": 1064.5
     }
   },
   "issueWorklist": [
@@ -14301,6 +14301,14 @@
       "title": "Mutation: LibStringList",
       "prs": [],
       "createdAtMs": 1797275480000
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 480,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/480",
+      "title": "Mutation pass: writer memory reclaim and StringList builders (#479)",
+      "prs": [],
+      "createdAtMs": 1797306252000
     }
   ]
 }
