@@ -640,10 +640,10 @@
         "count": 76,
         "prs": [
           {
-            "repo": "rainlanguage/rain.factory",
-            "number": 336,
-            "url": "https://github.com/rainlanguage/rain.factory/pull/336",
-            "title": "Place a clone suite's dependency closure once for a snapshot loop"
+            "repo": "rainlanguage/rain.factory.deploy",
+            "number": 119,
+            "url": "https://github.com/rainlanguage/rain.factory.deploy/pull/119",
+            "title": "Bump rain-factory to 0.2.39; release 0.2.28"
           },
           {
             "repo": "S01-Issuer/st0x.deploy",
@@ -1794,6 +1794,12 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "rainlanguage/rain.factory",
+      "number": 337,
+      "url": "https://github.com/rainlanguage/rain.factory/issues/337",
+      "title": "Mutation: placeDependencyClosures (#336)"
+    },
     {
       "repo": "rainlanguage/rain.deploy",
       "number": 480,
@@ -6618,16 +6624,16 @@
     "leaks": 0,
     "totalProducerPrs": 170,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 797,
+    "uncoveredIssues": 798,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 931
+    "openIssues": 932
   },
   "ages": {
     "openIssues": {
-      "meanDays": 316.8,
-      "medianDays": 163.0,
-      "oldestDays": 1064.7
+      "meanDays": 316.5,
+      "medianDays": 162.6,
+      "oldestDays": 1064.8
     }
   },
   "issueWorklist": [
@@ -14315,6 +14321,14 @@
       "title": "Mutation pass: writer memory reclaim and StringList builders (#479)",
       "prs": [],
       "createdAtMs": 1797306252000
+    },
+    {
+      "repo": "rainlanguage/rain.factory",
+      "number": 337,
+      "url": "https://github.com/rainlanguage/rain.factory/issues/337",
+      "title": "Mutation: placeDependencyClosures (#336)",
+      "prs": [],
+      "createdAtMs": 1797337033000
     }
   ]
 }
