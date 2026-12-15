@@ -640,10 +640,10 @@
         "count": 76,
         "prs": [
           {
-            "repo": "rainlanguage/rain.factory.deploy",
-            "number": 119,
-            "url": "https://github.com/rainlanguage/rain.factory.deploy/pull/119",
-            "title": "Bump rain-factory to 0.2.39; release 0.2.28"
+            "repo": "rainlanguage/rain.math.float.deploy",
+            "number": 70,
+            "url": "https://github.com/rainlanguage/rain.math.float.deploy/pull/70",
+            "title": "Move to rain-deploy 0.1.61, rain-math-float 0.3.14 and rain-string 0.3.12"
           },
           {
             "repo": "S01-Issuer/st0x.deploy",
@@ -1794,6 +1794,30 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "rainlanguage/rain.math.float",
+      "number": 745,
+      "url": "https://github.com/rainlanguage/rain.math.float/issues/745",
+      "title": "Mutation: rain-string 0.3.12 bump (#744)"
+    },
+    {
+      "repo": "rainlanguage/rain.intorastring",
+      "number": 39,
+      "url": "https://github.com/rainlanguage/rain.intorastring/issues/39",
+      "title": "Mutation: rain-string 0.3.12 bump (#38)"
+    },
+    {
+      "repo": "rainlanguage/rain.vats",
+      "number": 392,
+      "url": "https://github.com/rainlanguage/rain.vats/issues/392",
+      "title": "Mutation: rain-factory 0.2.39 / rain-factory-deploy 0.2.28 bump (#391)"
+    },
+    {
+      "repo": "rainlanguage/rain.factory.deploy",
+      "number": 120,
+      "url": "https://github.com/rainlanguage/rain.factory.deploy/issues/120",
+      "title": "Mutation: release 0.2.28 (#119)"
+    },
     {
       "repo": "rainlanguage/rain.factory",
       "number": 337,
@@ -6624,15 +6648,15 @@
     "leaks": 0,
     "totalProducerPrs": 170,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 798,
+    "uncoveredIssues": 802,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 932
+    "openIssues": 936
   },
   "ages": {
     "openIssues": {
-      "meanDays": 316.5,
-      "medianDays": 162.6,
+      "meanDays": 315.2,
+      "medianDays": 162.2,
       "oldestDays": 1064.8
     }
   },
@@ -14329,6 +14353,38 @@
       "title": "Mutation: placeDependencyClosures (#336)",
       "prs": [],
       "createdAtMs": 1797337033000
+    },
+    {
+      "repo": "rainlanguage/rain.factory.deploy",
+      "number": 120,
+      "url": "https://github.com/rainlanguage/rain.factory.deploy/issues/120",
+      "title": "Mutation: release 0.2.28 (#119)",
+      "prs": [],
+      "createdAtMs": 1797338000000
+    },
+    {
+      "repo": "rainlanguage/rain.vats",
+      "number": 392,
+      "url": "https://github.com/rainlanguage/rain.vats/issues/392",
+      "title": "Mutation: rain-factory 0.2.39 / rain-factory-deploy 0.2.28 bump (#391)",
+      "prs": [],
+      "createdAtMs": 1797338413000
+    },
+    {
+      "repo": "rainlanguage/rain.intorastring",
+      "number": 39,
+      "url": "https://github.com/rainlanguage/rain.intorastring/issues/39",
+      "title": "Mutation: rain-string 0.3.12 bump (#38)",
+      "prs": [],
+      "createdAtMs": 1797339306000
+    },
+    {
+      "repo": "rainlanguage/rain.math.float",
+      "number": 745,
+      "url": "https://github.com/rainlanguage/rain.math.float/issues/745",
+      "title": "Mutation: rain-string 0.3.12 bump (#744)",
+      "prs": [],
+      "createdAtMs": 1797339400000
     }
   ]
 }
