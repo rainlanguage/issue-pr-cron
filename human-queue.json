@@ -637,8 +637,14 @@
         ]
       },
       "un-vetted": {
-        "count": 75,
+        "count": 76,
         "prs": [
+          {
+            "repo": "rainlanguage/rain.factory",
+            "number": 336,
+            "url": "https://github.com/rainlanguage/rain.factory/pull/336",
+            "title": "Place a clone suite's dependency closure once for a snapshot loop"
+          },
           {
             "repo": "S01-Issuer/st0x.deploy",
             "number": 715,
@@ -6599,7 +6605,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 75,
+    "unvetted": 76,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6610,7 +6616,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 169,
+    "totalProducerPrs": 170,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 797,
     "designPresentable": 4,
