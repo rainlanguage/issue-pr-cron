@@ -641,9 +641,9 @@
         "prs": [
           {
             "repo": "rainlanguage/rain.math.float.deploy",
-            "number": 70,
-            "url": "https://github.com/rainlanguage/rain.math.float.deploy/pull/70",
-            "title": "Move to rain-deploy 0.1.61, rain-math-float 0.3.14 and rain-string 0.3.12"
+            "number": 72,
+            "url": "https://github.com/rainlanguage/rain.math.float.deploy/pull/72",
+            "title": "Release 0.1.14"
           },
           {
             "repo": "S01-Issuer/st0x.deploy",
@@ -1794,6 +1794,12 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "rainlanguage/rain.math.float.deploy",
+      "number": 71,
+      "url": "https://github.com/rainlanguage/rain.math.float.deploy/issues/71",
+      "title": "Mutation: rain-deploy 0.1.61 port (#70)"
+    },
     {
       "repo": "rainlanguage/rain.math.float",
       "number": 745,
@@ -6648,16 +6654,16 @@
     "leaks": 0,
     "totalProducerPrs": 170,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 802,
+    "uncoveredIssues": 803,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 936
+    "openIssues": 937
   },
   "ages": {
     "openIssues": {
-      "meanDays": 315.6,
-      "medianDays": 162.7,
-      "oldestDays": 1065.3
+      "meanDays": 315.4,
+      "medianDays": 162.8,
+      "oldestDays": 1065.5
     }
   },
   "issueWorklist": [
@@ -14385,6 +14391,14 @@
       "title": "Mutation: rain-string 0.3.12 bump (#744)",
       "prs": [],
       "createdAtMs": 1797339400000
+    },
+    {
+      "repo": "rainlanguage/rain.math.float.deploy",
+      "number": 71,
+      "url": "https://github.com/rainlanguage/rain.math.float.deploy/issues/71",
+      "title": "Mutation: rain-deploy 0.1.61 port (#70)",
+      "prs": [],
+      "createdAtMs": 1797390982000
     }
   ]
 }
