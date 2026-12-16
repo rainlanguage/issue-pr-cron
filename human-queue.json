@@ -637,8 +637,14 @@
         ]
       },
       "un-vetted": {
-        "count": 75,
+        "count": 76,
         "prs": [
+          {
+            "repo": "rainlanguage/rainlang",
+            "number": 647,
+            "url": "https://github.com/rainlanguage/rainlang/pull/647",
+            "title": "Bump rain-string 0.3.12, rain-math-float 0.3.14, rain-deploy 0.1.61, rain-math-float-deploy 0.1.14"
+          },
           {
             "repo": "S01-Issuer/st0x.deploy",
             "number": 715,
@@ -6635,7 +6641,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 75,
+    "unvetted": 76,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6646,7 +6652,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 169,
+    "totalProducerPrs": 170,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 803,
     "designPresentable": 4,
@@ -6655,9 +6661,9 @@
   },
   "ages": {
     "openIssues": {
-      "meanDays": 315.6,
+      "meanDays": 315.7,
       "medianDays": 163.0,
-      "oldestDays": 1065.6
+      "oldestDays": 1065.7
     }
   },
   "issueWorklist": [
