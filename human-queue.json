@@ -637,14 +637,8 @@
         ]
       },
       "un-vetted": {
-        "count": 76,
+        "count": 75,
         "prs": [
-          {
-            "repo": "rainlanguage/rain.math.float.deploy",
-            "number": 72,
-            "url": "https://github.com/rainlanguage/rain.math.float.deploy/pull/72",
-            "title": "Release 0.1.14"
-          },
           {
             "repo": "S01-Issuer/st0x.deploy",
             "number": 715,
@@ -6641,7 +6635,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 76,
+    "unvetted": 75,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6652,7 +6646,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 170,
+    "totalProducerPrs": 169,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 803,
     "designPresentable": 4,
@@ -6661,8 +6655,8 @@
   },
   "ages": {
     "openIssues": {
-      "meanDays": 315.4,
-      "medianDays": 162.8,
+      "meanDays": 315.5,
+      "medianDays": 162.9,
       "oldestDays": 1065.5
     }
   },
