@@ -637,8 +637,20 @@
         ]
       },
       "un-vetted": {
-        "count": 75,
+        "count": 77,
         "prs": [
+          {
+            "repo": "rainlanguage/rain-org-health",
+            "number": 274,
+            "url": "https://github.com/rainlanguage/rain-org-health/pull/274",
+            "title": "roh-scan: check st0x beaconBindings against live ConfigRegistry"
+          },
+          {
+            "repo": "S01-Issuer/st0x.deploy",
+            "number": 720,
+            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/720",
+            "title": "Emit expected ConfigRegistry beacon bindings per chain"
+          },
           {
             "repo": "S01-Issuer/st0x.deploy",
             "number": 715,
@@ -6647,7 +6659,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 75,
+    "unvetted": 77,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6658,7 +6670,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 169,
+    "totalProducerPrs": 171,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 805,
     "designPresentable": 4,
@@ -6669,7 +6681,7 @@
     "openIssues": {
       "meanDays": 315.4,
       "medianDays": 163.4,
-      "oldestDays": 1066.0
+      "oldestDays": 1066.1
     }
   },
   "issueWorklist": [
