@@ -1418,3 +1418,4 @@
 {"ts":"2026-12-15T12:32:32Z","observedAt":"2026-12-15T13:31:59Z","kind":"pr","repo":"rainlanguage/rain.factory.deploy","number":119}
 {"ts":"2026-12-16T03:15:54Z","observedAt":"2026-12-16T04:32:03Z","kind":"pr","repo":"rainlanguage/rain.math.float.deploy","number":70}
 {"ts":"2026-12-16T04:31:55Z","observedAt":"2026-12-16T05:32:13Z","kind":"pr","repo":"rainlanguage/rain.math.float.deploy","number":72}
+{"ts":"2026-12-16T10:34:50Z","observedAt":"2026-12-16T11:32:31Z","kind":"pr","repo":"rainlanguage/rainlang","number":647}
