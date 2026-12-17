@@ -637,8 +637,14 @@
         ]
       },
       "un-vetted": {
-        "count": 77,
+        "count": 76,
         "prs": [
+          {
+            "repo": "S01-Issuer/st0x.deploy",
+            "number": 727,
+            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/727",
+            "title": "Exclude the subgraph's .latest.json from the Soldeer package"
+          },
           {
             "repo": "rainlanguage/rainix",
             "number": 473,
@@ -646,22 +652,10 @@
             "title": "safe-queue: read the Safe Queue Service, cross-check the Transaction Service, add <rpc> <safe> <out>"
           },
           {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 482,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/482",
-            "title": "SafeBundleScript: bundle() returns the preflighted bundle"
-          },
-          {
             "repo": "rainlanguage/rain-org-health",
             "number": 274,
             "url": "https://github.com/rainlanguage/rain-org-health/pull/274",
             "title": "roh-scan: check st0x beaconBindings against live ConfigRegistry"
-          },
-          {
-            "repo": "S01-Issuer/st0x.deploy",
-            "number": 720,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/720",
-            "title": "Emit expected ConfigRegistry beacon bindings per chain"
           },
           {
             "repo": "S01-Issuer/st0x.deploy",
@@ -1800,6 +1794,18 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 726,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/726",
+      "title": "Mutation: #720 beacon bindings in expected-state"
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 483,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/483",
+      "title": "Mutation: #482 SafeBundleScript.bundle()"
+    },
     {
       "repo": "S01-Issuer/st0x.deploy",
       "number": 725,
@@ -6677,7 +6683,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 77,
+    "unvetted": 76,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6688,17 +6694,17 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 171,
+    "totalProducerPrs": 170,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 808,
+    "uncoveredIssues": 810,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 941
+    "openIssues": 943
   },
   "ages": {
     "openIssues": {
-      "meanDays": 315.2,
-      "medianDays": 164.0,
+      "meanDays": 314.6,
+      "medianDays": 163.0,
       "oldestDays": 1066.7
     }
   },
@@ -14465,6 +14471,22 @@
       "title": "Mutation: #544 mint weighting",
       "prs": [],
       "createdAtMs": 1797497709000
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 483,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/483",
+      "title": "Mutation: #482 SafeBundleScript.bundle()",
+      "prs": [],
+      "createdAtMs": 1797500533000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 726,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/726",
+      "title": "Mutation: #720 beacon bindings in expected-state",
+      "prs": [],
+      "createdAtMs": 1797501066000
     }
   ]
 }
