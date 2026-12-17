@@ -637,7 +637,7 @@
         ]
       },
       "un-vetted": {
-        "count": 73,
+        "count": 72,
         "prs": [
           {
             "repo": "S01-Issuer/st0x.deploy",
@@ -668,12 +668,6 @@
             "number": 456,
             "url": "https://github.com/rainlanguage/rain.deploy/pull/456",
             "title": "More resource kinds: clone init, Safe policy, two-step owner, enumerable role set"
-          },
-          {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 455,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/455",
-            "title": "W2: declared-state Safe bundle writer + fork simulation"
           },
           {
             "repo": "rainlanguage/rain-org-health",
@@ -1776,6 +1770,12 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 485,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/485",
+      "title": "Mutation pass: #455 declared-state Safe bundle"
+    },
     {
       "repo": "rainlanguage/rainix",
       "number": 474,
@@ -6677,7 +6677,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 73,
+    "unvetted": 72,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6688,17 +6688,17 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 167,
+    "totalProducerPrs": 166,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 812,
+    "uncoveredIssues": 813,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 945
+    "openIssues": 946
   },
   "ages": {
     "openIssues": {
-      "meanDays": 314.2,
-      "medianDays": 163.1,
+      "meanDays": 313.9,
+      "medianDays": 163.0,
       "oldestDays": 1067.0
     }
   },
@@ -14497,6 +14497,14 @@
       "title": "Mutation pass: safe-queue Queue Service reader (#473)",
       "prs": [],
       "createdAtMs": 1797520632000
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 485,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/485",
+      "title": "Mutation pass: #455 declared-state Safe bundle",
+      "prs": [],
+      "createdAtMs": 1797526104000
     }
   ]
 }
