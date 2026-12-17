@@ -637,14 +637,8 @@
         ]
       },
       "un-vetted": {
-        "count": 74,
+        "count": 73,
         "prs": [
-          {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 484,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/484",
-            "title": "Release 0.1.62"
-          },
           {
             "repo": "S01-Issuer/st0x.deploy",
             "number": 715,
@@ -6683,7 +6677,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 74,
+    "unvetted": 73,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6694,7 +6688,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 168,
+    "totalProducerPrs": 167,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 812,
     "designPresentable": 4,
@@ -6703,9 +6697,9 @@
   },
   "ages": {
     "openIssues": {
-      "meanDays": 314.1,
+      "meanDays": 314.2,
       "medianDays": 163.1,
-      "oldestDays": 1066.9
+      "oldestDays": 1067.0
     }
   },
   "issueWorklist": [
