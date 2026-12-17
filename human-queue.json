@@ -643,7 +643,7 @@
             "repo": "S01-Issuer/st0x.deploy",
             "number": 727,
             "url": "https://github.com/S01-Issuer/st0x.deploy/pull/727",
-            "title": "Exclude the subgraph's .latest.json from the Soldeer package"
+            "title": "Exclude the subgraph's .latest.json from the Soldeer package; cut 0.1.36"
           },
           {
             "repo": "rainlanguage/rainix",
@@ -6705,7 +6705,7 @@
     "openIssues": {
       "meanDays": 314.3,
       "medianDays": 163.0,
-      "oldestDays": 1066.7
+      "oldestDays": 1066.8
     }
   },
   "issueWorklist": [
