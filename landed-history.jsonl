@@ -1423,3 +1423,4 @@
 {"ts":"2026-12-17T08:55:00Z","observedAt":"2026-12-17T09:32:57Z","kind":"pr","repo":"S01-Issuer/st0x.deploy","number":544}
 {"ts":"2026-12-17T09:50:58Z","observedAt":"2026-12-17T10:32:56Z","kind":"pr","repo":"S01-Issuer/st0x.deploy","number":720}
 {"ts":"2026-12-17T09:42:04Z","observedAt":"2026-12-17T10:32:56Z","kind":"pr","repo":"rainlanguage/rain.deploy","number":482}
+{"ts":"2026-12-17T11:30:19Z","observedAt":"2026-12-17T11:32:10Z","kind":"pr","repo":"rainlanguage/rain-org-health","number":274}

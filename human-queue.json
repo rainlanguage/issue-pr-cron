@@ -637,7 +637,7 @@
         ]
       },
       "un-vetted": {
-        "count": 76,
+        "count": 75,
         "prs": [
           {
             "repo": "S01-Issuer/st0x.deploy",
@@ -650,12 +650,6 @@
             "number": 473,
             "url": "https://github.com/rainlanguage/rainix/pull/473",
             "title": "safe-queue: read the Safe Queue Service, cross-check the Transaction Service, add <rpc> <safe> <out>"
-          },
-          {
-            "repo": "rainlanguage/rain-org-health",
-            "number": 274,
-            "url": "https://github.com/rainlanguage/rain-org-health/pull/274",
-            "title": "roh-scan: check st0x beaconBindings against live ConfigRegistry"
           },
           {
             "repo": "S01-Issuer/st0x.deploy",
@@ -1794,6 +1788,12 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "rainlanguage/rain-org-health",
+      "number": 275,
+      "url": "https://github.com/rainlanguage/rain-org-health/issues/275",
+      "title": "Mutation: #274 beacon binding checks"
+    },
     {
       "repo": "S01-Issuer/st0x.deploy",
       "number": 726,
@@ -6683,7 +6683,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 76,
+    "unvetted": 75,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6694,16 +6694,16 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 170,
+    "totalProducerPrs": 169,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 810,
+    "uncoveredIssues": 811,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 943
+    "openIssues": 944
   },
   "ages": {
     "openIssues": {
-      "meanDays": 314.6,
+      "meanDays": 314.3,
       "medianDays": 163.0,
       "oldestDays": 1066.7
     }
@@ -14487,6 +14487,14 @@
       "title": "Mutation: #720 beacon bindings in expected-state",
       "prs": [],
       "createdAtMs": 1797501066000
+    },
+    {
+      "repo": "rainlanguage/rain-org-health",
+      "number": 275,
+      "url": "https://github.com/rainlanguage/rain-org-health/issues/275",
+      "title": "Mutation: #274 beacon binding checks",
+      "prs": [],
+      "createdAtMs": 1797507027000
     }
   ]
 }
