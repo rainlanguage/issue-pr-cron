@@ -1796,6 +1796,12 @@
   "uncoveredIssues": [
     {
       "repo": "S01-Issuer/st0x.deploy",
+      "number": 724,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/724",
+      "title": "Mutation: #723 mutability fixes"
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
       "number": 722,
       "url": "https://github.com/S01-Issuer/st0x.deploy/issues/722",
       "title": "Mutation pass: #713 (0.1.34 cut)"
@@ -6672,15 +6678,15 @@
     "leaks": 0,
     "totalProducerPrs": 170,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 806,
+    "uncoveredIssues": 807,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 940
+    "openIssues": 941
   },
   "ages": {
     "openIssues": {
-      "meanDays": 315.6,
-      "medianDays": 163.9,
+      "meanDays": 315.3,
+      "medianDays": 164.0,
       "oldestDays": 1066.6
     }
   },
@@ -14441,6 +14447,14 @@
       "title": "Mutation pass: #713 (0.1.34 cut)",
       "prs": [],
       "createdAtMs": 1797485347000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 724,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/724",
+      "title": "Mutation: #723 mutability fixes",
+      "prs": [],
+      "createdAtMs": 1797495268000
     }
   ]
 }
