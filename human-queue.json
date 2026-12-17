@@ -637,19 +637,13 @@
         ]
       },
       "un-vetted": {
-        "count": 75,
+        "count": 74,
         "prs": [
           {
-            "repo": "S01-Issuer/st0x.deploy",
-            "number": 727,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/727",
-            "title": "Exclude the subgraph's .latest.json from the Soldeer package; cut 0.1.36"
-          },
-          {
-            "repo": "rainlanguage/rainix",
-            "number": 473,
-            "url": "https://github.com/rainlanguage/rainix/pull/473",
-            "title": "safe-queue: read the Safe Queue Service, cross-check the Transaction Service, add <rpc> <safe> <out>"
+            "repo": "rainlanguage/rain.deploy",
+            "number": 484,
+            "url": "https://github.com/rainlanguage/rain.deploy/pull/484",
+            "title": "Release 0.1.62"
           },
           {
             "repo": "S01-Issuer/st0x.deploy",
@@ -1788,6 +1782,12 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "rainlanguage/rainix",
+      "number": 474,
+      "url": "https://github.com/rainlanguage/rainix/issues/474",
+      "title": "Mutation pass: safe-queue Queue Service reader (#473)"
+    },
     {
       "repo": "rainlanguage/rain-org-health",
       "number": 275,
@@ -6683,7 +6683,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 75,
+    "unvetted": 74,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6694,18 +6694,18 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 169,
+    "totalProducerPrs": 168,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 811,
+    "uncoveredIssues": 812,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 944
+    "openIssues": 945
   },
   "ages": {
     "openIssues": {
-      "meanDays": 314.3,
-      "medianDays": 163.0,
-      "oldestDays": 1066.8
+      "meanDays": 314.1,
+      "medianDays": 163.1,
+      "oldestDays": 1066.9
     }
   },
   "issueWorklist": [
@@ -14495,6 +14495,14 @@
       "title": "Mutation: #274 beacon binding checks",
       "prs": [],
       "createdAtMs": 1797507027000
+    },
+    {
+      "repo": "rainlanguage/rainix",
+      "number": 474,
+      "url": "https://github.com/rainlanguage/rainix/issues/474",
+      "title": "Mutation pass: safe-queue Queue Service reader (#473)",
+      "prs": [],
+      "createdAtMs": 1797520632000
     }
   ]
 }
