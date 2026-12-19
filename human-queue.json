@@ -1771,6 +1771,12 @@
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
     {
+      "repo": "rainlanguage/rain.solver",
+      "number": 529,
+      "url": "https://github.com/rainlanguage/rain.solver/issues/529",
+      "title": "Flashblocks mode subscribes to retired newFlashblocks / pendingLogs on Base post-Denim"
+    },
+    {
       "repo": "rainlanguage/rain.deploy",
       "number": 485,
       "url": "https://github.com/rainlanguage/rain.deploy/issues/485",
@@ -6690,15 +6696,15 @@
     "leaks": 0,
     "totalProducerPrs": 166,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 813,
+    "uncoveredIssues": 814,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 946
+    "openIssues": 947
   },
   "ages": {
     "openIssues": {
-      "meanDays": 315.8,
-      "medianDays": 165.0,
+      "meanDays": 315.6,
+      "medianDays": 164.9,
       "oldestDays": 1069.0
     }
   },
@@ -14505,6 +14511,14 @@
       "title": "Mutation pass: #455 declared-state Safe bundle",
       "prs": [],
       "createdAtMs": 1797526104000
+    },
+    {
+      "repo": "rainlanguage/rain.solver",
+      "number": 529,
+      "url": "https://github.com/rainlanguage/rain.solver/issues/529",
+      "title": "Flashblocks mode subscribes to retired newFlashblocks / pendingLogs on Base post-Denim",
+      "prs": [],
+      "createdAtMs": 1797698178000
     }
   ]
 }
