@@ -637,8 +637,14 @@
         ]
       },
       "un-vetted": {
-        "count": 72,
+        "count": 73,
         "prs": [
+          {
+            "repo": "rainlanguage/rain.factory",
+            "number": 338,
+            "url": "https://github.com/rainlanguage/rain.factory/pull/338",
+            "title": "Bump rain-deploy to 0.1.62"
+          },
           {
             "repo": "S01-Issuer/st0x.deploy",
             "number": 715,
@@ -6683,7 +6689,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 72,
+    "unvetted": 73,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6694,7 +6700,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 166,
+    "totalProducerPrs": 167,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 814,
     "designPresentable": 4,
