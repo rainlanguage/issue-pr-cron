@@ -637,14 +637,8 @@
         ]
       },
       "un-vetted": {
-        "count": 71,
+        "count": 70,
         "prs": [
-          {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 488,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/488",
-            "title": "Name call phases by what the call does"
-          },
           {
             "repo": "S01-Issuer/st0x.deploy",
             "number": 715,
@@ -1764,6 +1758,18 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 489,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/489",
+      "title": "Mutation pass: edge-ordered planned calls (#488)"
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 733,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/733",
+      "title": "Mutation pass: 0G pending tokens (#730)"
+    },
     {
       "repo": "S01-Issuer/st0x.deploy",
       "number": 732,
@@ -6707,7 +6713,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 71,
+    "unvetted": 70,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6718,18 +6724,18 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 165,
+    "totalProducerPrs": 164,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 819,
+    "uncoveredIssues": 821,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 952
+    "openIssues": 954
   },
   "ages": {
     "openIssues": {
-      "meanDays": 314.7,
-      "medianDays": 165.4,
-      "oldestDays": 1069.8
+      "meanDays": 314.1,
+      "medianDays": 165.2,
+      "oldestDays": 1069.9
     }
   },
   "issueWorklist": [
@@ -14583,6 +14589,22 @@
       "title": "Mutation pass: author pending bundles from bundle() (#731)",
       "prs": [],
       "createdAtMs": 1797764154000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 733,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/733",
+      "title": "Mutation pass: 0G pending tokens (#730)",
+      "prs": [],
+      "createdAtMs": 1797776922000
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 489,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/489",
+      "title": "Mutation pass: edge-ordered planned calls (#488)",
+      "prs": [],
+      "createdAtMs": 1797776988000
     }
   ]
 }
