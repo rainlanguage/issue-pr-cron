@@ -640,10 +640,10 @@
         "count": 72,
         "prs": [
           {
-            "repo": "rainlanguage/rain.factory.deploy",
-            "number": 121,
-            "url": "https://github.com/rainlanguage/rain.factory.deploy/pull/121",
-            "title": "Bump rain-deploy 0.1.62, rain-factory 0.2.40"
+            "repo": "rainlanguage/rain.vats",
+            "number": 393,
+            "url": "https://github.com/rainlanguage/rain.vats/pull/393",
+            "title": "Bump rain-deploy 0.1.62, rain-factory 0.2.40, rain-factory-deploy 0.2.29"
           },
           {
             "repo": "S01-Issuer/st0x.deploy",
@@ -1770,6 +1770,12 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "rainlanguage/rain.factory.deploy",
+      "number": 122,
+      "url": "https://github.com/rainlanguage/rain.factory.deploy/issues/122",
+      "title": "Mutation pass after rain-deploy 0.1.62 / rain-factory 0.2.40 bump (#121)"
+    },
     {
       "repo": "rainlanguage/rain.deploy",
       "number": 486,
@@ -6702,16 +6708,16 @@
     "leaks": 0,
     "totalProducerPrs": 166,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 815,
+    "uncoveredIssues": 816,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 948
+    "openIssues": 949
   },
   "ages": {
     "openIssues": {
-      "meanDays": 315.6,
-      "medianDays": 165.2,
-      "oldestDays": 1069.3
+      "meanDays": 315.3,
+      "medianDays": 165.3,
+      "oldestDays": 1069.4
     }
   },
   "issueWorklist": [
@@ -14533,6 +14539,14 @@
       "title": "Mutation pass: declared-state resource kinds and storage-read observations (#456)",
       "prs": [],
       "createdAtMs": 1797723194000
+    },
+    {
+      "repo": "rainlanguage/rain.factory.deploy",
+      "number": 122,
+      "url": "https://github.com/rainlanguage/rain.factory.deploy/issues/122",
+      "title": "Mutation pass after rain-deploy 0.1.62 / rain-factory 0.2.40 bump (#121)",
+      "prs": [],
+      "createdAtMs": 1797730961000
     }
   ]
 }
