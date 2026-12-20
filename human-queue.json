@@ -637,14 +637,8 @@
         ]
       },
       "un-vetted": {
-        "count": 72,
+        "count": 70,
         "prs": [
-          {
-            "repo": "S01-Issuer/st0x.deploy",
-            "number": 731,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/731",
-            "title": "Bump rain-deploy 0.1.62 and author pending bundles from bundle()"
-          },
           {
             "repo": "S01-Issuer/st0x.deploy",
             "number": 715,
@@ -662,12 +656,6 @@
             "number": 471,
             "url": "https://github.com/rainlanguage/rainix/pull/471",
             "title": "Restore the Foundry build cache on exact key hit only"
-          },
-          {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 458,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/458",
-            "title": "Declared-state bundles: timelock kind and scheduled batches"
           },
           {
             "repo": "rainlanguage/rain-org-health",
@@ -1770,6 +1758,18 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 732,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/732",
+      "title": "Mutation pass: author pending bundles from bundle() (#731)"
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 487,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/487",
+      "title": "Mutation pass: timelock bundle (#458)"
+    },
     {
       "repo": "rainlanguage/rain.vats",
       "number": 394,
@@ -6701,7 +6701,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 72,
+    "unvetted": 70,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6712,17 +6712,17 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 166,
+    "totalProducerPrs": 164,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 817,
+    "uncoveredIssues": 819,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 950
+    "openIssues": 952
   },
   "ages": {
     "openIssues": {
-      "meanDays": 315.3,
-      "medianDays": 165.5,
+      "meanDays": 314.6,
+      "medianDays": 165.3,
       "oldestDays": 1069.7
     }
   },
@@ -14561,6 +14561,22 @@
       "title": "Mutation pass after rain-deploy 0.1.62 / rain-factory 0.2.40 bump (#393)",
       "prs": [],
       "createdAtMs": 1797735784000
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 487,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/487",
+      "title": "Mutation pass: timelock bundle (#458)",
+      "prs": [],
+      "createdAtMs": 1797762991000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 732,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/732",
+      "title": "Mutation pass: author pending bundles from bundle() (#731)",
+      "prs": [],
+      "createdAtMs": 1797764154000
     }
   ]
 }
