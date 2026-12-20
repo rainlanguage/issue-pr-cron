@@ -637,13 +637,13 @@
         ]
       },
       "un-vetted": {
-        "count": 73,
+        "count": 72,
         "prs": [
           {
-            "repo": "rainlanguage/rain.factory",
-            "number": 338,
-            "url": "https://github.com/rainlanguage/rain.factory/pull/338",
-            "title": "Bump rain-deploy to 0.1.62"
+            "repo": "rainlanguage/rain.factory.deploy",
+            "number": 121,
+            "url": "https://github.com/rainlanguage/rain.factory.deploy/pull/121",
+            "title": "Bump rain-deploy 0.1.62, rain-factory 0.2.40"
           },
           {
             "repo": "S01-Issuer/st0x.deploy",
@@ -668,12 +668,6 @@
             "number": 458,
             "url": "https://github.com/rainlanguage/rain.deploy/pull/458",
             "title": "Declared-state bundles: timelock kind and scheduled batches"
-          },
-          {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 456,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/456",
-            "title": "More resource kinds: clone init, Safe policy, two-step owner, enumerable role set"
           },
           {
             "repo": "rainlanguage/rain-org-health",
@@ -1776,6 +1770,12 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 486,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/486",
+      "title": "Mutation pass: declared-state resource kinds and storage-read observations (#456)"
+    },
     {
       "repo": "rainlanguage/rain.solver",
       "number": 529,
@@ -6689,7 +6689,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 73,
+    "unvetted": 72,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6700,18 +6700,18 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 167,
+    "totalProducerPrs": 166,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 814,
+    "uncoveredIssues": 815,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 947
+    "openIssues": 948
   },
   "ages": {
     "openIssues": {
-      "meanDays": 315.8,
-      "medianDays": 165.1,
-      "oldestDays": 1069.2
+      "meanDays": 315.5,
+      "medianDays": 165.2,
+      "oldestDays": 1069.3
     }
   },
   "issueWorklist": [
@@ -14525,6 +14525,14 @@
       "title": "Flashblocks mode subscribes to retired newFlashblocks / pendingLogs on Base post-Denim",
       "prs": [],
       "createdAtMs": 1797698178000
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 486,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/486",
+      "title": "Mutation pass: declared-state resource kinds and storage-read observations (#456)",
+      "prs": [],
+      "createdAtMs": 1797723194000
     }
   ]
 }
