@@ -637,13 +637,31 @@
         ]
       },
       "un-vetted": {
-        "count": 69,
+        "count": 71,
         "prs": [
           {
-            "repo": "S01-Issuer/st0x.deploy",
-            "number": 715,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/715",
-            "title": "Token RBAC owner check expects the chain's governance timelock"
+            "repo": "rainlanguage/rain.deploy",
+            "number": 493,
+            "url": "https://github.com/rainlanguage/rain.deploy/pull/493",
+            "title": "Absence expectations: subgraph-backed sets (role sets)"
+          },
+          {
+            "repo": "rainlanguage/rain.deploy",
+            "number": 492,
+            "url": "https://github.com/rainlanguage/rain.deploy/pull/492",
+            "title": "Declare safety rules in the declared-state envelope"
+          },
+          {
+            "repo": "rainlanguage/rain.deploy",
+            "number": 491,
+            "url": "https://github.com/rainlanguage/rain.deploy/pull/491",
+            "title": "Declared state: one-line consumer binding and generic converges test"
+          },
+          {
+            "repo": "rainlanguage/rain.deploy",
+            "number": 490,
+            "url": "https://github.com/rainlanguage/rain.deploy/pull/490",
+            "title": "Release 0.1.63"
           },
           {
             "repo": "rainlanguage/rainix",
@@ -674,12 +692,6 @@
             "number": 267,
             "url": "https://github.com/rainlanguage/rain-org-health/pull/267",
             "title": "Warn when root has not approved the Safe or timelock in the registries"
-          },
-          {
-            "repo": "S01-Issuer/st0x.deploy",
-            "number": 656,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/656",
-            "title": "Resolve token and orchestrator beacon names to each chain's live beacons"
           },
           {
             "repo": "rainlanguage/rain-org-health",
@@ -1752,6 +1764,12 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 735,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/735",
+      "title": "Mutation: per-chain timelock in Deploy token RBAC owner check (#715)"
+    },
     {
       "repo": "S01-Issuer/st0x.deploy",
       "number": 734,
@@ -6713,7 +6731,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 69,
+    "unvetted": 71,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6724,18 +6742,18 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 163,
+    "totalProducerPrs": 165,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 822,
+    "uncoveredIssues": 823,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 955
+    "openIssues": 956
   },
   "ages": {
     "openIssues": {
-      "meanDays": 314.3,
+      "meanDays": 314.0,
       "medianDays": 165.8,
-      "oldestDays": 1070.4
+      "oldestDays": 1070.5
     }
   },
   "issueWorklist": [
@@ -14613,6 +14631,14 @@
       "title": "Mutation: per-chain timelock in Deploy beacon owner and timelock checks (#714)",
       "prs": [],
       "createdAtMs": 1797822986000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 735,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/735",
+      "title": "Mutation: per-chain timelock in Deploy token RBAC owner check (#715)",
+      "prs": [],
+      "createdAtMs": 1797827034000
     }
   ]
 }
