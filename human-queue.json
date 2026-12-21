@@ -640,6 +640,12 @@
         "count": 76,
         "prs": [
           {
+            "repo": "rainlanguage/rain-org-health",
+            "number": 276,
+            "url": "https://github.com/rainlanguage/rain-org-health/pull/276",
+            "title": "Read the generator's expected-state JSON (declared state)"
+          },
+          {
             "repo": "S01-Issuer/st0x.deploy",
             "number": 736,
             "url": "https://github.com/S01-Issuer/st0x.deploy/pull/736",
@@ -674,12 +680,6 @@
             "number": 493,
             "url": "https://github.com/rainlanguage/rain.deploy/pull/493",
             "title": "Absence expectations: subgraph-backed sets (role sets)"
-          },
-          {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 491,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/491",
-            "title": "Declared state: one per-chain binding shared by the plan and bundle scripts"
           },
           {
             "repo": "rainlanguage/rain.deploy",
@@ -1794,6 +1794,12 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 497,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/497",
+      "title": "Mutation pass: per-chain declaration binding shared by plan and bundle scripts (#491)"
+    },
     {
       "repo": "rainlanguage/rain.vats",
       "number": 396,
@@ -6780,15 +6786,15 @@
     "leaks": 0,
     "totalProducerPrs": 170,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 824,
+    "uncoveredIssues": 825,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 957
+    "openIssues": 958
   },
   "ages": {
     "openIssues": {
-      "meanDays": 314.5,
-      "medianDays": 166.6,
+      "meanDays": 314.2,
+      "medianDays": 166.0,
       "oldestDays": 1071.2
     }
   },
@@ -14683,6 +14689,14 @@
       "title": "Confiscator contract: governance on confiscation instead of a bare role holder",
       "prs": [],
       "createdAtMs": 1797854075000
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 497,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/497",
+      "title": "Mutation pass: per-chain declaration binding shared by plan and bundle scripts (#491)",
+      "prs": [],
+      "createdAtMs": 1797895602000
     }
   ]
 }
