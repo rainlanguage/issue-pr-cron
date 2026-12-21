@@ -637,19 +637,13 @@
         ]
       },
       "un-vetted": {
-        "count": 70,
+        "count": 69,
         "prs": [
           {
             "repo": "S01-Issuer/st0x.deploy",
             "number": 715,
             "url": "https://github.com/S01-Issuer/st0x.deploy/pull/715",
             "title": "Token RBAC owner check expects the chain's governance timelock"
-          },
-          {
-            "repo": "S01-Issuer/st0x.deploy",
-            "number": 714,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/714",
-            "title": "Beacon checks expect the chain's governance timelock"
           },
           {
             "repo": "rainlanguage/rainix",
@@ -1758,6 +1752,12 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 734,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/734",
+      "title": "Mutation: per-chain timelock in Deploy beacon owner and timelock checks (#714)"
+    },
     {
       "repo": "rainlanguage/rain.deploy",
       "number": 489,
@@ -6713,7 +6713,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 70,
+    "unvetted": 69,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6724,17 +6724,17 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 164,
+    "totalProducerPrs": 163,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 821,
+    "uncoveredIssues": 822,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 954
+    "openIssues": 955
   },
   "ages": {
     "openIssues": {
-      "meanDays": 314.6,
-      "medianDays": 165.7,
+      "meanDays": 314.3,
+      "medianDays": 165.8,
       "oldestDays": 1070.4
     }
   },
@@ -14605,6 +14605,14 @@
       "title": "Mutation pass: edge-ordered planned calls (#488)",
       "prs": [],
       "createdAtMs": 1797776988000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 734,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/734",
+      "title": "Mutation: per-chain timelock in Deploy beacon owner and timelock checks (#714)",
+      "prs": [],
+      "createdAtMs": 1797822986000
     }
   ]
 }
