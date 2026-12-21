@@ -677,15 +677,15 @@
           },
           {
             "repo": "rainlanguage/rain.deploy",
-            "number": 492,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/492",
-            "title": "Declare safety rules in the declared-state envelope"
-          },
-          {
-            "repo": "rainlanguage/rain.deploy",
             "number": 491,
             "url": "https://github.com/rainlanguage/rain.deploy/pull/491",
             "title": "Declared state: one-line per-chain consumer binding"
+          },
+          {
+            "repo": "rainlanguage/rain.deploy",
+            "number": 492,
+            "url": "https://github.com/rainlanguage/rain.deploy/pull/492",
+            "title": "Declare safety rules in the declared-state envelope"
           },
           {
             "repo": "rainlanguage/rain.deploy",
@@ -6787,9 +6787,9 @@
   },
   "ages": {
     "openIssues": {
-      "meanDays": 314.1,
-      "medianDays": 166.2,
-      "oldestDays": 1070.9
+      "meanDays": 314.2,
+      "medianDays": 166.3,
+      "oldestDays": 1071.0
     }
   },
   "issueWorklist": [
