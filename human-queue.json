@@ -637,8 +637,14 @@
         ]
       },
       "un-vetted": {
-        "count": 75,
+        "count": 76,
         "prs": [
+          {
+            "repo": "S01-Issuer/st0x.deploy",
+            "number": 736,
+            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/736",
+            "title": "EU authoriser: CONFISCATE_SHARES/RECEIPT held by nobody in the ideal roles"
+          },
           {
             "repo": "rainlanguage/rain.vats",
             "number": 395,
@@ -679,7 +685,7 @@
             "repo": "rainlanguage/rain.deploy",
             "number": 491,
             "url": "https://github.com/rainlanguage/rain.deploy/pull/491",
-            "title": "Declared state: one-line consumer binding and generic converges test"
+            "title": "Declared state: one-line per-chain consumer binding"
           },
           {
             "repo": "rainlanguage/rain.deploy",
@@ -1788,6 +1794,12 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "rainlanguage/rain.vats",
+      "number": 396,
+      "url": "https://github.com/rainlanguage/rain.vats/issues/396",
+      "title": "Confiscator contract: governance on confiscation instead of a bare role holder"
+    },
     {
       "repo": "S01-Issuer/st0x.deploy",
       "number": 735,
@@ -6755,7 +6767,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 75,
+    "unvetted": 76,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6766,18 +6778,18 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 169,
+    "totalProducerPrs": 170,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 823,
+    "uncoveredIssues": 824,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 956
+    "openIssues": 957
   },
   "ages": {
     "openIssues": {
-      "meanDays": 314.3,
-      "medianDays": 166.1,
-      "oldestDays": 1070.7
+      "meanDays": 314.1,
+      "medianDays": 166.2,
+      "oldestDays": 1070.8
     }
   },
   "issueWorklist": [
@@ -14663,6 +14675,14 @@
       "title": "Mutation: per-chain timelock in Deploy token RBAC owner check (#715)",
       "prs": [],
       "createdAtMs": 1797827034000
+    },
+    {
+      "repo": "rainlanguage/rain.vats",
+      "number": 396,
+      "url": "https://github.com/rainlanguage/rain.vats/issues/396",
+      "title": "Confiscator contract: governance on confiscation instead of a bare role holder",
+      "prs": [],
+      "createdAtMs": 1797854075000
     }
   ]
 }
