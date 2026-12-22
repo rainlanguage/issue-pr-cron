@@ -637,7 +637,7 @@
         ]
       },
       "un-vetted": {
-        "count": 79,
+        "count": 78,
         "prs": [
           {
             "repo": "rainlanguage/rain.deploy",
@@ -650,12 +650,6 @@
             "number": 500,
             "url": "https://github.com/rainlanguage/rain.deploy/pull/500",
             "title": "Owner and beacon kinds state who holds the authority, so timelock-owned changes are scheduled"
-          },
-          {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 499,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/499",
-            "title": "Name the registry in the registry binding's expected-state JSON"
           },
           {
             "repo": "rainlanguage/rain.deploy",
@@ -6791,7 +6785,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 79,
+    "unvetted": 78,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6802,7 +6796,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 173,
+    "totalProducerPrs": 172,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 825,
     "designPresentable": 4,
@@ -6811,9 +6805,9 @@
   },
   "ages": {
     "openIssues": {
-      "meanDays": 314.5,
+      "meanDays": 314.6,
       "medianDays": 166.4,
-      "oldestDays": 1071.6
+      "oldestDays": 1071.7
     }
   },
   "issueWorklist": [
