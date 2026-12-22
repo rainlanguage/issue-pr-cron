@@ -6829,9 +6829,9 @@
   },
   "ages": {
     "openIssues": {
-      "meanDays": 314.3,
-      "medianDays": 166.2,
-      "oldestDays": 1072.0
+      "meanDays": 314.4,
+      "medianDays": 166.3,
+      "oldestDays": 1072.1
     }
   },
   "issueWorklist": [
