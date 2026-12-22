@@ -637,8 +637,20 @@
         ]
       },
       "un-vetted": {
-        "count": 77,
+        "count": 79,
         "prs": [
+          {
+            "repo": "rainlanguage/rain.deploy",
+            "number": 501,
+            "url": "https://github.com/rainlanguage/rain.deploy/pull/501",
+            "title": "Refuse to author a pre-state guard where the checker is not deployed"
+          },
+          {
+            "repo": "rainlanguage/rain.deploy",
+            "number": 500,
+            "url": "https://github.com/rainlanguage/rain.deploy/pull/500",
+            "title": "Schedule a call the root Safe cannot make through the declared timelock"
+          },
           {
             "repo": "rainlanguage/rain.deploy",
             "number": 499,
@@ -6779,7 +6791,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 77,
+    "unvetted": 79,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6790,7 +6802,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 171,
+    "totalProducerPrs": 173,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 825,
     "designPresentable": 4,
@@ -6801,7 +6813,7 @@
     "openIssues": {
       "meanDays": 314.3,
       "medianDays": 166.1,
-      "oldestDays": 1071.3
+      "oldestDays": 1071.4
     }
   },
   "issueWorklist": [
