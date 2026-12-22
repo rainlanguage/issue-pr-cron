@@ -637,8 +637,32 @@
         ]
       },
       "un-vetted": {
-        "count": 78,
+        "count": 82,
         "prs": [
+          {
+            "repo": "rainlanguage/rain.deploy",
+            "number": 504,
+            "url": "https://github.com/rainlanguage/rain.deploy/pull/504",
+            "title": "Role changes run as the admin role's holder the root Safe reaches"
+          },
+          {
+            "repo": "rainlanguage/rainix",
+            "number": 475,
+            "url": "https://github.com/rainlanguage/rainix/pull/475",
+            "title": "Subgraph build and deploy install a repo's locked soldeer dependencies"
+          },
+          {
+            "repo": "rainlanguage/rain.deploy",
+            "number": 503,
+            "url": "https://github.com/rainlanguage/rain.deploy/pull/503",
+            "title": "Deploy repos declare the data sources their own subgraph deployment indexes"
+          },
+          {
+            "repo": "rainlanguage/rain.deploy",
+            "number": 502,
+            "url": "https://github.com/rainlanguage/rain.deploy/pull/502",
+            "title": "Engine record lands on the consumer's line under the root authority"
+          },
           {
             "repo": "rainlanguage/rain.deploy",
             "number": 501,
@@ -6785,7 +6809,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 78,
+    "unvetted": 82,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6796,7 +6820,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 172,
+    "totalProducerPrs": 176,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 825,
     "designPresentable": 4,
@@ -6805,8 +6829,8 @@
   },
   "ages": {
     "openIssues": {
-      "meanDays": 314.6,
-      "medianDays": 166.4,
+      "meanDays": 314.7,
+      "medianDays": 166.5,
       "oldestDays": 1071.7
     }
   },
