@@ -637,8 +637,20 @@
         ]
       },
       "un-vetted": {
-        "count": 76,
+        "count": 77,
         "prs": [
+          {
+            "repo": "rainlanguage/rain.deploy",
+            "number": 499,
+            "url": "https://github.com/rainlanguage/rain.deploy/pull/499",
+            "title": "Name the registry in the registry binding's expected-state JSON"
+          },
+          {
+            "repo": "rainlanguage/rain.deploy",
+            "number": 498,
+            "url": "https://github.com/rainlanguage/rain.deploy/pull/498",
+            "title": "Run the deploy repos' safety checks in each resource kind"
+          },
           {
             "repo": "rainlanguage/rain-org-health",
             "number": 276,
@@ -680,12 +692,6 @@
             "number": 493,
             "url": "https://github.com/rainlanguage/rain.deploy/pull/493",
             "title": "Absence expectations: subgraph-backed sets (role sets)"
-          },
-          {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 492,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/492",
-            "title": "Declare safety rules in the declared-state envelope"
           },
           {
             "repo": "rainlanguage/rain.deploy",
@@ -6773,7 +6779,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 76,
+    "unvetted": 77,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6784,7 +6790,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 170,
+    "totalProducerPrs": 171,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 825,
     "designPresentable": 4,
@@ -6793,9 +6799,9 @@
   },
   "ages": {
     "openIssues": {
-      "meanDays": 314.2,
-      "medianDays": 166.0,
-      "oldestDays": 1071.2
+      "meanDays": 314.3,
+      "medianDays": 166.1,
+      "oldestDays": 1071.3
     }
   },
   "issueWorklist": [
