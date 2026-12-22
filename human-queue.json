@@ -667,7 +667,7 @@
             "repo": "rainlanguage/rain.deploy",
             "number": 500,
             "url": "https://github.com/rainlanguage/rain.deploy/pull/500",
-            "title": "Owner and beacon kinds state who holds the authority, so timelock-owned changes are scheduled"
+            "title": "Timelock-owned changes are scheduled, and a plan's timelock and root Safe must be declared"
           },
           {
             "repo": "rainlanguage/rain-org-health",
@@ -6830,7 +6830,7 @@
   "ages": {
     "openIssues": {
       "meanDays": 314.1,
-      "medianDays": 165.9,
+      "medianDays": 166.0,
       "oldestDays": 1071.8
     }
   },
