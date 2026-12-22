@@ -637,7 +637,7 @@
         ]
       },
       "un-vetted": {
-        "count": 82,
+        "count": 80,
         "prs": [
           {
             "repo": "rainlanguage/rain.deploy",
@@ -665,21 +665,9 @@
           },
           {
             "repo": "rainlanguage/rain.deploy",
-            "number": 501,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/501",
-            "title": "Refuse to author a pre-state guard where the checker is not deployed"
-          },
-          {
-            "repo": "rainlanguage/rain.deploy",
             "number": 500,
             "url": "https://github.com/rainlanguage/rain.deploy/pull/500",
             "title": "Owner and beacon kinds state who holds the authority, so timelock-owned changes are scheduled"
-          },
-          {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 498,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/498",
-            "title": "Run the deploy repos' safety checks in each resource kind"
           },
           {
             "repo": "rainlanguage/rain-org-health",
@@ -1830,6 +1818,18 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 506,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/506",
+      "title": "Mutation pass: pre-state guard refused where the checker is not deployed (#501)"
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 505,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/505",
+      "title": "Mutation pass: real safety checks in the resource kinds (#498)"
+    },
     {
       "repo": "rainlanguage/rain.deploy",
       "number": 497,
@@ -6809,7 +6809,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 82,
+    "unvetted": 80,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6820,18 +6820,18 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 176,
+    "totalProducerPrs": 174,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 825,
+    "uncoveredIssues": 827,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 958
+    "openIssues": 960
   },
   "ages": {
     "openIssues": {
-      "meanDays": 314.7,
-      "medianDays": 166.5,
-      "oldestDays": 1071.7
+      "meanDays": 314.1,
+      "medianDays": 165.9,
+      "oldestDays": 1071.8
     }
   },
   "issueWorklist": [
@@ -14733,6 +14733,22 @@
       "title": "Mutation pass: per-chain declaration binding shared by plan and bundle scripts (#491)",
       "prs": [],
       "createdAtMs": 1797895602000
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 505,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/505",
+      "title": "Mutation pass: real safety checks in the resource kinds (#498)",
+      "prs": [],
+      "createdAtMs": 1797940249000
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 506,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/506",
+      "title": "Mutation pass: pre-state guard refused where the checker is not deployed (#501)",
+      "prs": [],
+      "createdAtMs": 1797940738000
     }
   ]
 }
