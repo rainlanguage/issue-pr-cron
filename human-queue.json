@@ -637,7 +637,7 @@
         ]
       },
       "un-vetted": {
-        "count": 76,
+        "count": 75,
         "prs": [
           {
             "repo": "rainlanguage/rain.deploy",
@@ -650,12 +650,6 @@
             "number": 475,
             "url": "https://github.com/rainlanguage/rainix/pull/475",
             "title": "Subgraph build and deploy install a repo's locked soldeer dependencies"
-          },
-          {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 503,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/503",
-            "title": "Subgraph reader: the engine reads the sets a contract cannot list, timelock pending operations included"
           },
           {
             "repo": "rainlanguage/rain.deploy",
@@ -1794,6 +1788,12 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 507,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/507",
+      "title": "Mutation pass: the engine's subgraph reader (#503)"
+    },
     {
       "repo": "rainlanguage/rainix",
       "number": 476,
@@ -6791,7 +6791,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 76,
+    "unvetted": 75,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6802,18 +6802,18 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 170,
+    "totalProducerPrs": 169,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 828,
+    "uncoveredIssues": 829,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 961
+    "openIssues": 962
   },
   "ages": {
     "openIssues": {
-      "meanDays": 314.7,
-      "medianDays": 166.9,
-      "oldestDays": 1072.8
+      "meanDays": 314.5,
+      "medianDays": 166.7,
+      "oldestDays": 1072.9
     }
   },
   "issueWorklist": [
@@ -14739,6 +14739,14 @@
       "title": "Subgraph snapshot task: read only the deployment whose build hash matches the current declaration",
       "prs": [],
       "createdAtMs": 1798027249000
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 507,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/507",
+      "title": "Mutation pass: the engine's subgraph reader (#503)",
+      "prs": [],
+      "createdAtMs": 1798033694000
     }
   ]
 }
