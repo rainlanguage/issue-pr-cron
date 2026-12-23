@@ -637,7 +637,7 @@
         ]
       },
       "un-vetted": {
-        "count": 80,
+        "count": 76,
         "prs": [
           {
             "repo": "rainlanguage/rain.deploy",
@@ -655,7 +655,7 @@
             "repo": "rainlanguage/rain.deploy",
             "number": 503,
             "url": "https://github.com/rainlanguage/rain.deploy/pull/503",
-            "title": "Deploy repos declare the data sources their own subgraph deployment indexes"
+            "title": "Subgraph reader: the engine reads the sets a contract cannot list, timelock pending operations included"
           },
           {
             "repo": "rainlanguage/rain.deploy",
@@ -686,30 +686,6 @@
             "number": 395,
             "url": "https://github.com/rainlanguage/rain.vats/pull/395",
             "title": "Enforce two-step confiscation: confiscatee must be transfer restricted"
-          },
-          {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 496,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/496",
-            "title": "subgraph-snapshot tool writes the engine's absence sets"
-          },
-          {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 495,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/495",
-            "title": "Subgraph indexes the engine's absence sets"
-          },
-          {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 494,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/494",
-            "title": "Timelock kind cancels stray pending operations"
-          },
-          {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 493,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/493",
-            "title": "Absence expectations: subgraph-backed sets (role sets)"
           },
           {
             "repo": "rainlanguage/rain.deploy",
@@ -1818,6 +1794,12 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "rainlanguage/rainix",
+      "number": 476,
+      "url": "https://github.com/rainlanguage/rainix/issues/476",
+      "title": "Subgraph snapshot task: read only the deployment whose build hash matches the current declaration"
+    },
     {
       "repo": "rainlanguage/rain.deploy",
       "number": 506,
@@ -6809,7 +6791,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 80,
+    "unvetted": 76,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6820,18 +6802,18 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 174,
+    "totalProducerPrs": 170,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 827,
+    "uncoveredIssues": 828,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 960
+    "openIssues": 961
   },
   "ages": {
     "openIssues": {
-      "meanDays": 315.0,
+      "meanDays": 314.7,
       "medianDays": 166.9,
-      "oldestDays": 1072.7
+      "oldestDays": 1072.8
     }
   },
   "issueWorklist": [
@@ -14749,6 +14731,14 @@
       "title": "Mutation pass: pre-state guard refused where the checker is not deployed (#501)",
       "prs": [],
       "createdAtMs": 1797940738000
+    },
+    {
+      "repo": "rainlanguage/rainix",
+      "number": 476,
+      "url": "https://github.com/rainlanguage/rainix/issues/476",
+      "title": "Subgraph snapshot task: read only the deployment whose build hash matches the current declaration",
+      "prs": [],
+      "createdAtMs": 1798027249000
     }
   ]
 }
