@@ -637,8 +637,14 @@
         ]
       },
       "un-vetted": {
-        "count": 74,
+        "count": 73,
         "prs": [
+          {
+            "repo": "rainlanguage/rain.vats",
+            "number": 397,
+            "url": "https://github.com/rainlanguage/rain.vats/pull/397",
+            "title": "OwnerFreezable: refuse the zero address as an always-allowed from"
+          },
           {
             "repo": "rainlanguage/rain.deploy",
             "number": 504,
@@ -652,22 +658,10 @@
             "title": "Subgraph build and deploy install a repo's locked soldeer dependencies"
           },
           {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 502,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/502",
-            "title": "Engine record lands on the consumer's line under the root authority"
-          },
-          {
             "repo": "rainlanguage/rain-org-health",
             "number": 276,
             "url": "https://github.com/rainlanguage/rain-org-health/pull/276",
             "title": "Read the generator's expected-state JSON (declared state)"
-          },
-          {
-            "repo": "S01-Issuer/st0x.deploy",
-            "number": 736,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/736",
-            "title": "EU authoriser: CONFISCATE_SHARES/RECEIPT held by nobody in the ideal roles"
           },
           {
             "repo": "rainlanguage/rain.vats",
@@ -1782,6 +1776,18 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 738,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/738",
+      "title": "Mutation pass: EU ideal roles without confiscators (#736)"
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 509,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/509",
+      "title": "Mutation pass: registry record on the root line and batch salt (#502)"
+    },
     {
       "repo": "rainlanguage/rain.deploy",
       "number": 508,
@@ -6791,7 +6797,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 74,
+    "unvetted": 73,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6802,16 +6808,16 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 168,
+    "totalProducerPrs": 167,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 830,
+    "uncoveredIssues": 832,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 963
+    "openIssues": 965
   },
   "ages": {
     "openIssues": {
-      "meanDays": 314.6,
+      "meanDays": 314.0,
       "medianDays": 166.8,
       "oldestDays": 1073.3
     }
@@ -14755,6 +14761,22 @@
       "title": "Mutation pass: timelock-owned calls and declared dependencies (#500)",
       "prs": [],
       "createdAtMs": 1798069638000
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 509,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/509",
+      "title": "Mutation pass: registry record on the root line and batch salt (#502)",
+      "prs": [],
+      "createdAtMs": 1798074019000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 738,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/738",
+      "title": "Mutation pass: EU ideal roles without confiscators (#736)",
+      "prs": [],
+      "createdAtMs": 1798074913000
     }
   ]
 }
