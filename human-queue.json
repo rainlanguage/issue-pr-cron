@@ -637,7 +637,7 @@
         ]
       },
       "un-vetted": {
-        "count": 75,
+        "count": 74,
         "prs": [
           {
             "repo": "rainlanguage/rain.deploy",
@@ -656,12 +656,6 @@
             "number": 502,
             "url": "https://github.com/rainlanguage/rain.deploy/pull/502",
             "title": "Engine record lands on the consumer's line under the root authority"
-          },
-          {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 500,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/500",
-            "title": "Timelock-owned changes are scheduled, and a plan's timelock and root Safe must be declared"
           },
           {
             "repo": "rainlanguage/rain-org-health",
@@ -1788,6 +1782,12 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 508,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/508",
+      "title": "Mutation pass: timelock-owned calls and declared dependencies (#500)"
+    },
     {
       "repo": "rainlanguage/rain.deploy",
       "number": 507,
@@ -6791,7 +6791,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 75,
+    "unvetted": 74,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6802,18 +6802,18 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 169,
+    "totalProducerPrs": 168,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 829,
+    "uncoveredIssues": 830,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 962
+    "openIssues": 963
   },
   "ages": {
     "openIssues": {
-      "meanDays": 314.9,
-      "medianDays": 167.0,
-      "oldestDays": 1073.2
+      "meanDays": 314.6,
+      "medianDays": 166.8,
+      "oldestDays": 1073.3
     }
   },
   "issueWorklist": [
@@ -14747,6 +14747,14 @@
       "title": "Mutation pass: the engine's subgraph reader (#503)",
       "prs": [],
       "createdAtMs": 1798033694000
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 508,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/508",
+      "title": "Mutation pass: timelock-owned calls and declared dependencies (#500)",
+      "prs": [],
+      "createdAtMs": 1798069638000
     }
   ]
 }
