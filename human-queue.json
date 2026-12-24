@@ -637,8 +637,14 @@
         ]
       },
       "un-vetted": {
-        "count": 72,
+        "count": 73,
         "prs": [
+          {
+            "repo": "rainlanguage/rain-org-health",
+            "number": 277,
+            "url": "https://github.com/rainlanguage/rain-org-health/pull/277",
+            "title": "Deployments page reads declared addresses only; the rest is a paged list"
+          },
           {
             "repo": "S01-Issuer/st0x.deploy",
             "number": 740,
@@ -6791,7 +6797,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 72,
+    "unvetted": 73,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6802,7 +6808,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 166,
+    "totalProducerPrs": 167,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 832,
     "designPresentable": 4,
@@ -6813,7 +6819,7 @@
     "openIssues": {
       "meanDays": 314.4,
       "medianDays": 167.2,
-      "oldestDays": 1073.7
+      "oldestDays": 1073.8
     }
   },
   "issueWorklist": [
