@@ -637,8 +637,14 @@
         ]
       },
       "un-vetted": {
-        "count": 71,
+        "count": 72,
         "prs": [
+          {
+            "repo": "S01-Issuer/st0x.deploy",
+            "number": 740,
+            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/740",
+            "title": "Subgraph indexes only deployments st0x sent"
+          },
           {
             "repo": "rainlanguage/rain.deploy",
             "number": 504,
@@ -6785,7 +6791,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 71,
+    "unvetted": 72,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6796,7 +6802,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 165,
+    "totalProducerPrs": 166,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 832,
     "designPresentable": 4,
@@ -6805,8 +6811,8 @@
   },
   "ages": {
     "openIssues": {
-      "meanDays": 314.3,
-      "medianDays": 167.1,
+      "meanDays": 314.4,
+      "medianDays": 167.2,
       "oldestDays": 1073.7
     }
   },
