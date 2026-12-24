@@ -637,14 +637,8 @@
         ]
       },
       "un-vetted": {
-        "count": 73,
+        "count": 71,
         "prs": [
-          {
-            "repo": "rainlanguage/rain.vats",
-            "number": 397,
-            "url": "https://github.com/rainlanguage/rain.vats/pull/397",
-            "title": "OwnerFreezable: refuse the zero address as an always-allowed from"
-          },
           {
             "repo": "rainlanguage/rain.deploy",
             "number": 504,
@@ -662,12 +656,6 @@
             "number": 276,
             "url": "https://github.com/rainlanguage/rain-org-health/pull/276",
             "title": "Read the generator's expected-state JSON (declared state)"
-          },
-          {
-            "repo": "rainlanguage/rain.vats",
-            "number": 395,
-            "url": "https://github.com/rainlanguage/rain.vats/pull/395",
-            "title": "Enforce two-step confiscation: confiscatee must be transfer restricted"
           },
           {
             "repo": "rainlanguage/rain.deploy",
@@ -6797,7 +6785,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 73,
+    "unvetted": 71,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6808,7 +6796,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 167,
+    "totalProducerPrs": 165,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 832,
     "designPresentable": 4,
@@ -6817,9 +6805,9 @@
   },
   "ages": {
     "openIssues": {
-      "meanDays": 314.0,
+      "meanDays": 314.1,
       "medianDays": 166.9,
-      "oldestDays": 1073.4
+      "oldestDays": 1073.5
     }
   },
   "issueWorklist": [
