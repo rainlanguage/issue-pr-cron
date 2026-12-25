@@ -637,20 +637,8 @@
         ]
       },
       "un-vetted": {
-        "count": 73,
+        "count": 71,
         "prs": [
-          {
-            "repo": "rainlanguage/rain-org-health",
-            "number": 277,
-            "url": "https://github.com/rainlanguage/rain-org-health/pull/277",
-            "title": "Deployments page reads declared addresses only; the rest is a paged list"
-          },
-          {
-            "repo": "S01-Issuer/st0x.deploy",
-            "number": 740,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/740",
-            "title": "Subgraph indexes only deployments st0x sent"
-          },
           {
             "repo": "rainlanguage/rain.deploy",
             "number": 504,
@@ -1776,6 +1764,12 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "rainlanguage/rain-org-health",
+      "number": 278,
+      "url": "https://github.com/rainlanguage/rain-org-health/issues/278",
+      "title": "Mutation pass: #277 at 52d7a12f1563a9c288b4a28ea248122cb8eb3d76"
+    },
     {
       "repo": "S01-Issuer/st0x.deploy",
       "number": 738,
@@ -6797,7 +6791,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 73,
+    "unvetted": 71,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6808,18 +6802,18 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 167,
+    "totalProducerPrs": 165,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 832,
+    "uncoveredIssues": 833,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 965
+    "openIssues": 966
   },
   "ages": {
     "openIssues": {
-      "meanDays": 315.3,
+      "meanDays": 315.0,
       "medianDays": 168.1,
-      "oldestDays": 1074.6
+      "oldestDays": 1074.7
     }
   },
   "issueWorklist": [
@@ -14777,6 +14771,14 @@
       "title": "Mutation pass: EU ideal roles without confiscators (#736)",
       "prs": [],
       "createdAtMs": 1798074913000
+    },
+    {
+      "repo": "rainlanguage/rain-org-health",
+      "number": 278,
+      "url": "https://github.com/rainlanguage/rain-org-health/issues/278",
+      "title": "Mutation pass: #277 at 52d7a12f1563a9c288b4a28ea248122cb8eb3d76",
+      "prs": [],
+      "createdAtMs": 1798187886000
     }
   ]
 }
