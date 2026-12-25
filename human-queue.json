@@ -640,10 +640,10 @@
         "count": 72,
         "prs": [
           {
-            "repo": "rainlanguage/rain.vats",
-            "number": 399,
-            "url": "https://github.com/rainlanguage/rain.vats/pull/399",
-            "title": "A freeze refuses every mint and burn; the list setters refuse the zero address"
+            "repo": "S01-Issuer/st0x.deploy",
+            "number": 741,
+            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/741",
+            "title": "Bump rain-vats to 0.2.44"
           },
           {
             "repo": "rainlanguage/rain.deploy",
@@ -1770,6 +1770,54 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "rainlanguage/rain.pyth.deploy",
+      "number": 8,
+      "url": "https://github.com/rainlanguage/rain.pyth.deploy/issues/8",
+      "title": "Mutation pass: PythOracle as merged in pull request 1"
+    },
+    {
+      "repo": "rainlanguage/rain.pyth.deploy",
+      "number": 7,
+      "url": "https://github.com/rainlanguage/rain.pyth.deploy/issues/7",
+      "title": "The moved files' rain.vats history is not in this repo"
+    },
+    {
+      "repo": "rainlanguage/rain.pyth.deploy",
+      "number": 6,
+      "url": "https://github.com/rainlanguage/rain.pyth.deploy/issues/6",
+      "title": "Three packages are dependencies only so one fork test can read two constants"
+    },
+    {
+      "repo": "rainlanguage/rain.pyth.deploy",
+      "number": 5,
+      "url": "https://github.com/rainlanguage/rain.pyth.deploy/issues/5",
+      "title": "IPythOracleV1 is imported by nothing and PythOracle inherits neither interface"
+    },
+    {
+      "repo": "rainlanguage/rain.pyth.deploy",
+      "number": 4,
+      "url": "https://github.com/rainlanguage/rain.pyth.deploy/issues/4",
+      "title": "PythOracle has no NatSpec"
+    },
+    {
+      "repo": "rainlanguage/rain.pyth.deploy",
+      "number": 3,
+      "url": "https://github.com/rainlanguage/rain.pyth.deploy/issues/3",
+      "title": "The repo deploys nothing: no suites, pins, build or deploy scripts"
+    },
+    {
+      "repo": "rainlanguage/rain.pyth.deploy",
+      "number": 2,
+      "url": "https://github.com/rainlanguage/rain.pyth.deploy/issues/2",
+      "title": "PythOracle cannot be recorded by rain.deploy as written"
+    },
+    {
+      "repo": "rainlanguage/rain.vats",
+      "number": 400,
+      "url": "https://github.com/rainlanguage/rain.vats/issues/400",
+      "title": "Mutation pass: owner freeze refuses mints and burns, list setters refuse the zero address (#399)"
+    },
     {
       "repo": "rainlanguage/rain-org-health",
       "number": 278,
@@ -6810,16 +6858,16 @@
     "leaks": 0,
     "totalProducerPrs": 166,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 833,
+    "uncoveredIssues": 841,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 966
+    "openIssues": 974
   },
   "ages": {
     "openIssues": {
-      "meanDays": 315.1,
+      "meanDays": 312.6,
       "medianDays": 168.2,
-      "oldestDays": 1074.8
+      "oldestDays": 1074.9
     }
   },
   "issueWorklist": [
@@ -14785,6 +14833,70 @@
       "title": "Mutation pass: #277 at 52d7a12f1563a9c288b4a28ea248122cb8eb3d76",
       "prs": [],
       "createdAtMs": 1798187886000
+    },
+    {
+      "repo": "rainlanguage/rain.vats",
+      "number": 400,
+      "url": "https://github.com/rainlanguage/rain.vats/issues/400",
+      "title": "Mutation pass: owner freeze refuses mints and burns, list setters refuse the zero address (#399)",
+      "prs": [],
+      "createdAtMs": 1798206014000
+    },
+    {
+      "repo": "rainlanguage/rain.pyth.deploy",
+      "number": 2,
+      "url": "https://github.com/rainlanguage/rain.pyth.deploy/issues/2",
+      "title": "PythOracle cannot be recorded by rain.deploy as written",
+      "prs": [],
+      "createdAtMs": 1798207982000
+    },
+    {
+      "repo": "rainlanguage/rain.pyth.deploy",
+      "number": 3,
+      "url": "https://github.com/rainlanguage/rain.pyth.deploy/issues/3",
+      "title": "The repo deploys nothing: no suites, pins, build or deploy scripts",
+      "prs": [],
+      "createdAtMs": 1798207992000
+    },
+    {
+      "repo": "rainlanguage/rain.pyth.deploy",
+      "number": 4,
+      "url": "https://github.com/rainlanguage/rain.pyth.deploy/issues/4",
+      "title": "PythOracle has no NatSpec",
+      "prs": [],
+      "createdAtMs": 1798207999000
+    },
+    {
+      "repo": "rainlanguage/rain.pyth.deploy",
+      "number": 5,
+      "url": "https://github.com/rainlanguage/rain.pyth.deploy/issues/5",
+      "title": "IPythOracleV1 is imported by nothing and PythOracle inherits neither interface",
+      "prs": [],
+      "createdAtMs": 1798208002000
+    },
+    {
+      "repo": "rainlanguage/rain.pyth.deploy",
+      "number": 6,
+      "url": "https://github.com/rainlanguage/rain.pyth.deploy/issues/6",
+      "title": "Three packages are dependencies only so one fork test can read two constants",
+      "prs": [],
+      "createdAtMs": 1798208004000
+    },
+    {
+      "repo": "rainlanguage/rain.pyth.deploy",
+      "number": 7,
+      "url": "https://github.com/rainlanguage/rain.pyth.deploy/issues/7",
+      "title": "The moved files' rain.vats history is not in this repo",
+      "prs": [],
+      "createdAtMs": 1798208006000
+    },
+    {
+      "repo": "rainlanguage/rain.pyth.deploy",
+      "number": 8,
+      "url": "https://github.com/rainlanguage/rain.pyth.deploy/issues/8",
+      "title": "Mutation pass: PythOracle as merged in pull request 1",
+      "prs": [],
+      "createdAtMs": 1798208082000
     }
   ]
 }
