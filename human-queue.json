@@ -637,7 +637,7 @@
         ]
       },
       "un-vetted": {
-        "count": 75,
+        "count": 74,
         "prs": [
           {
             "repo": "S01-Issuer/salt.deploy",
@@ -656,12 +656,6 @@
             "number": 14,
             "url": "https://github.com/S01-Issuer/st0x.attest/pull/14",
             "title": "spec: attestation values and subparser words as st0x.deploy main has them"
-          },
-          {
-            "repo": "S01-Issuer/st0x.deploy",
-            "number": 741,
-            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/741",
-            "title": "Bump rain-vats to 0.2.44 and cut 0.1.37"
           },
           {
             "repo": "rainlanguage/rain.deploy",
@@ -1788,6 +1782,12 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 742,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/742",
+      "title": "Mutation: release 0.1.37 upgrade targets and the orchestrator's implementation lock"
+    },
     {
       "repo": "rainlanguage/rain.pyth.deploy",
       "number": 8,
@@ -6863,7 +6863,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 75,
+    "unvetted": 74,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6874,18 +6874,18 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 169,
+    "totalProducerPrs": 168,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 841,
+    "uncoveredIssues": 842,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 974
+    "openIssues": 975
   },
   "ages": {
     "openIssues": {
-      "meanDays": 312.6,
-      "medianDays": 168.2,
-      "oldestDays": 1074.9
+      "meanDays": 312.4,
+      "medianDays": 168.3,
+      "oldestDays": 1075.0
     }
   },
   "issueWorklist": [
@@ -14915,6 +14915,14 @@
       "title": "Mutation pass: PythOracle as merged in pull request 1",
       "prs": [],
       "createdAtMs": 1798208082000
+    },
+    {
+      "repo": "S01-Issuer/st0x.deploy",
+      "number": 742,
+      "url": "https://github.com/S01-Issuer/st0x.deploy/issues/742",
+      "title": "Mutation: release 0.1.37 upgrade targets and the orchestrator's implementation lock",
+      "prs": [],
+      "createdAtMs": 1798215410000
     }
   ]
 }
