@@ -637,14 +637,8 @@
         ]
       },
       "un-vetted": {
-        "count": 72,
+        "count": 71,
         "prs": [
-          {
-            "repo": "S01-Issuer/salt.deploy",
-            "number": 23,
-            "url": "https://github.com/S01-Issuer/salt.deploy/pull/23",
-            "title": "Bump rain-vats to 0.2.44 and port to rain-deploy 0.1.62"
-          },
           {
             "repo": "rainlanguage/rain.deploy",
             "number": 504,
@@ -1770,6 +1764,12 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "S01-Issuer/salt.deploy",
+      "number": 24,
+      "url": "https://github.com/S01-Issuer/salt.deploy/issues/24",
+      "title": "Mutation: the rain-deploy 0.1.62 port (token dependencies, external deployments, build script)"
+    },
     {
       "repo": "S01-Issuer/st0x.deploy",
       "number": 742,
@@ -6851,7 +6851,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 72,
+    "unvetted": 71,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6862,17 +6862,17 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 166,
+    "totalProducerPrs": 165,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 842,
+    "uncoveredIssues": 843,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 975
+    "openIssues": 976
   },
   "ages": {
     "openIssues": {
-      "meanDays": 312.9,
-      "medianDays": 168.8,
+      "meanDays": 312.6,
+      "medianDays": 168.7,
       "oldestDays": 1075.5
     }
   },
@@ -14911,6 +14911,14 @@
       "title": "Mutation: release 0.1.37 upgrade targets and the orchestrator's implementation lock",
       "prs": [],
       "createdAtMs": 1798215410000
+    },
+    {
+      "repo": "S01-Issuer/salt.deploy",
+      "number": 24,
+      "url": "https://github.com/S01-Issuer/salt.deploy/issues/24",
+      "title": "Mutation: the rain-deploy 0.1.62 port (token dependencies, external deployments, build script)",
+      "prs": [],
+      "createdAtMs": 1798261120000
     }
   ]
 }
