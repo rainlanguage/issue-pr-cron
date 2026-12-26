@@ -637,14 +637,8 @@
         ]
       },
       "un-vetted": {
-        "count": 71,
+        "count": 70,
         "prs": [
-          {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 504,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/504",
-            "title": "Role changes run as the admin role's holder the root Safe reaches"
-          },
           {
             "repo": "rainlanguage/rainix",
             "number": 475,
@@ -1764,6 +1758,12 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 510,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/510",
+      "title": "Mutation pass: role changes through the declared admin role's holder (#504)"
+    },
     {
       "repo": "S01-Issuer/salt.deploy",
       "number": 24,
@@ -6851,7 +6851,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 71,
+    "unvetted": 70,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6862,18 +6862,18 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 165,
+    "totalProducerPrs": 164,
     "archivedRepoPrs": 4,
-    "uncoveredIssues": 843,
+    "uncoveredIssues": 844,
     "designPresentable": 4,
     "designNoQuestion": 0,
-    "openIssues": 976
+    "openIssues": 977
   },
   "ages": {
     "openIssues": {
-      "meanDays": 313.2,
-      "medianDays": 169.3,
-      "oldestDays": 1076.1
+      "meanDays": 312.9,
+      "medianDays": 169.2,
+      "oldestDays": 1076.2
     }
   },
   "issueWorklist": [
@@ -14919,6 +14919,14 @@
       "title": "Mutation: the rain-deploy 0.1.62 port (token dependencies, external deployments, build script)",
       "prs": [],
       "createdAtMs": 1798261120000
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 510,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/510",
+      "title": "Mutation pass: role changes through the declared admin role's holder (#504)",
+      "prs": [],
+      "createdAtMs": 1798319595000
     }
   ]
 }
