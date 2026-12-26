@@ -1447,3 +1447,5 @@
 {"ts":"2026-12-25T08:37:39Z","observedAt":"2026-12-25T09:31:52Z","kind":"pr","repo":"rainlanguage/rain-org-health","number":277}
 {"ts":"2026-12-25T13:39:57Z","observedAt":"2026-12-25T14:32:29Z","kind":"pr","repo":"rainlanguage/rain.vats","number":399}
 {"ts":"2026-12-25T16:16:32Z","observedAt":"2026-12-25T17:31:37Z","kind":"pr","repo":"S01-Issuer/st0x.deploy","number":741}
+{"ts":"2026-12-26T04:22:40Z","observedAt":"2026-12-26T04:31:37Z","kind":"pr","repo":"S01-Issuer/s01.governance","number":8}
+{"ts":"2026-12-26T04:20:07Z","observedAt":"2026-12-26T04:31:37Z","kind":"pr","repo":"S01-Issuer/st0x.attest","number":14}

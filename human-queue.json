@@ -637,25 +637,13 @@
         ]
       },
       "un-vetted": {
-        "count": 74,
+        "count": 72,
         "prs": [
           {
             "repo": "S01-Issuer/salt.deploy",
             "number": 23,
             "url": "https://github.com/S01-Issuer/salt.deploy/pull/23",
             "title": "Bump rain-vats to 0.2.44 and port to rain-deploy 0.1.62"
-          },
-          {
-            "repo": "S01-Issuer/s01.governance",
-            "number": 8,
-            "url": "https://github.com/S01-Issuer/s01.governance/pull/8",
-            "title": "Bump rain-deploy to 0.1.62"
-          },
-          {
-            "repo": "S01-Issuer/st0x.attest",
-            "number": 14,
-            "url": "https://github.com/S01-Issuer/st0x.attest/pull/14",
-            "title": "spec: attestation values and subparser words as st0x.deploy main has them"
           },
           {
             "repo": "rainlanguage/rain.deploy",
@@ -6863,7 +6851,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 74,
+    "unvetted": 72,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6874,7 +6862,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 168,
+    "totalProducerPrs": 166,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 842,
     "designPresentable": 4,
@@ -6883,9 +6871,9 @@
   },
   "ages": {
     "openIssues": {
-      "meanDays": 312.8,
-      "medianDays": 168.7,
-      "oldestDays": 1075.4
+      "meanDays": 312.9,
+      "medianDays": 168.8,
+      "oldestDays": 1075.5
     }
   },
   "issueWorklist": [
