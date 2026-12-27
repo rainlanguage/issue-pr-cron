@@ -637,25 +637,13 @@
         ]
       },
       "un-vetted": {
-        "count": 73,
+        "count": 71,
         "prs": [
           {
-            "repo": "rainlanguage/rain.factory",
-            "number": 339,
-            "url": "https://github.com/rainlanguage/rain.factory/pull/339",
-            "title": "A registry beacon proxy suite does not record the implementation its beacon serves"
-          },
-          {
-            "repo": "S01-Issuer/salt.deploy",
-            "number": 25,
-            "url": "https://github.com/S01-Issuer/salt.deploy/pull/25",
-            "title": "Release 0.1.6: beacons and token record seated on what the chain serves"
-          },
-          {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 511,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/511",
-            "title": "Declared reads are checked after the planned calls, inside the batch"
+            "repo": "S01-Issuer/st0x.deploy",
+            "number": 743,
+            "url": "https://github.com/S01-Issuer/st0x.deploy/pull/743",
+            "title": "Bump rain-factory 0.2.41 and cut 0.1.38: suites name no beacon implementation"
           },
           {
             "repo": "rainlanguage/rainix",
@@ -1776,6 +1764,24 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "S01-Issuer/salt.deploy",
+      "number": 26,
+      "url": "https://github.com/S01-Issuer/salt.deploy/issues/26",
+      "title": "Mutation pass: #25 release 0.1.6 beacons and token dependencies"
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 512,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/512",
+      "title": "Mutation pass: #511 declared reads checked after the planned calls"
+    },
+    {
+      "repo": "rainlanguage/rain.factory",
+      "number": 340,
+      "url": "https://github.com/rainlanguage/rain.factory/issues/340",
+      "title": "Mutation pass: #339 registry beacon proxy implementation not recorded"
+    },
     {
       "repo": "rainlanguage/rain.deploy",
       "number": 510,
@@ -6821,24 +6827,6 @@
       "number": 148,
       "url": "https://github.com/rainlanguage/raindex.deploy/issues/148",
       "title": "Call local Parser in addOrder functions"
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 142,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/142",
-      "title": "Transaction status notice should last until the subgraph includes the submitted transaction"
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 102,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/102",
-      "title": "subgraph query integration tests"
-    },
-    {
-      "repo": "rainlanguage/dotrain",
-      "number": 61,
-      "url": "https://github.com/rainlanguage/dotrain/issues/61",
-      "title": "fuzzing all the regexes against expectations"
     }
   ],
   "archivedRepoPrs": [
@@ -6869,7 +6857,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 73,
+    "unvetted": 71,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6880,7 +6868,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 167,
+    "totalProducerPrs": 165,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 844,
     "designPresentable": 4,
@@ -6889,9 +6877,9 @@
   },
   "ages": {
     "openIssues": {
-      "meanDays": 313.5,
-      "medianDays": 169.8,
-      "oldestDays": 1076.8
+      "meanDays": 310.3,
+      "medianDays": 169.2,
+      "oldestDays": 1062.8
     }
   },
   "issueWorklist": [
@@ -8041,30 +8029,6 @@
         "https://github.com/rainlanguage/rain-org-health/pull/273"
       ],
       "createdAtMs": 1796229613000
-    },
-    {
-      "repo": "rainlanguage/dotrain",
-      "number": 61,
-      "url": "https://github.com/rainlanguage/dotrain/issues/61",
-      "title": "fuzzing all the regexes against expectations",
-      "prs": [],
-      "createdAtMs": 1705340354000
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 102,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/102",
-      "title": "subgraph query integration tests",
-      "prs": [],
-      "createdAtMs": 1705585404000
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 142,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/142",
-      "title": "Transaction status notice should last until the subgraph includes the submitted transaction",
-      "prs": [],
-      "createdAtMs": 1706533900000
     },
     {
       "repo": "rainlanguage/raindex.deploy",
@@ -14945,6 +14909,30 @@
       "title": "Mutation pass: role changes through the declared admin role's holder (#504)",
       "prs": [],
       "createdAtMs": 1798319595000
+    },
+    {
+      "repo": "rainlanguage/rain.factory",
+      "number": 340,
+      "url": "https://github.com/rainlanguage/rain.factory/issues/340",
+      "title": "Mutation pass: #339 registry beacon proxy implementation not recorded",
+      "prs": [],
+      "createdAtMs": 1798377138000
+    },
+    {
+      "repo": "rainlanguage/rain.deploy",
+      "number": 512,
+      "url": "https://github.com/rainlanguage/rain.deploy/issues/512",
+      "title": "Mutation pass: #511 declared reads checked after the planned calls",
+      "prs": [],
+      "createdAtMs": 1798377745000
+    },
+    {
+      "repo": "S01-Issuer/salt.deploy",
+      "number": 26,
+      "url": "https://github.com/S01-Issuer/salt.deploy/issues/26",
+      "title": "Mutation pass: #25 release 0.1.6 beacons and token dependencies",
+      "prs": [],
+      "createdAtMs": 1798379656000
     }
   ]
 }
