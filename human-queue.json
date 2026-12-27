@@ -637,8 +637,14 @@
         ]
       },
       "un-vetted": {
-        "count": 71,
+        "count": 72,
         "prs": [
+          {
+            "repo": "rainlanguage/rain.deploy",
+            "number": 513,
+            "url": "https://github.com/rainlanguage/rain.deploy/pull/513",
+            "title": "Mechanism hook: place what a local deploy step runs against beyond its dependencies"
+          },
           {
             "repo": "S01-Issuer/st0x.deploy",
             "number": 743,
@@ -6857,7 +6863,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 71,
+    "unvetted": 72,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6868,7 +6874,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 165,
+    "totalProducerPrs": 166,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 844,
     "designPresentable": 4,
@@ -6877,9 +6883,9 @@
   },
   "ages": {
     "openIssues": {
-      "meanDays": 310.3,
+      "meanDays": 310.4,
       "medianDays": 169.2,
-      "oldestDays": 1062.8
+      "oldestDays": 1062.9
     }
   },
   "issueWorklist": [
