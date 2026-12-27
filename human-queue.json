@@ -637,13 +637,19 @@
         ]
       },
       "un-vetted": {
-        "count": 72,
+        "count": 73,
         "prs": [
+          {
+            "repo": "rainlanguage/rain.factory",
+            "number": 339,
+            "url": "https://github.com/rainlanguage/rain.factory/pull/339",
+            "title": "A registry beacon proxy suite does not record the implementation its beacon serves"
+          },
           {
             "repo": "S01-Issuer/salt.deploy",
             "number": 25,
             "url": "https://github.com/S01-Issuer/salt.deploy/pull/25",
-            "title": "Release 0.1.7: beacons seated on fixed released implementations"
+            "title": "Release 0.1.6: beacons and token record seated on what the chain serves"
           },
           {
             "repo": "rainlanguage/rain.deploy",
@@ -6863,7 +6869,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 72,
+    "unvetted": 73,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6874,7 +6880,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 166,
+    "totalProducerPrs": 167,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 844,
     "designPresentable": 4,
@@ -6885,7 +6891,7 @@
     "openIssues": {
       "meanDays": 313.5,
       "medianDays": 169.8,
-      "oldestDays": 1076.7
+      "oldestDays": 1076.8
     }
   },
   "issueWorklist": [
