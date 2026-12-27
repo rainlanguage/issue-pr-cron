@@ -643,7 +643,7 @@
             "repo": "S01-Issuer/salt.deploy",
             "number": 25,
             "url": "https://github.com/S01-Issuer/salt.deploy/pull/25",
-            "title": "Release 0.1.8"
+            "title": "Release 0.1.7: beacons seated on fixed released implementations"
           },
           {
             "repo": "rainlanguage/rain.deploy",
@@ -6885,7 +6885,7 @@
     "openIssues": {
       "meanDays": 313.2,
       "medianDays": 169.5,
-      "oldestDays": 1076.4
+      "oldestDays": 1076.5
     }
   },
   "issueWorklist": [
