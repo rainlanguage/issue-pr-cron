@@ -637,7 +637,7 @@
         ]
       },
       "un-vetted": {
-        "count": 72,
+        "count": 71,
         "prs": [
           {
             "repo": "rainlanguage/rain.deploy",
@@ -662,12 +662,6 @@
             "number": 276,
             "url": "https://github.com/rainlanguage/rain-org-health/pull/276",
             "title": "Read the generator's expected-state JSON (declared state)"
-          },
-          {
-            "repo": "rainlanguage/rain.deploy",
-            "number": 490,
-            "url": "https://github.com/rainlanguage/rain.deploy/pull/490",
-            "title": "Release 0.1.63"
           },
           {
             "repo": "rainlanguage/rainix",
@@ -6863,7 +6857,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 72,
+    "unvetted": 71,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6874,7 +6868,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 166,
+    "totalProducerPrs": 165,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 844,
     "designPresentable": 4,
@@ -6883,9 +6877,9 @@
   },
   "ages": {
     "openIssues": {
-      "meanDays": 313.4,
-      "medianDays": 172.3,
-      "oldestDays": 1065.9
+      "meanDays": 313.5,
+      "medianDays": 172.4,
+      "oldestDays": 1066.1
     }
   },
   "issueWorklist": [

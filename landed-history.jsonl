@@ -1454,3 +1454,4 @@
 {"ts":"2026-12-27T13:54:03Z","observedAt":"2026-12-27T14:32:25Z","kind":"pr","repo":"S01-Issuer/salt.deploy","number":25}
 {"ts":"2026-12-27T13:22:10Z","observedAt":"2026-12-27T14:32:25Z","kind":"pr","repo":"rainlanguage/rain.deploy","number":511}
 {"ts":"2026-12-27T13:12:01Z","observedAt":"2026-12-27T14:32:25Z","kind":"pr","repo":"rainlanguage/rain.factory","number":339}
+{"ts":"2026-12-30T18:53:48Z","observedAt":"2026-12-30T19:31:31Z","kind":"pr","repo":"rainlanguage/rain.deploy","number":490}
