@@ -637,8 +637,14 @@
         ]
       },
       "un-vetted": {
-        "count": 71,
+        "count": 72,
         "prs": [
+          {
+            "repo": "rainlanguage/rain.vats",
+            "number": 403,
+            "url": "https://github.com/rainlanguage/rain.vats/pull/403",
+            "title": "Vault: initialize no longer compares the two beacons' owners"
+          },
           {
             "repo": "rainlanguage/rain.deploy",
             "number": 513,
@@ -6857,7 +6863,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 71,
+    "unvetted": 72,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6868,7 +6874,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 165,
+    "totalProducerPrs": 166,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 844,
     "designPresentable": 4,
