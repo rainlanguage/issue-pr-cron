@@ -637,14 +637,8 @@
         ]
       },
       "un-vetted": {
-        "count": 72,
+        "count": 71,
         "prs": [
-          {
-            "repo": "rainlanguage/rain.vats",
-            "number": 403,
-            "url": "https://github.com/rainlanguage/rain.vats/pull/403",
-            "title": "Vault: initialize no longer compares the two beacons' owners"
-          },
           {
             "repo": "rainlanguage/rain.deploy",
             "number": 513,
@@ -1770,6 +1764,12 @@
   ],
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
+    {
+      "repo": "rainlanguage/rain.vats",
+      "number": 404,
+      "url": "https://github.com/rainlanguage/rain.vats/issues/404",
+      "title": "Mutation pass: initialize without the beacon owner check (PR 403)"
+    },
     {
       "repo": "S01-Issuer/salt.deploy",
       "number": 26,
@@ -6827,12 +6827,6 @@
       "number": 6,
       "url": "https://github.com/rainlanguage/rain.cli/issues/6",
       "title": "use current metadata cli at https://crates.io/crates/rain-metadata"
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 148,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/148",
-      "title": "Call local Parser in addOrder functions"
     }
   ],
   "archivedRepoPrs": [
@@ -6863,7 +6857,7 @@
   ],
   "leaks": [],
   "counts": {
-    "unvetted": 72,
+    "unvetted": 71,
     "blockedOn": 8,
     "ready": 1,
     "needsWork": 80,
@@ -6874,7 +6868,7 @@
     "closeCandidateUnvetted": 3,
     "closeCandidateUpheld": 0,
     "leaks": 0,
-    "totalProducerPrs": 166,
+    "totalProducerPrs": 165,
     "archivedRepoPrs": 4,
     "uncoveredIssues": 844,
     "designPresentable": 4,
@@ -6883,9 +6877,9 @@
   },
   "ages": {
     "openIssues": {
-      "meanDays": 314.2,
-      "medianDays": 173.0,
-      "oldestDays": 1066.7
+      "meanDays": 313.2,
+      "medianDays": 173.1,
+      "oldestDays": 1065.8
     }
   },
   "issueWorklist": [
@@ -8035,14 +8029,6 @@
         "https://github.com/rainlanguage/rain-org-health/pull/273"
       ],
       "createdAtMs": 1796229613000
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 148,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/148",
-      "title": "Call local Parser in addOrder functions",
-      "prs": [],
-      "createdAtMs": 1706551923000
     },
     {
       "repo": "rainlanguage/rain.cli",
@@ -14939,6 +14925,14 @@
       "title": "Mutation pass: #25 release 0.1.6 beacons and token dependencies",
       "prs": [],
       "createdAtMs": 1798379656000
+    },
+    {
+      "repo": "rainlanguage/rain.vats",
+      "number": 404,
+      "url": "https://github.com/rainlanguage/rain.vats/issues/404",
+      "title": "Mutation pass: initialize without the beacon owner check (PR 403)",
+      "prs": [],
+      "createdAtMs": 1798718104000
     }
   ]
 }
