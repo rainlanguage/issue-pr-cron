@@ -1765,6 +1765,30 @@
   "closeCandidateUpheld": [],
   "uncoveredIssues": [
     {
+      "repo": "S01-Issuer/st0x-token-programme",
+      "number": 404,
+      "url": "https://github.com/S01-Issuer/st0x-token-programme/issues/404",
+      "title": "KID revision required: tSPCX"
+    },
+    {
+      "repo": "S01-Issuer/st0x-token-programme",
+      "number": 403,
+      "url": "https://github.com/S01-Issuer/st0x-token-programme/issues/403",
+      "title": "KID revision required: tSNES"
+    },
+    {
+      "repo": "S01-Issuer/st0x-token-programme",
+      "number": 402,
+      "url": "https://github.com/S01-Issuer/st0x-token-programme/issues/402",
+      "title": "KID revision required: tMSTR"
+    },
+    {
+      "repo": "S01-Issuer/st0x-token-programme",
+      "number": 401,
+      "url": "https://github.com/S01-Issuer/st0x-token-programme/issues/401",
+      "title": "KID revision required: tCBRS"
+    },
+    {
       "repo": "rainlanguage/rain.vats",
       "number": 404,
       "url": "https://github.com/rainlanguage/rain.vats/issues/404",
@@ -6803,30 +6827,6 @@
       "number": 183,
       "url": "https://github.com/rainlanguage/raindex.deploy/issues/183",
       "title": "Disable \"Add Order\" button when linting finds problems"
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 168,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/168",
-      "title": "put counterparty desired amount in context"
-    },
-    {
-      "repo": "rainlanguage/rainlang",
-      "number": 141,
-      "url": "https://github.com/rainlanguage/rainlang/issues/141",
-      "title": "some kind of onchain registry (ens?) support for things like well known addresses (e.g. weth)"
-    },
-    {
-      "repo": "rainlanguage/rain.math.float",
-      "number": 728,
-      "url": "https://github.com/rainlanguage/rain.math.float/issues/728",
-      "title": "Rounding direction: floor/ceil variants so callers can round against themselves"
-    },
-    {
-      "repo": "rainlanguage/rain.cli",
-      "number": 6,
-      "url": "https://github.com/rainlanguage/rain.cli/issues/6",
-      "title": "use current metadata cli at https://crates.io/crates/rain-metadata"
     }
   ],
   "archivedRepoPrs": [
@@ -6877,9 +6877,9 @@
   },
   "ages": {
     "openIssues": {
-      "meanDays": 314.8,
-      "medianDays": 174.7,
-      "oldestDays": 1067.5
+      "meanDays": 310.6,
+      "medianDays": 173.7,
+      "oldestDays": 1060.5
     }
   },
   "issueWorklist": [
@@ -8029,38 +8029,6 @@
         "https://github.com/rainlanguage/rain-org-health/pull/273"
       ],
       "createdAtMs": 1796229613000
-    },
-    {
-      "repo": "rainlanguage/rain.cli",
-      "number": 6,
-      "url": "https://github.com/rainlanguage/rain.cli/issues/6",
-      "title": "use current metadata cli at https://crates.io/crates/rain-metadata",
-      "prs": [],
-      "createdAtMs": 1706635232000
-    },
-    {
-      "repo": "rainlanguage/rain.math.float",
-      "number": 728,
-      "url": "https://github.com/rainlanguage/rain.math.float/issues/728",
-      "title": "Rounding direction: floor/ceil variants so callers can round against themselves",
-      "prs": [],
-      "createdAtMs": 1706958563000
-    },
-    {
-      "repo": "rainlanguage/rainlang",
-      "number": 141,
-      "url": "https://github.com/rainlanguage/rainlang/issues/141",
-      "title": "some kind of onchain registry (ens?) support for things like well known addresses (e.g. weth)",
-      "prs": [],
-      "createdAtMs": 1706958863000
-    },
-    {
-      "repo": "rainlanguage/raindex.deploy",
-      "number": 168,
-      "url": "https://github.com/rainlanguage/raindex.deploy/issues/168",
-      "title": "put counterparty desired amount in context",
-      "prs": [],
-      "createdAtMs": 1706962759000
     },
     {
       "repo": "rainlanguage/raindex.deploy",
@@ -14933,6 +14901,38 @@
       "title": "Mutation pass: initialize without the beacon owner check (PR 403)",
       "prs": [],
       "createdAtMs": 1798718104000
+    },
+    {
+      "repo": "S01-Issuer/st0x-token-programme",
+      "number": 401,
+      "url": "https://github.com/S01-Issuer/st0x-token-programme/issues/401",
+      "title": "KID revision required: tCBRS",
+      "prs": [],
+      "createdAtMs": 1798870025000
+    },
+    {
+      "repo": "S01-Issuer/st0x-token-programme",
+      "number": 402,
+      "url": "https://github.com/S01-Issuer/st0x-token-programme/issues/402",
+      "title": "KID revision required: tMSTR",
+      "prs": [],
+      "createdAtMs": 1798870033000
+    },
+    {
+      "repo": "S01-Issuer/st0x-token-programme",
+      "number": 403,
+      "url": "https://github.com/S01-Issuer/st0x-token-programme/issues/403",
+      "title": "KID revision required: tSNES",
+      "prs": [],
+      "createdAtMs": 1798870038000
+    },
+    {
+      "repo": "S01-Issuer/st0x-token-programme",
+      "number": 404,
+      "url": "https://github.com/S01-Issuer/st0x-token-programme/issues/404",
+      "title": "KID revision required: tSPCX",
+      "prs": [],
+      "createdAtMs": 1798870040000
     }
   ]
 }
